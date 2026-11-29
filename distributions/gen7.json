@@ -6407,6 +6407,62 @@
         "kind": "self",
         "note": "Serebii イベントDB（events/dex/785）の South Korea 行による。"
       }
+    },
+    {
+      "id": "07171",
+      "dexNo": 25,
+      "pokemonName": "ピカチュウ",
+      "games": [
+        "sun",
+        "moon",
+        "ultra_sun",
+        "ultra_moon"
+      ],
+      "eventName": "ミックスオレを持ったピカチュウ",
+      "distributionMethod": "ローカル通信",
+      "distributionLocation": "全国のポケモンセンター・ポケモンストア",
+      "startDate": "2018-03-14",
+      "endDate": "2018-04-22",
+      "region": [
+        "日本"
+      ],
+      "level": 5,
+      "ability": "せいでんき",
+      "ball": "プレシャスボール",
+      "heldItem": "ミックスオレ",
+      "ot": {
+        "JPN": "ポケカフェ"
+      },
+      "trainerId": "180314",
+      "moves": [
+        "おいわい",
+        "あまいかおり",
+        "カウンター",
+        "リフレッシュ"
+      ],
+      "ribbons": [
+        "プレミアリボン"
+      ],
+      "notes": "ポケモンセンタートウキョーDX・ポケモンカフェのオープン記念配布。ソフト1本につき1匹受け取れた。",
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/sp/pokecen_tokyodx/present/",
+          "label": "ポケットモンスターオフィシャルサイトの配布告知"
+        },
+        {
+          "url": "https://projectpokemon.org/home/files/file/2687-pokemon-cafe-pikachu/",
+          "label": "Project Pokémonのふしぎなカード資料（WC ID 287）"
+        },
+        {
+          "url": "https://3secondsgameover.com/e/pokepresent_20180316124150",
+          "label": "配布当時の来店・受け取り記録"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "url": "https://www.pokemon.co.jp/sp/pokecen_tokyodx/present/",
+        "note": "配布期間・実施店舗・対象ソフト・受け取り条件は公式告知。個体の詳細とローカル通信はふしぎなカード資料および当時の受け取り記録を参照。"
+      }
     }
   ]
 }

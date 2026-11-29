@@ -6,11 +6,11 @@
     "gen4": 71,
     "gen5": 126,
     "gen6": 273,
-    "gen7": 166,
+    "gen7": 167,
     "gen8": 120,
     "gen9": 102,
     "champions": 44,
-    "total": 955
+    "total": 956
   },
   "byGeneration": {
     "0": 44,
@@ -18,7 +18,7 @@
     "4": 71,
     "5": 126,
     "6": 273,
-    "7": 166,
+    "7": 167,
     "8": 120,
     "9": 102
   },
@@ -42,10 +42,10 @@
     "y": 180,
     "omegaruby": 213,
     "alphasapphire": 213,
-    "sun": 85,
-    "moon": 85,
-    "ultra_moon": 86,
-    "ultra_sun": 86,
+    "sun": 86,
+    "moon": 86,
+    "ultra_moon": 87,
+    "ultra_sun": 87,
     "lets_go_pikachu": 13,
     "lets_go_eevee": 13,
     "sword": 81,

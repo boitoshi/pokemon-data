@@ -24474,6 +24474,55 @@
     "shiny": "あり"
   },
   {
+    "managementId": "07171",
+    "pokemonName": "ピカチュウ",
+    "dexNo": 25,
+    "generation": 7,
+    "game": "サン, ムーン, ウルトラサン, ウルトラムーン",
+    "gameIds": [
+      "sun",
+      "moon",
+      "ultra_sun",
+      "ultra_moon"
+    ],
+    "eventName": "ミックスオレを持ったピカチュウ",
+    "distributionMethod": "ローカル通信",
+    "distributionLocation": "全国のポケモンセンター・ポケモンストア",
+    "startDate": "2018-03-14",
+    "endDate": "2018-04-22",
+    "ot": "ポケカフェ",
+    "trainerId": "180314",
+    "ball": "プレシャスボール",
+    "level": 5,
+    "ability": "せいでんき",
+    "heldItem": "ミックスオレ",
+    "moves": [
+      "おいわい",
+      "あまいかおり",
+      "カウンター",
+      "リフレッシュ"
+    ],
+    "ribbons": [
+      "プレミアリボン"
+    ],
+    "notes": "ポケモンセンタートウキョーDX・ポケモンカフェのオープン記念配布。ソフト1本につき1匹受け取れた。",
+    "references": [
+      {
+        "url": "https://www.pokemon.co.jp/sp/pokecen_tokyodx/present/",
+        "label": "ポケットモンスターオフィシャルサイトの配布告知"
+      },
+      {
+        "url": "https://projectpokemon.org/home/files/file/2687-pokemon-cafe-pikachu/",
+        "label": "Project Pokémonのふしぎなカード資料（WC ID 287）"
+      },
+      {
+        "url": "https://3secondsgameover.com/e/pokepresent_20180316124150",
+        "label": "配布当時の来店・受け取り記録"
+      }
+    ],
+    "region": "日本"
+  },
+  {
     "managementId": "08076",
     "pokemonName": "ルカリオ",
     "dexNo": 448,

@@ -2446,6 +2446,10 @@
       "eventName": "GameStop Raikou",
       "distributionMethod": "ローカル通信",
       "distributionLocation": "GameStop店舗（米国・カナダ）",
+      "venues": [
+        "gamestop-us",
+        "gamestop-canada"
+      ],
       "startDate": "2011-01-03",
       "endDate": "2011-01-09",
       "region": [
@@ -2490,6 +2494,10 @@
       "eventName": "GameStop Entei",
       "distributionMethod": "ローカル通信",
       "distributionLocation": "GameStop店舗（米国・カナダ）",
+      "venues": [
+        "gamestop-us",
+        "gamestop-canada"
+      ],
       "startDate": "2011-01-17",
       "endDate": "2011-01-23",
       "region": [
@@ -2534,6 +2542,10 @@
       "eventName": "GameStop Suicune",
       "distributionMethod": "ローカル通信",
       "distributionLocation": "GameStop店舗（米国・カナダ）",
+      "venues": [
+        "gamestop-us",
+        "gamestop-canada"
+      ],
       "startDate": "2011-01-31",
       "endDate": "2011-02-06",
       "region": [
@@ -2628,6 +2640,9 @@
       "eventName": "GameStop Pichu",
       "distributionMethod": "ローカル通信",
       "distributionLocation": "GameStop店舗（米国）",
+      "venues": [
+        "gamestop-us"
+      ],
       "startDate": "2010-01-30",
       "endDate": "2010-02-14",
       "region": [

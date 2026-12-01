@@ -11,25 +11,32 @@ const flat = path.join(scratch, "flat.json");
 const report = path.join(scratch, "report.json");
 const base = {
   ...Object.fromEntries([
-    "distributionLocation", "gender", "nature", "ability", "ball", "metLocation",
+    "gender", "nature", "ability", "ball", "metLocation",
     "heldItem", "teraType", "shiny", "ot", "trainerId", "moves", "specialMoves",
     "ribbons", "evs", "gigantamax", "alpha", "password", "notes", "postUrl",
   ].map((key) => [key, ""])),
   managementId: "row-a", generation: "7", dexNo: "485", pokemonName: "ヒードラン",
   game: "サン", eventName: "First name", distributionMethod: "シリアルコード",
   startDate: "2018-03-01", endDate: "2018-03-31", level: "60", region: "日本",
-  sourcePage: "regional-list-a",
+  sourcePage: "regional-list-a", distributionLocation: "ポケモンセンター",
 };
-function run(rows) {
+function run(rows, entries = []) {
   fs.writeFileSync(target, JSON.stringify({
-    schemaVersion: 1, dataset: "gen7", generation: 7, provenance: "scraper:bulbapedia", entries: [],
+    schemaVersion: 1, dataset: "gen7", generation: 7, provenance: "scraper:bulbapedia", entries,
   }, null, 2) + "\n");
   fs.writeFileSync(flat, JSON.stringify(rows));
   const result = spawnSync(process.execPath, [
     "scripts/scrape-to-l2.mjs", flat, "--dist-dir", scratch, "--report", report,
   ], { encoding: "utf8" });
   assert.equal(result.status, 0, result.stderr);
-  return JSON.parse(fs.readFileSync(report, "utf8"));
+  const outcome = JSON.parse(fs.readFileSync(report, "utf8"));
+  const reviewRows = Object.values(outcome.locationReview).flat();
+  if (reviewRows.length === 0) assert.doesNotMatch(result.stdout, /配布場所・要レビュー/);
+  for (const { managementId, l2Ids, distributionLocation } of reviewRows) {
+    const ids = l2Ids.length > 0 ? ` → L2 ${l2Ids.join(", ")}` : "";
+    assert.ok(result.stdout.includes(`scraper ${managementId}${ids}: ${JSON.stringify(distributionLocation)}`), result.stdout);
+  }
+  return outcome;
 }
 try {
   const regional = {
@@ -43,11 +50,24 @@ try {
   assert.equal(merged.scrapedGroups[0].rowCount, 2);
   assert.deepEqual(merged.scrapedGroups[0].sourcePages, ["regional-list-a", "regional-list-b", "regional-list-c"]);
   assert.equal(merged.summary.added, 1);
+  const reviewRows = ["row-a", "row-b"].map((managementId) => ({
+    managementId,
+    l2Ids: ["07001"],
+    distributionLocation: base.distributionLocation,
+  }));
+  assert.deepEqual(merged.locationReview, { added: reviewRows, matched: [], unresolved: [] });
   const [entry] = JSON.parse(fs.readFileSync(target, "utf8")).entries;
   assert.deepEqual(entry.region, ["日本"]);
   assert.equal(entry.eventName, base.eventName);
   assert.equal("sourcePage" in entry, false);
   assert.equal("sourcePages" in entry, false);
+  assert.equal("distributionLocation" in entry, false);
+  assert.deepEqual(run([base, regional], [entry]).locationReview, { added: [], matched: reviewRows, unresolved: [] });
+  for (const distributionLocation of [undefined, "", " \t　"]) {
+    const emptyLocation = run([{ ...base, distributionLocation }]);
+    assert.equal(emptyLocation.summary.added, 1);
+    assert.deepEqual(emptyLocation.locationReview, { added: [], matched: [], unresolved: [] });
+  }
 
   // 同anchorに属しても、無損失グループは別。既存のレビュー判定はそのまま。
   for (const delta of [
@@ -56,6 +76,7 @@ try {
     { level: "100" },
     { startDate: "2018-03-02" },
     { distributionMethod: "インターネット" },
+    { distributionLocation: "ゲームショップ店舗" },
     { ability: "もらいび" },
     { moves: "ひのこ" },
     { ot: "TEST" },

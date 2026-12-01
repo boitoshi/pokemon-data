@@ -14,6 +14,8 @@ try {
   for (const dir of ["distributions", "pokemon", "games", "abilities", "mappings"]) {
     fs.cpSync(path.join(root, dir), path.join(temp, dir), { recursive: true });
   }
+  const auditDir = "audits/venue-migration";
+  fs.cpSync(path.join(root, auditDir), path.join(temp, auditDir), { recursive: true });
   const gen9 = read("distributions/gen9.json");
   const gen8 = read("distributions/gen8.json");
   const kinds = JSON.parse(fs.readFileSync(path.join(root, "distributions/schema.json"), "utf8"))
@@ -37,6 +39,48 @@ try {
     }
   }
   check(0);
+  const venueFixture = structuredClone(gen9);
+  const before = read(`${auditDir}/before.json`);
+  const entry = venueFixture.entries.find((e) => !Object.hasOwn(before, e.id));
+  const validator = ["validate-distributions.mjs"];
+  const legacyEntry = venueFixture.entries.find((e) => Object.hasOwn(before, e.id));
+  legacyEntry.distributionLocation = before[legacyEntry.id];
+  write("distributions/gen9.json", venueFixture);
+  check(0, undefined, validator);
+  legacyEntry.distributionLocation += " ";
+  write("distributions/gen9.json", venueFixture);
+  check(1, /移行基準のスナップショットとずれています.*before\.json も更新/, validator);
+  legacyEntry.distributionLocation = before[legacyEntry.id];
+  entry.distributionLocation = "配布場所";
+  write("distributions/gen9.json", venueFixture);
+  check(1, /distributionLocation の新規追加/, validator);
+  delete entry.distributionLocation;
+  for (const venues of ["pokemon-center", [], [1], ["toString"], ["pokemon-center", "pokemon-center"]]) {
+    entry.venues = venues;
+    write("distributions/gen9.json", venueFixture);
+    check(1, /venues/, validator);
+  }
+  entry.venues = ["unknown-venue"];
+  write("distributions/gen9.json", venueFixture);
+  check(1, /venues の "unknown-venue" が mappings\/venues\.json にありません/);
+  entry.venues = ["pokemon-center", "game-shop", "pokemon-store"];
+  for (const locationNote of [123, "", " \t　"]) {
+    entry.locationNote = locationNote;
+    write("distributions/gen9.json", venueFixture);
+    check(1, /locationNote/, validator);
+  }
+  entry.locationNote = "一部店舗を除く";
+  write("distributions/gen9.json", venueFixture);
+  check(0);
+  const venueBuilt = read("build/pokemon.json").find((e) => e.managementId === entry.id);
+  assert.deepEqual(venueBuilt.venues, entry.venues);
+  assert.deepEqual(venueBuilt.venueCategories, ["pokemon-center", "game-shop"]);
+  assert.equal(venueBuilt.locationNote, entry.locationNote);
+  const venuesMap = read("mappings/venues.json");
+  write("mappings/venues.json", { ...venuesMap, "invalid-venue": { name: "配布場所", category: "unknown" } });
+  check(1, /mappings\/venues\.json/, validator);
+  write("mappings/venues.json", venuesMap);
+  write("distributions/gen9.json", gen9);
   const candidates = ["せいでんき", "ひらいしん"];
   for (const value of [null, "せいでんき", [], ["せいでんき"], ["せいでんき", "せいでんき"], ["せいでんき", "未知の特性"], ["せいでんき", "ランダム"], ["せいでんき", 1], ["せいでんき", " ひらいしん"]]) {
     const copy = structuredClone(gen9);

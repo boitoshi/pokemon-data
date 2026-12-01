@@ -18,6 +18,7 @@ const readJson = (relativePath) => JSON.parse(fs.readFileSync(path.join(root, re
 const schema = readJson("distributions/schema.json");
 const eventKinds = new Set(schema.$defs.entry.properties.event.properties.kind.enum);
 const titles = readJson("games/titles.json");
+const venuesMap = readJson("mappings/venues.json");
 const titleIds = new Set(titles.map((t) => t.id));
 
 // ---- REVERSE_GAME_MAP（games/titles.json の id → app-runtime表示用JP短縮名。migrate GAME_MAP の逆） ----
@@ -110,6 +111,9 @@ const OUTPUT_KEY_ORDER = [
   "winnerX",
   "distributionMethod",
   "distributionLocation",
+  "venues",
+  "locationNote",
+  "venueCategories",
   "startDate",
   "endDate",
   "ot",
@@ -284,6 +288,8 @@ const KNOWN_ENTRY_KEYS = new Set([
   "event",
   "distributionMethod",
   "distributionLocation",
+  "venues",
+  "locationNote",
   "startDate",
   "endDate",
   "region",
@@ -347,6 +353,17 @@ function convertEntry(entry, generation) {
 
   out.distributionMethod = entry.distributionMethod;
   if (entry.distributionLocation !== undefined) out.distributionLocation = entry.distributionLocation;
+  if (entry.venues !== undefined) {
+    out.venues = entry.venues;
+    const categories = entry.venues.map((slug) => {
+      if (!Object.hasOwn(venuesMap, slug)) {
+        throw new Error(`${managementId}: venues の "${slug}" が mappings/venues.json にありません`);
+      }
+      return venuesMap[slug].category;
+    });
+    out.venueCategories = [...new Set(categories)];
+  }
+  if (entry.locationNote !== undefined) out.locationNote = entry.locationNote;
 
   out.startDate = entry.startDate;
   if (entry.endDate !== undefined) out.endDate = entry.endDate;

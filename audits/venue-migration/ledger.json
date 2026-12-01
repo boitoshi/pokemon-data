@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "04063",
+    "before": "GameStop店舗（米国・カナダ）",
+    "venues": [
+      "gamestop-us",
+      "gamestop-canada"
+    ],
+    "locationNote": null,
+    "displayAfter": "GameStop（米国）・GameStop（カナダ）",
+    "decision": "米国・カナダの店舗網を原文順に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "04064",
+    "before": "GameStop店舗（米国・カナダ）",
+    "venues": [
+      "gamestop-us",
+      "gamestop-canada"
+    ],
+    "locationNote": null,
+    "displayAfter": "GameStop（米国）・GameStop（カナダ）",
+    "decision": "米国・カナダの店舗網を原文順に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "04065",
+    "before": "GameStop店舗（米国・カナダ）",
+    "venues": [
+      "gamestop-us",
+      "gamestop-canada"
+    ],
+    "locationNote": null,
+    "displayAfter": "GameStop（米国）・GameStop（カナダ）",
+    "decision": "米国・カナダの店舗網を原文順に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "04067",
+    "before": "GameStop店舗（米国）",
+    "venues": [
+      "gamestop-us"
+    ],
+    "locationNote": null,
+    "displayAfter": "GameStop（米国）",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "05011",
+    "before": "次世代ワールドホビーフェア '11Winter（京セラドーム大阪 1/16、幕張メッセ 1/22-23、ナゴヤドーム 1/30、福岡Yahoo!JAPANドーム 2/6）",
+    "venues": [
+      "world-hobby-fair-2011-winter"
+    ],
+    "locationNote": "京セラドーム大阪は1/16、幕張メッセは1/22〜23、ナゴヤドームは1/30、福岡Yahoo!JAPANドームは2/6。",
+    "displayAfter": "次世代ワールドホビーフェア '11Winter　京セラドーム大阪は1/16、幕張メッセは1/22〜23、ナゴヤドームは1/30、福岡Yahoo!JAPANドームは2/6。",
+    "decision": "開催回を実体とし、各会場と日程の対応を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "05108",
+    "before": "ニンテンドーゾーンなどニンテンドーWi-Fiコネクションのアクセスポイント周辺",
+    "venues": [],
+    "locationNote": "ニンテンドーゾーンなど、ニンテンドーWi-Fiコネクションのアクセスポイント周辺で受け取れた。",
+    "displayAfter": "ニンテンドーゾーンなど、ニンテンドーWi-Fiコネクションのアクセスポイント周辺で受け取れた。",
+    "decision": "アクセスポイント周辺という現地条件を補足に保持し、分類検索の対象外とする。",
+    "flags": []
+  },
+  {
+    "id": "06016",
+    "before": "ポケモンセンター全店・ポケモンストア全店・ポケモンストアアウトレット 小矢部店",
+    "venues": [
+      "pokemon-center",
+      "pokemon-store",
+      "pokemon-store-outlet-oyabe"
+    ],
+    "locationNote": "ポケモンセンターとポケモンストアは全店、ポケモンストアアウトレットは小矢部店のみ。",
+    "displayAfter": "ポケモンセンター・ポケモンストア・ポケモンストアアウトレット 小矢部店　ポケモンセンターとポケモンストアは全店、ポケモンストアアウトレットは小矢部店のみ。",
+    "decision": "全店と小矢部店限定の係り先を保持。",
+    "flags": [
+      "multi-venue-note"
+    ]
+  },
+  {
+    "id": "06027",
+    "before": "ポケモンセンター（「ポケモンクリスマスパーティ2014」キャンペーン）",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "店頭を実体に対応付け。キャンペーン名は備考に明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "06085",
+    "before": "全国のセブン-イレブン（セブンスポット）",
+    "venues": [
+      "seven-eleven-japan"
+    ],
+    "locationNote": "全国のセブン-イレブンのセブンスポットで入手。",
+    "displayAfter": "セブン-イレブン（日本）　全国のセブン-イレブンのセブンスポットで入手。",
+    "decision": "全国の範囲とセブンスポットでの入手を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "06144",
+    "before": "ビッグパレットふくしま",
+    "venues": [
+      "big-palette-fukushima"
+    ],
+    "locationNote": null,
+    "displayAfter": "ビッグパレットふくしま",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "06265",
+    "before": "GameStop（米国）／EB Games（カナダ）",
+    "venues": [
+      "gamestop-us",
+      "eb-games-canada"
+    ],
+    "locationNote": null,
+    "displayAfter": "GameStop（米国）・EB Games（カナダ）",
+    "decision": "米国とカナダの異なる店舗網を原文順に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "06266",
+    "before": "GAME（英国）ほか欧州各国の店舗",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "英国のGAME以外の欧州各国の店舗名が出典で未確認。",
+    "flags": [
+      "undecided"
+    ]
+  },
+  {
+    "id": "06268",
+    "before": "GAME（英国）",
+    "venues": [
+      "game-uk"
+    ],
+    "locationNote": null,
+    "displayAfter": "GAME（英国）",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "06269",
+    "before": "GameStop（ドイツ）",
+    "venues": [
+      "gamestop-germany"
+    ],
+    "locationNote": null,
+    "displayAfter": "GameStop（ドイツ）",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "06270",
+    "before": "Olleh TV 配布（韓国）",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名と備考に韓国のOlleh TV連動配布が明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "07138",
+    "before": "モンスターボール Plus",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にモンスターボール Plusが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "07152",
+    "before": "幕張メッセ（PJCS2019会場）",
+    "venues": [
+      "pjcs-2019"
+    ],
+    "locationNote": null,
+    "displayAfter": "幕張メッセ（PJCS2019会場）",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "07162",
+    "before": "モンスターボール Plus",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にモンスターボール Plusが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "07168",
+    "before": "ポケモンセンター・ポケモンストア",
+    "venues": [
+      "pokemon-center",
+      "pokemon-store"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター・ポケモンストア",
+    "decision": "記載順に店舗網を対応付け。",
+    "flags": []
+  },
+  {
+    "id": "07169",
+    "before": "Greater Columbus Convention Center（2019年北米国際選手権会場）",
+    "venues": [
+      "naic-2019"
+    ],
+    "locationNote": null,
+    "displayAfter": "Greater Columbus Convention Center（2019年北米国際選手権会場）",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "07170",
+    "before": "Spring Pokémon League 会場（韓国）",
+    "venues": [
+      "spring-pokemon-league-korea-2017"
+    ],
+    "locationNote": null,
+    "displayAfter": "Spring Pokémon League 会場（韓国・2017）",
+    "decision": "韓国の開催回を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "07171",
+    "before": "全国のポケモンセンター・ポケモンストア",
+    "venues": [
+      "pokemon-center",
+      "pokemon-store"
+    ],
+    "locationNote": "全国のポケモンセンターとポケモンストアが対象。",
+    "displayAfter": "ポケモンセンター・ポケモンストア　全国のポケモンセンターとポケモンストアが対象。",
+    "decision": "全国の範囲を補足に保持。",
+    "flags": [
+      "multi-venue-note"
+    ]
+  },
+  {
+    "id": "08001",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にインターネットと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08002",
+    "before": "モンスターボール Plus",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にモンスターボール Plusが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08003",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08004",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08005",
+    "before": "イベント会場",
+    "venues": [
+      "jump-festa-2020"
+    ],
+    "locationNote": null,
+    "displayAfter": "ジャンプフェスタ2020会場",
+    "decision": "イベント名と備考から開催回を特定。 追加実体は jump-festa-2020（ジャンプフェスタ2020会場、event-venue、根拠ID 08005）。",
+    "flags": [
+      "new-venue"
+    ]
+  },
+  {
+    "id": "08006",
+    "before": "イベント会場",
+    "venues": [
+      "world-hobby-fair-2020-winter"
+    ],
+    "locationNote": null,
+    "displayAfter": "次世代ワールドホビーフェア '20 Winter",
+    "decision": "イベント名から開催回を特定。会場別日程は備考に記載。 追加実体は world-hobby-fair-2020-winter（次世代ワールドホビーフェア '20 Winter、event-venue、根拠ID 08006, 08007）。",
+    "flags": [
+      "new-venue"
+    ]
+  },
+  {
+    "id": "08007",
+    "before": "イベント会場",
+    "venues": [
+      "world-hobby-fair-2020-winter"
+    ],
+    "locationNote": null,
+    "displayAfter": "次世代ワールドホビーフェア '20 Winter",
+    "decision": "イベント名から開催回を特定。会場別日程は備考に記載。 追加実体は world-hobby-fair-2020-winter（次世代ワールドホビーフェア '20 Winter、event-venue、根拠ID 08006, 08007）。",
+    "flags": [
+      "new-venue"
+    ]
+  },
+  {
+    "id": "08008",
+    "before": "【シンガポール】ポケモンセンター",
+    "venues": [
+      "pokemon-center-singapore"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター（シンガポール）",
+    "decision": "シンガポールの店舗網を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08009",
+    "before": "【シンガポール】ポケモンセンター",
+    "venues": [
+      "pokemon-center-singapore"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター（シンガポール）",
+    "decision": "シンガポールの店舗網を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08010",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にインターネットと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08011",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にインターネットと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08012",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にインターネットと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08013",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にインターネットと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08014",
+    "before": "特別前売券",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名に特別前売券特典が明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08015",
+    "before": "特別前売券",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名に特別前売券特典が明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08016",
+    "before": "映画上映劇場",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": null,
+    "displayAfter": "上映劇場",
+    "decision": "映画上映劇場を既存の上映劇場に表記統一。",
+    "flags": []
+  },
+  {
+    "id": "08017",
+    "before": "映画チケット（前売り券・当日問わず）",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考に前売り券または劇場での観覧チケット購入で入手できることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08018",
+    "before": "映画チケット（前売り券・当日問わず）",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考に前売り券または劇場での観覧チケット購入で入手できることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08019",
+    "before": "映画チケット（前売り券・当日問わず）",
+    "venues": [],
+    "locationNote": "映画チケットで入手。前売り券・当日券のどちらでも対象。",
+    "displayAfter": "映画チケットで入手。前売り券・当日券のどちらでも対象。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08020",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08021",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08022",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08023",
+    "before": "劇場入場者特典",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": "劇場入場者特典として配布。",
+    "displayAfter": "上映劇場　劇場入場者特典として配布。",
+    "decision": "原文の劇場を08016と同じ上映劇場に対応付け、入場者特典であることを補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08024",
+    "before": "ポケットモンスターソード・シールド　エキスパンションパス映像内",
+    "venues": [],
+    "locationNote": "『ポケットモンスター ソード・シールド エキスパンションパス』の映像内で公開。",
+    "displayAfter": "『ポケットモンスター ソード・シールド エキスパンションパス』の映像内で公開。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08025",
+    "before": "特設サイト内",
+    "venues": [],
+    "locationNote": "特設サイト内で公開。",
+    "displayAfter": "特設サイト内で公開。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08026",
+    "before": "TVアニメ「ポケットモンスター」お引っ越し記念４週連続金ピカオンライントークライブ！",
+    "venues": [],
+    "locationNote": "TVアニメ「ポケットモンスター」お引っ越し記念４週連続金ピカオンライントークライブ！で公開。",
+    "displayAfter": "TVアニメ「ポケットモンスター」お引っ越し記念４週連続金ピカオンライントークライブ！で公開。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08027",
+    "before": "テレビアニメ「ポケットモンスター」番組内",
+    "venues": [],
+    "locationNote": "テレビアニメ「ポケットモンスター」の番組内で公開。",
+    "displayAfter": "テレビアニメ「ポケットモンスター」の番組内で公開。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08028",
+    "before": "テレビアニメ「ポケットモンスター」番組内",
+    "venues": [],
+    "locationNote": "テレビアニメ「ポケットモンスター」の番組内で公開。",
+    "displayAfter": "テレビアニメ「ポケットモンスター」の番組内で公開。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08029",
+    "before": "「ポケモンの家（うち）あつまる？」公式サイト",
+    "venues": [],
+    "locationNote": "「ポケモンの家（うち）あつまる？」公式サイトで公開。",
+    "displayAfter": "「ポケモンの家（うち）あつまる？」公式サイトで公開。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08030",
+    "before": "テレビアニメ「ポケットモンスター」番組内",
+    "venues": [],
+    "locationNote": "テレビアニメ「ポケットモンスター」の番組内で公開。",
+    "displayAfter": "テレビアニメ「ポケットモンスター」の番組内で公開。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08031",
+    "before": "テレビアニメ「ポケットモンスター」番組内",
+    "venues": [],
+    "locationNote": "テレビアニメ「ポケットモンスター」の番組内で公開。",
+    "displayAfter": "テレビアニメ「ポケットモンスター」の番組内で公開。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08032",
+    "before": "ポケモンセンター、ポケモンセンターオンライン",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": "ポケモンセンターオンラインでも配布。",
+    "displayAfter": "ポケモンセンター　ポケモンセンターオンラインでも配布。",
+    "decision": "店頭のみを実体に対応付け、オンライン経路は補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08033",
+    "before": "【シンガポール】ポケモンセンター",
+    "venues": [
+      "pokemon-center-singapore"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター（シンガポール）",
+    "decision": "シンガポールの店舗網を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08034",
+    "before": "【海外】PokémonTrainerClub newsletter or 各国ゲームショップオンライン",
+    "venues": [],
+    "locationNote": "海外では PokémonTrainerClub のニュースレター、または各国ゲームショップのオンライン経由で配布。",
+    "displayAfter": "海外では PokémonTrainerClub のニュースレター、または各国ゲームショップのオンライン経由で配布。",
+    "decision": "備考に両者のメールマガジン設定とコード受信がある。海外でのオンライン経由という選択関係を補足に明記。物理実体なし。",
+    "flags": []
+  },
+  {
+    "id": "08035",
+    "before": "特設サイト",
+    "venues": [],
+    "locationNote": "特設サイトでシリアルコードを入手。",
+    "displayAfter": "特設サイトでシリアルコードを入手。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08036",
+    "before": "特設サイト",
+    "venues": [],
+    "locationNote": "特設サイトでシリアルコードを入手。",
+    "displayAfter": "特設サイトでシリアルコードを入手。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08037",
+    "before": "特設サイト",
+    "venues": [],
+    "locationNote": "特設サイトでシリアルコードを入手。",
+    "displayAfter": "特設サイトでシリアルコードを入手。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08038",
+    "before": "ミスタードーナツテンポ",
+    "venues": [
+      "mister-donut-japan"
+    ],
+    "locationNote": null,
+    "displayAfter": "ミスタードーナツ（日本）",
+    "decision": "「テンポ」を店舗の表記と判断。備考でもミスタードーナツ店頭での購入を確認。",
+    "flags": []
+  },
+  {
+    "id": "08039",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にインターネットと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08040",
+    "before": "海外ゲームショップ",
+    "venues": [
+      "gamestop-us"
+    ],
+    "locationNote": "米国では GameStop 店舗で PokémonPass を利用。他の国ではゲームショップのオンラインストアでシリアルコードを配布。",
+    "displayAfter": "GameStop（米国）　米国では GameStop 店舗で PokémonPass を利用。他の国ではゲームショップのオンラインストアでシリアルコードを配布。",
+    "decision": "備考に従って米国の物理店舗網を特定し、他国のオンライン経路との対応を保持。",
+    "flags": []
+  },
+  {
+    "id": "08041",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にインターネットと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08042",
+    "before": "特設サイト",
+    "venues": [],
+    "locationNote": "特設サイトでシリアルコードを入手。",
+    "displayAfter": "特設サイトでシリアルコードを入手。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08043",
+    "before": "特設サイト",
+    "venues": [],
+    "locationNote": "特設サイトでシリアルコードを入手。",
+    "displayAfter": "特設サイトでシリアルコードを入手。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08044",
+    "before": "特設サイト",
+    "venues": [],
+    "locationNote": "特設サイトでシリアルコードを入手。",
+    "displayAfter": "特設サイトでシリアルコードを入手。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08045",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にインターネットと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08046",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にインターネットと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08047",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08048",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08049",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08050",
+    "before": "映画チケット（前売り券）",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考に前売り券購入でシリアルコードを入手できることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08051",
+    "before": "映画チケット（前売り券）",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考に前売り券購入でシリアルコードを入手できることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08052",
+    "before": "映画チケット（前売り券）",
+    "venues": [],
+    "locationNote": "映画チケットの前売り券で入手。",
+    "displayAfter": "映画チケットの前売り券で入手。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08053",
+    "before": "PokémonTrainerClubニュースレター",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考にPokémonTrainerClubニュースレターでのコード配布が明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08054",
+    "before": "PokémonTrainerClubニュースレター",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考にPokémonTrainerClubニュースレターでのコード配布が明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08055",
+    "before": "全国のテレビゲーム取り扱い店（コンビニエンスストアや、一部店舗を除く）",
+    "venues": [
+      "game-shop"
+    ],
+    "locationNote": "全国のテレビゲーム取り扱い店が対象。コンビニエンスストアや、一部店舗を除く。",
+    "displayAfter": "ゲームショップ店舗　全国のテレビゲーム取り扱い店が対象。コンビニエンスストアや、一部店舗を除く。",
+    "decision": "原文の対象範囲と除外条件を補足に保持。オンライン配布は備考に明記済み。",
+    "flags": []
+  },
+  {
+    "id": "08056",
+    "before": "全国のテレビゲーム取り扱い店（コンビニエンスストアや、一部店舗を除く）",
+    "venues": [
+      "game-shop"
+    ],
+    "locationNote": "全国のテレビゲーム取り扱い店が対象。コンビニエンスストアや、一部店舗を除く。",
+    "displayAfter": "ゲームショップ店舗　全国のテレビゲーム取り扱い店が対象。コンビニエンスストアや、一部店舗を除く。",
+    "decision": "原文の対象範囲と除外条件を補足に保持。オンライン配布は備考に明記済み。",
+    "flags": []
+  },
+  {
+    "id": "08057",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08058",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center",
+      "pokemon-center-singapore"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター・ポケモンセンター（シンガポール）",
+    "decision": "備考が特定する日本・シンガポールの順に店舗網を対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08059",
+    "before": "2022 International Challenge February大会参加賞",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名に大会名、備考に大会参加賞であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08060",
+    "before": "2022 International Challenge March大会参加賞",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名に大会名、備考に大会参加賞であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08061",
+    "before": "2022 International Challenge April大会参加賞",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名に大会名、備考に大会参加賞であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08062",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08063",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08064",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08065",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08066",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08067",
+    "before": "上映劇場",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": null,
+    "displayAfter": "上映劇場",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08068",
+    "before": "上映劇場",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": null,
+    "displayAfter": "上映劇場",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08069",
+    "before": "上映劇場",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": null,
+    "displayAfter": "上映劇場",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08070",
+    "before": "上映劇場",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": null,
+    "displayAfter": "上映劇場",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08071",
+    "before": "上映劇場",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": null,
+    "displayAfter": "上映劇場",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08072",
+    "before": "アニメ「ポケットモンスター」放送中に公開",
+    "venues": [],
+    "locationNote": "アニメ「ポケットモンスター」放送中にあいことばを公開。",
+    "displayAfter": "アニメ「ポケットモンスター」放送中にあいことばを公開。",
+    "decision": "備考にはアニメの記念企画とある。放送中の公開を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08073",
+    "before": "アニメ「ポケットモンスター」放送中に公開",
+    "venues": [],
+    "locationNote": "アニメ「ポケットモンスター」放送中にあいことばを公開。",
+    "displayAfter": "アニメ「ポケットモンスター」放送中にあいことばを公開。",
+    "decision": "備考にはアニメの記念企画とある。放送中の公開を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08074",
+    "before": "アニメ「ポケットモンスター」放送中に公開",
+    "venues": [],
+    "locationNote": "アニメ「ポケットモンスター」放送中にあいことばを公開。",
+    "displayAfter": "アニメ「ポケットモンスター」放送中にあいことばを公開。",
+    "decision": "備考にはアニメの記念企画とある。放送中の公開を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08075",
+    "before": "アニメ「ポケットモンスター」放送中に公開",
+    "venues": [],
+    "locationNote": "アニメ「ポケットモンスター」放送中にあいことばを公開。",
+    "displayAfter": "アニメ「ポケットモンスター」放送中にあいことばを公開。",
+    "decision": "備考にはアニメの記念企画とある。放送中の公開を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08076",
+    "before": "アニメ「ポケットモンスター」放送中に公開",
+    "venues": [],
+    "locationNote": "アニメ「ポケットモンスター」放送中にあいことばを公開。",
+    "displayAfter": "アニメ「ポケットモンスター」放送中にあいことばを公開。",
+    "decision": "備考にはアニメの記念企画とある。放送中の公開を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08077",
+    "before": "大会会場",
+    "venues": [
+      "wcs-2022"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンワールドチャンピオンシップス2022会場",
+    "decision": "原文の大会会場をイベント名の開催回で特定。会場限定の条件は備考に記載。 追加実体は wcs-2022（ポケモンワールドチャンピオンシップス2022会場、tournament-venue、根拠ID 08077）。",
+    "flags": [
+      "new-venue"
+    ]
+  },
+  {
+    "id": "08078",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08079",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08080",
+    "before": "ゲームショップ店舗",
+    "venues": [
+      "game-shop"
+    ],
+    "locationNote": null,
+    "displayAfter": "ゲームショップ店舗",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08081",
+    "before": "ゲームショップ店舗",
+    "venues": [
+      "game-shop"
+    ],
+    "locationNote": null,
+    "displayAfter": "ゲームショップ店舗",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08082",
+    "before": "ゲームショップ店舗",
+    "venues": [
+      "game-shop"
+    ],
+    "locationNote": null,
+    "displayAfter": "ゲームショップ店舗",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08083",
+    "before": "ゲームショップ店舗",
+    "venues": [
+      "game-shop"
+    ],
+    "locationNote": null,
+    "displayAfter": "ゲームショップ店舗",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08084",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にインターネットと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "08085",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center",
+      "pokemon-center-singapore"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター・ポケモンセンター（シンガポール）",
+    "decision": "備考が特定する日本・シンガポールの順に店舗網を対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08086",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08087",
+    "before": "上映劇場",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": null,
+    "displayAfter": "上映劇場",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08088",
+    "before": "韓国ポケモンストア通信販売",
+    "venues": [],
+    "locationNote": "韓国ポケモンストアの通信販売で配布。",
+    "displayAfter": "韓国ポケモンストアの通信販売で配布。",
+    "decision": "通信販売のため分類検索の対象外。備考に購入条件がある場合も、原文の販売元と経路を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08089",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08090",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center",
+      "pokemon-center-singapore"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター・ポケモンセンター（シンガポール）",
+    "decision": "備考が特定する日本・シンガポールの順に店舗網を対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08091",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08092",
+    "before": "海外ゲームショップおよびオンラインストア",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "物理店舗網が出典で特定できていない。",
+    "flags": [
+      "undecided"
+    ]
+  },
+  {
+    "id": "08093",
+    "before": "上映劇場",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": null,
+    "displayAfter": "上映劇場",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "08094",
+    "before": "韓国ポケモンストア通信販売",
+    "venues": [],
+    "locationNote": "韓国ポケモンストアの通信販売で配布。",
+    "displayAfter": "韓国ポケモンストアの通信販売で配布。",
+    "decision": "通信販売のため分類検索の対象外。備考に購入条件がある場合も、原文の販売元と経路を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08095",
+    "before": "韓国オンラインストア",
+    "venues": [],
+    "locationNote": "韓国のオンラインストアで配布。",
+    "displayAfter": "韓国のオンラインストアで配布。",
+    "decision": "備考に韓国のVOD購入特典とある。オンラインストアという経路を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "08096",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "09001",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にインターネットと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "09002",
+    "before": "ポケモンセンター,ポケモンセンターオンライン",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": "ポケモンセンターオンラインでも配布。",
+    "displayAfter": "ポケモンセンター　ポケモンセンターオンラインでも配布。",
+    "decision": "店頭のみを実体に対応付け、オンライン経路は補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09007",
+    "before": "イベント会場",
+    "venues": [
+      "jump-festa-2023"
+    ],
+    "locationNote": null,
+    "displayAfter": "ジャンプフェスタ2023会場",
+    "decision": "イベント名から開催回を特定。 追加実体は jump-festa-2023（ジャンプフェスタ2023会場、event-venue、根拠ID 09007）。",
+    "flags": [
+      "new-venue"
+    ]
+  },
+  {
+    "id": "09008",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09009",
+    "before": "DLC購入後のメール",
+    "venues": [],
+    "locationNote": "DLC購入後のメールで配布。",
+    "displayAfter": "DLC購入後のメールで配布。",
+    "decision": "イベント名に購入特典とある。購入後のメールという経路を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09010",
+    "before": "ゲームショップ各店舗",
+    "venues": [
+      "game-shop"
+    ],
+    "locationNote": "ゲームショップ各店舗で配布。",
+    "displayAfter": "ゲームショップ店舗　ゲームショップ各店舗で配布。",
+    "decision": "ゲームショップ店舗に対応付け、原文の「各店舗」を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09011",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09012",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "09014",
+    "before": "上映劇場",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": null,
+    "displayAfter": "上映劇場",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "09015",
+    "before": "韓国ポケモンストア通信販売",
+    "venues": [],
+    "locationNote": "韓国ポケモンストアの通信販売で配布。",
+    "displayAfter": "韓国ポケモンストアの通信販売で配布。",
+    "decision": "通信販売のため分類検索の対象外。備考に購入条件がある場合も、原文の販売元と経路を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09016",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09017",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09018",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09019",
+    "before": "アニメ放送中",
+    "venues": [],
+    "locationNote": "アニメ放送中にあいことばを公開。",
+    "displayAfter": "アニメ放送中にあいことばを公開。",
+    "decision": "備考のアニメ連動に加え、原文の放送中というタイミングを補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09020",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09021",
+    "before": "大会会場付近,FantasyTeam登録者",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "大会会場付近とFantasyTeam登録者の条件の係り先・関係が出典で未確認。",
+    "flags": [
+      "undecided"
+    ]
+  },
+  {
+    "id": "09022",
+    "before": "ポケモンプレゼンツ",
+    "venues": [],
+    "locationNote": "Pokémon Presents で公開。",
+    "displayAfter": "Pokémon Presents で公開。",
+    "decision": "原文が示す公開先を補足に保持。備考は発表されたイベントについて記載。",
+    "flags": []
+  },
+  {
+    "id": "09040",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09041",
+    "before": "オリジナルアニメ中",
+    "venues": [],
+    "locationNote": "オリジナルアニメ「放課後のブレス」内であいことばを公開。",
+    "displayAfter": "オリジナルアニメ「放課後のブレス」内であいことばを公開。",
+    "decision": "備考には各話の公開記念とある。アニメ内での公開経路を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09042",
+    "before": "Gamestop店舗,BGS2023",
+    "venues": [
+      "gamestop-us",
+      "gamestop-canada",
+      "bgs-2023"
+    ],
+    "locationNote": "米国・カナダでは GameStop 店舗、ブラジルでは BGS 2023 の Nintendo ブースで配布。",
+    "displayAfter": "GameStop（米国）・GameStop（カナダ）・Brasil Game Show 2023　米国・カナダでは GameStop 店舗、ブラジルでは BGS 2023 の Nintendo ブースで配布。",
+    "decision": "原文の順に実体を対応付け、備考で確認できる地域と会場の対応を保持。",
+    "flags": [
+      "multi-venue-note"
+    ]
+  },
+  {
+    "id": "09043",
+    "before": "ポケモンセンター,ポケモンセンターオンライン",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "店頭を実体に対応付け。ポケモンセンターオンラインではランダム、店舗では選択可能と備考に明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "09044",
+    "before": "ポケモンセンター,ポケモンセンターオンライン",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "店頭を実体に対応付け。ポケモンセンターオンラインではランダム、店舗では選択可能と備考に明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "09045",
+    "before": "韓国ポケモンストア",
+    "venues": [
+      "pokemon-store-korea"
+    ],
+    "locationNote": null,
+    "displayAfter": "韓国ポケモンストア",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "09046",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09047",
+    "before": "オリジナルアニメ中",
+    "venues": [],
+    "locationNote": "オリジナルアニメ「放課後のブレス」内であいことばを公開。",
+    "displayAfter": "オリジナルアニメ「放課後のブレス」内であいことばを公開。",
+    "decision": "備考には各話の公開記念とある。アニメ内での公開経路を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09048",
+    "before": "ポケポータルニュース",
+    "venues": [],
+    "locationNote": "ポケポータルニュースであいことばを公開。",
+    "displayAfter": "ポケポータルニュースであいことばを公開。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09049",
+    "before": "ポケポータルニュース",
+    "venues": [],
+    "locationNote": "ポケポータルニュースであいことばを公開。",
+    "displayAfter": "ポケポータルニュースであいことばを公開。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09050",
+    "before": "オリジナルアニメ中",
+    "venues": [],
+    "locationNote": "オリジナルアニメ「放課後のブレス」内であいことばを公開。",
+    "displayAfter": "オリジナルアニメ「放課後のブレス」内であいことばを公開。",
+    "decision": "備考には各話の公開記念とある。アニメ内での公開経路を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09051",
+    "before": "月刊コロコロコミック 1月号",
+    "venues": [],
+    "locationNote": "月刊コロコロコミック 1月号にシリアルコードを掲載。",
+    "displayAfter": "月刊コロコロコミック 1月号にシリアルコードを掲載。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09052",
+    "before": "月刊コロコロコミック 1月号",
+    "venues": [],
+    "locationNote": "月刊コロコロコミック 1月号にシリアルコードを掲載。",
+    "displayAfter": "月刊コロコロコミック 1月号にシリアルコードを掲載。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09053",
+    "before": "イベント会場",
+    "venues": [
+      "winter-festa-korea-2023"
+    ],
+    "locationNote": "韓国の PokémonWinterfestaTournament のサブイベントで配布。",
+    "displayAfter": "WinterFesta2023会場（韓国）　韓国の PokémonWinterfestaTournament のサブイベントで配布。",
+    "decision": "イベント名と備考から韓国の大会のサブイベントを特定。 追加実体は winter-festa-korea-2023（WinterFesta2023会場（韓国）、event-venue、根拠ID 09053）。",
+    "flags": [
+      "new-venue"
+    ]
+  },
+  {
+    "id": "09054",
+    "before": "月刊コロコロコミック 2月号",
+    "venues": [],
+    "locationNote": "月刊コロコロコミック 2月号にシリアルコードを掲載。",
+    "displayAfter": "月刊コロコロコミック 2月号にシリアルコードを掲載。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09055",
+    "before": "月刊コロコロコミック 2月号",
+    "venues": [],
+    "locationNote": "月刊コロコロコミック 2月号にシリアルコードを掲載。",
+    "displayAfter": "月刊コロコロコミック 2月号にシリアルコードを掲載。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09056",
+    "before": "月刊コロコロコミック 2月号",
+    "venues": [],
+    "locationNote": "月刊コロコロコミック 2月号にシリアルコードを掲載。",
+    "displayAfter": "月刊コロコロコミック 2月号にシリアルコードを掲載。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09057",
+    "before": "月刊コロコロコミック 2月号",
+    "venues": [],
+    "locationNote": "月刊コロコロコミック 2月号にシリアルコードを掲載。",
+    "displayAfter": "月刊コロコロコミック 2月号にシリアルコードを掲載。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09058",
+    "before": "月刊コロコロコミック 2月号",
+    "venues": [],
+    "locationNote": "月刊コロコロコミック 2月号にシリアルコードを掲載。",
+    "displayAfter": "月刊コロコロコミック 2月号にシリアルコードを掲載。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09059",
+    "before": "月刊コロコロコミック 2月号",
+    "venues": [],
+    "locationNote": "月刊コロコロコミック 2月号にシリアルコードを掲載。",
+    "displayAfter": "月刊コロコロコミック 2月号にシリアルコードを掲載。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09060",
+    "before": "ポケモンセンター,ポケモンセンター出張所inニッケパークタウン",
+    "venues": [
+      "pokemon-center",
+      "pokemon-center-nikke-park-town"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター・ポケモンセンター出張所inニッケパークタウン",
+    "decision": "通常店舗網と固有名のある出張所を原文順に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "09061",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": "インターネットで配布。",
+    "displayAfter": "インターネットで配布。",
+    "decision": "配布方法の「あいことば」と発売記念の備考には、インターネットでの配布の記載がない。",
+    "flags": []
+  },
+  {
+    "id": "09062",
+    "before": "アニポケ放送中",
+    "venues": [],
+    "locationNote": "アニポケ放送中にあいことばを公開。",
+    "displayAfter": "アニポケ放送中にあいことばを公開。",
+    "decision": "備考に番組で公開とある。原文の放送中というタイミングを補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09063",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09064",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09065",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09066",
+    "before": "ポケどこ放送中",
+    "venues": [],
+    "locationNote": "ポケどこ放送中にあいことばを公開。",
+    "displayAfter": "ポケどこ放送中にあいことばを公開。",
+    "decision": "備考に番組で公開とある。原文の放送中というタイミングを補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09067",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09068",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09069",
+    "before": "イベント会場",
+    "venues": [
+      "event-venue"
+    ],
+    "locationNote": null,
+    "displayAfter": "イベント会場",
+    "decision": "原文を汎用のイベント会場に対応付け。会場限定の条件は備考に記載。",
+    "flags": []
+  },
+  {
+    "id": "09070",
+    "before": "アニポケ放送中",
+    "venues": [],
+    "locationNote": "アニポケ放送中にあいことばを公開。",
+    "displayAfter": "アニポケ放送中にあいことばを公開。",
+    "decision": "備考に番組で公開とある。原文の放送中というタイミングを補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09071",
+    "before": "大会会場",
+    "venues": [
+      "wcs-2024"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンワールドチャンピオンシップス2024会場",
+    "decision": "原文の大会会場をイベント名の開催回で特定。 追加実体は wcs-2024（ポケモンワールドチャンピオンシップス2024会場、tournament-venue、根拠ID 09071）。",
+    "flags": [
+      "new-venue"
+    ]
+  },
+  {
+    "id": "09072",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09073",
+    "before": "ポケモンセンター,ポケモンセンターオンライン",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": "ポケモンセンターオンラインでも配布。",
+    "displayAfter": "ポケモンセンター　ポケモンセンターオンラインでも配布。",
+    "decision": "店頭のみを実体に対応付け、オンライン経路は補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09074",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09075",
+    "before": "キャンペーンサイト",
+    "venues": [],
+    "locationNote": "キャンペーンサイトでシリアルコードを入手。",
+    "displayAfter": "キャンペーンサイトでシリアルコードを入手。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09076",
+    "before": "キャンペーンサイト",
+    "venues": [],
+    "locationNote": "キャンペーンサイトでシリアルコードを入手。",
+    "displayAfter": "キャンペーンサイトでシリアルコードを入手。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09077",
+    "before": "キャンペーンサイト",
+    "venues": [],
+    "locationNote": "キャンペーンサイトでシリアルコードを入手。",
+    "displayAfter": "キャンペーンサイトでシリアルコードを入手。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09078",
+    "before": "キャンペーンサイト",
+    "venues": [],
+    "locationNote": "キャンペーンサイトでシリアルコードを入手。",
+    "displayAfter": "キャンペーンサイトでシリアルコードを入手。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09079",
+    "before": "キャンペーンサイト",
+    "venues": [],
+    "locationNote": "キャンペーンサイトでシリアルコードを入手。",
+    "displayAfter": "キャンペーンサイトでシリアルコードを入手。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09080",
+    "before": "キャンペーンサイト",
+    "venues": [],
+    "locationNote": "キャンペーンサイトでシリアルコードを入手。",
+    "displayAfter": "キャンペーンサイトでシリアルコードを入手。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09081",
+    "before": "上映劇場",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": null,
+    "displayAfter": "上映劇場",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "09082",
+    "before": "ゲームショップ店舗",
+    "venues": [
+      "game-shop"
+    ],
+    "locationNote": null,
+    "displayAfter": "ゲームショップ店舗",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "09083",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09084",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09085",
+    "before": "イベント会場",
+    "venues": [
+      "pokemon-town-korea-2025"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンタウン2025会場（韓国）",
+    "decision": "イベント名と備考から韓国の開催回を特定。 追加実体は pokemon-town-korea-2025（ポケモンタウン2025会場（韓国）、event-venue、根拠ID 09085）。",
+    "flags": [
+      "new-venue"
+    ]
+  },
+  {
+    "id": "09086",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09087",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09088",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09089",
+    "before": "大会会場",
+    "venues": [
+      "pjcs-2025"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンジャパンチャンピオンシップス2025会場",
+    "decision": "原文の大会会場を備考にある配布側の開催回で特定。 追加実体は pjcs-2025（ポケモンジャパンチャンピオンシップス2025会場、tournament-venue、根拠ID 09089）。",
+    "flags": [
+      "new-venue"
+    ]
+  },
+  {
+    "id": "09090",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にインターネットと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "09091",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にインターネットと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "09092",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にインターネットと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "09093",
+    "before": "インターネット",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にインターネットと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "09094",
+    "before": "大会会場",
+    "venues": [
+      "wcs-2025"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンワールドチャンピオンシップス2025会場",
+    "decision": "原文の大会会場をイベント名と備考から特定。会場限定の条件は備考に記載。 追加実体は wcs-2025（ポケモンワールドチャンピオンシップス2025会場、tournament-venue、根拠ID 09094）。",
+    "flags": [
+      "new-venue"
+    ]
+  },
+  {
+    "id": "09095",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09096",
+    "before": "ゲーム取り扱い店舗",
+    "venues": [
+      "game-shop"
+    ],
+    "locationNote": null,
+    "displayAfter": "ゲームショップ店舗",
+    "decision": "ゲーム取り扱い店舗をゲームショップ店舗に表記統一。",
+    "flags": []
+  },
+  {
+    "id": "09097",
+    "before": "ゲーム取り扱い店舗",
+    "venues": [
+      "game-shop"
+    ],
+    "locationNote": null,
+    "displayAfter": "ゲームショップ店舗",
+    "decision": "ゲーム取り扱い店舗をゲームショップ店舗に表記統一。",
+    "flags": []
+  },
+  {
+    "id": "09098",
+    "before": "ポケモンセンター,ポケモンセンターオンライン",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": "ポケモンセンターオンラインでも配布。",
+    "displayAfter": "ポケモンセンター　ポケモンセンターオンラインでも配布。",
+    "decision": "店頭のみを実体に対応付け、オンライン経路は補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09099",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09100",
+    "before": "大会ストリーミング",
+    "venues": [],
+    "locationNote": "大会のストリーミング配信であいことばを公開。",
+    "displayAfter": "大会のストリーミング配信であいことばを公開。",
+    "decision": "イベント名・備考・配布方法にはストリーミングでの公開経路が明記されていないため補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09101",
+    "before": "早期購入特典",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考にPokémon LEGENDS Z-Aの早期購入特典と明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "09102",
+    "before": "ポケモンセンター,ポケモンセンターオンライン",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": "ポケモンセンターオンラインでも配布。",
+    "displayAfter": "ポケモンセンター　ポケモンセンターオンラインでも配布。",
+    "decision": "店頭のみを実体に対応付け、オンライン経路は補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09103",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "09104",
+    "before": "DLC「M次元ラッシュ」リリース記念",
+    "venues": [],
+    "locationNote": "DLC「M次元ラッシュ」のリリース記念配布。",
+    "displayAfter": "DLC「M次元ラッシュ」のリリース記念配布。",
+    "decision": "物理的な場所を示さないため、既存項目にない情報を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09114",
+    "before": "大会会場",
+    "venues": [
+      "wcs-2026"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンワールドチャンピオンシップス2026会場",
+    "decision": "原文の大会会場をイベント名と備考から特定。 追加実体は wcs-2026（ポケモンワールドチャンピオンシップス2026会場、tournament-venue、根拠ID 09114）。",
+    "flags": [
+      "new-venue"
+    ]
+  },
+  {
+    "id": "09115",
+    "before": "『Pokémon LEGENDS Z-A Nintendo Switch 2 Edition ＋ M次元ラッシュ』パッケージ版発売記念",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "パッケージ版の発売記念という記載から受け取り場所を特定できない。",
+    "flags": [
+      "undecided"
+    ]
+  },
+  {
+    "id": "09116",
+    "before": "ポケモンセンター,ポケモンセンターオンライン",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": "ポケモンセンターオンラインでも配布。",
+    "displayAfter": "ポケモンセンター　ポケモンセンターオンラインでも配布。",
+    "decision": "店頭のみを実体に対応付け、オンライン経路は補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09117",
+    "before": "ポケモンセンター,ポケモンセンターオンライン",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": "ポケモンセンターオンラインでも配布。",
+    "displayAfter": "ポケモンセンター　ポケモンセンターオンラインでも配布。",
+    "decision": "店頭のみを実体に対応付け、オンライン経路は補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09118",
+    "before": "Vivillon Challenge! の目標達成記念",
+    "venues": [],
+    "locationNote": "Vivillon Challenge! の目標達成記念配布。",
+    "displayAfter": "Vivillon Challenge! の目標達成記念配布。",
+    "decision": "備考には目標達成記念とある。既存項目にないチャレンジ名を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "09119",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "09120",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "09121",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "09122",
+    "before": "ポケモンセンター",
+    "venues": [
+      "pokemon-center"
+    ],
+    "locationNote": null,
+    "displayAfter": "ポケモンセンター",
+    "decision": "原文の会場・店舗を既存実体に対応付け。",
+    "flags": []
+  },
+  {
+    "id": "09123",
+    "before": "ポケモン30周年キャンペーン（第1弾）",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "ポケモン30周年キャンペーン第1弾に現地受け取りの記載がない。",
+    "flags": [
+      "undecided"
+    ]
+  },
+  {
+    "id": "09124",
+    "before": "ポケモン30周年キャンペーン（第2弾）",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "ポケモン30周年キャンペーン第2弾に現地受け取りの記載がない。",
+    "flags": [
+      "undecided"
+    ]
+  },
+  {
+    "id": "CH-BP-M1-01",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M1-02",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M1-03",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M2-01",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M2-02",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M2-03",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M3-01",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M3-02",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M3-03",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M4-01",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M4-02",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M4-03",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M5-01",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M5-02",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M5-03",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M6-01",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M6-02",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M6-03",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M7-01",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M7-02",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M7-03",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M8-01",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M8-02",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH-BP-M8-03",
+    "before": "バトルパス報酬",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名・配布方法にバトルパス、備考に獲得条件または報酬であることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH01",
+    "before": "メールボックス",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "配布方法にメールボックスと明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH02",
+    "before": "ふしぎなおくりもの",
+    "venues": [],
+    "locationNote": "ふしぎなおくりもので受け取り。",
+    "displayAfter": "ふしぎなおくりもので受け取り。",
+    "decision": "備考にはあいことばの記載がある。ゲーム内の受け取り機能名を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "CH06",
+    "before": "ふしぎなおくりもの",
+    "venues": [],
+    "locationNote": "ふしぎなおくりもので受け取り。",
+    "displayAfter": "ふしぎなおくりもので受け取り。",
+    "decision": "備考にはあいことばの記載がある。ゲーム内の受け取り機能名を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "CH07",
+    "before": "メールボックス",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考にメールボックスで受け取ることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH10",
+    "before": "メールボックス",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考にメールボックスで受け取ることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH11",
+    "before": "メールボックス",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考にメールボックスで受け取ることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH12",
+    "before": "メールボックス",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考にメールボックスで受け取ることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH13",
+    "before": "Twitch公式配信",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考にTwitchの公式配信と視聴による入手が明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH14",
+    "before": "ふしぎなおくりもの",
+    "venues": [],
+    "locationNote": "ふしぎなおくりもので受け取り。",
+    "displayAfter": "ふしぎなおくりもので受け取り。",
+    "decision": "備考にはあいことばの記載がある。ゲーム内の受け取り機能名を補足に保持。",
+    "flags": []
+  },
+  {
+    "id": "CH15",
+    "before": "月刊コロコロコミック 8月号",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名と備考に月刊コロコロコミック2026年8月号の付録と明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH16",
+    "before": "Twitch公式配信",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考にTwitchの公式配信と視聴による入手が明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH17",
+    "before": "月刊コロコロコミック 9月号",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "イベント名と備考に月刊コロコロコミック2026年9月号の付録と明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH18",
+    "before": "メールボックス",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考にメールボックスで受け取ることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH19",
+    "before": "メールボックス",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考にメールボックスで受け取ることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  },
+  {
+    "id": "CH20",
+    "before": "メールボックス",
+    "venues": [],
+    "locationNote": null,
+    "displayAfter": "",
+    "decision": "備考にメールボックスで受け取ることが明記済み。",
+    "flags": [
+      "info-elsewhere"
+    ]
+  }
+]

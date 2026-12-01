@@ -90,5 +90,45 @@
   "mister-donut-japan": {
     "name": "ミスタードーナツ（日本）",
     "category": "partner-store"
+  },
+  "jump-festa-2020": {
+    "name": "ジャンプフェスタ2020会場",
+    "category": "event-venue"
+  },
+  "world-hobby-fair-2020-winter": {
+    "name": "次世代ワールドホビーフェア '20 Winter",
+    "category": "event-venue"
+  },
+  "jump-festa-2023": {
+    "name": "ジャンプフェスタ2023会場",
+    "category": "event-venue"
+  },
+  "winter-festa-korea-2023": {
+    "name": "WinterFesta2023会場（韓国）",
+    "category": "event-venue"
+  },
+  "pokemon-town-korea-2025": {
+    "name": "ポケモンタウン2025会場（韓国）",
+    "category": "event-venue"
+  },
+  "wcs-2022": {
+    "name": "ポケモンワールドチャンピオンシップス2022会場",
+    "category": "tournament-venue"
+  },
+  "wcs-2024": {
+    "name": "ポケモンワールドチャンピオンシップス2024会場",
+    "category": "tournament-venue"
+  },
+  "pjcs-2025": {
+    "name": "ポケモンジャパンチャンピオンシップス2025会場",
+    "category": "tournament-venue"
+  },
+  "wcs-2025": {
+    "name": "ポケモンワールドチャンピオンシップス2025会場",
+    "category": "tournament-venue"
+  },
+  "wcs-2026": {
+    "name": "ポケモンワールドチャンピオンシップス2026会場",
+    "category": "tournament-venue"
   }
 }

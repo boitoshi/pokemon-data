@@ -603,6 +603,12 @@
         "ウィッシュリボン"
       ],
       "distributionLocation": "ポケモンセンター全店・ポケモンストア全店・ポケモンストアアウトレット 小矢部店",
+      "venues": [
+        "pokemon-center",
+        "pokemon-store",
+        "pokemon-store-outlet-oyabe"
+      ],
+      "locationNote": "ポケモンセンターとポケモンストアは全店、ポケモンストアアウトレットは小矢部店のみ。",
       "notes": "店舗内で「インターネットで　受け取る」を選択して受け取る。ポケモンセンター・ポケモンストア以外の場所で「インターネットで　受け取る」を選んでも受け取れない。セブン-イレブンで先行配信されたもの（id: 06085）と基本的に同じ個体。"
     },
     {
@@ -996,6 +1002,9 @@
         "クラシックリボン"
       ],
       "distributionLocation": "ポケモンセンター（「ポケモンクリスマスパーティ2014」キャンペーン）",
+      "venues": [
+        "pokemon-center"
+      ],
       "notes": "「ポケモンクリスマスパーティ2014」キャンペーンとして、シリコンバンド購入者にシリアルコードを配布。endDate はシリアルコードの有効期限。会場での無償配布（id: 06144）と同じ個体。"
     },
     {
@@ -3169,6 +3178,10 @@
         "ウィッシュリボン"
       ],
       "distributionLocation": "全国のセブン-イレブン（セブンスポット）",
+      "venues": [
+        "seven-eleven-japan"
+      ],
+      "locationNote": "全国のセブン-イレブンのセブンスポットで入手。",
       "notes": "ふしぎなおくりもの（シリアルコード）。⚠ 2016-07-09〜08-31 はシリアルコードの入力可能期間で、コードの入手は 2016-07-09〜07-15 に全国のセブン-イレブンのセブンスポットで行う必要があった。ポケモンセンター等での配布（id: 06016）は基本的に同じ個体。"
     },
     {
@@ -5434,6 +5447,9 @@
         "クラシックリボン"
       ],
       "distributionLocation": "ビッグパレットふくしま",
+      "venues": [
+        "big-palette-fukushima"
+      ],
       "notes": "会場での無償配布（1日限り）。シリコンバンド購入者向けのシリアルコード配布（id: 06027）と同じ個体。"
     },
     {
@@ -10068,6 +10084,10 @@
       "eventName": "ゲンガー（Phantom Forces 連動・北米）",
       "distributionMethod": "シリアルコード",
       "distributionLocation": "GameStop（米国）／EB Games（カナダ）",
+      "venues": [
+        "gamestop-us",
+        "eb-games-canada"
+      ],
       "startDate": "2014-10-13",
       "endDate": "2014-10-26",
       "region": [
@@ -10198,6 +10218,9 @@
       "eventName": "リザードン（SPRING 2015・英国）",
       "distributionMethod": "シリアルコード",
       "distributionLocation": "GAME（英国）",
+      "venues": [
+        "game-uk"
+      ],
       "startDate": "2015-04-03",
       "endDate": "2015-07-03",
       "region": [
@@ -10242,6 +10265,9 @@
       "eventName": "リザードン（FRÜHL. 2015・ドイツ）",
       "distributionMethod": "シリアルコード",
       "distributionLocation": "GameStop（ドイツ）",
+      "venues": [
+        "gamestop-germany"
+      ],
       "startDate": "2015-04-01",
       "endDate": "2015-07-03",
       "region": [

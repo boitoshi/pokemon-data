@@ -216,7 +216,6 @@ const OUTPUT_KEY_ORDER = [
   "eventName",
   "event",
   "distributionMethod",
-  "distributionLocation",
   "startDate",
   "endDate",
   "region",
@@ -443,7 +442,6 @@ function convertEntry(entry) {
     throw new Error(`distributionMethod が空です (managementId=${entry.managementId})`);
   }
   out.distributionMethod = applyFixMap("distributionMethod", entry.distributionMethod);
-  if (entry.distributionLocation !== "") out.distributionLocation = entry.distributionLocation;
 
   if (entry.startDate === "") {
     throw new Error(`startDate が空です (managementId=${entry.managementId})`);
@@ -835,6 +833,7 @@ function losslessValue(value) {
 const convertedEntries = ingestableRows.map((row) => convertEntry(row));
 const { warnings } = validateEntries(convertedEntries, dataset);
 const losslessGroups = new Map();
+const representativeByRow = new Map();
 for (const [index, row] of ingestableRows.entries()) {
   const key = JSON.stringify(losslessValue(Object.fromEntries(
     Object.entries(row).filter(([field]) => !MERGE_EXCLUDED_FIELDS.has(field))
@@ -843,6 +842,7 @@ for (const [index, row] of ingestableRows.entries()) {
     losslessGroups.set(key, { entry: convertedEntries[index], managementIds: [], sourcePages: [], rowCount: 0 });
   }
   const group = losslessGroups.get(key);
+  representativeByRow.set(row, group.entry);
   group.managementIds.push(row.managementId);
   group.rowCount += 1;
   const pages = [row.sourcePage, ...(Array.isArray(row.sourcePages) ? row.sourcePages : [])];
@@ -939,6 +939,7 @@ const buckets = {
 // additions 生成時（オブジェクトはspreadでコピーされ参照が変わる）より前の段階で参照を保持しておく。
 const nearDupAcceptedMembers = new Set();
 const multiVariantAcceptedMembers = new Set();
+const matchedIds = new Map();
 
 for (const [key, members] of scrapedGroups.entries()) {
   const existingGroup = anchorIndex.get(key);
@@ -948,10 +949,12 @@ for (const [key, members] of scrapedGroups.entries()) {
     const anyProtected = existingGroup.some((e) => !e.source || e.source.kind === "self" || e.source.kind === "official");
     const repScraped = members[0];
     const repExisting = existingGroup[0];
+    const existingIds = existingGroup.map((entry) => entry.id);
+    for (const member of members) matchedIds.set(member, existingIds);
     const { conflicts, info } = diffFields(repScraped, repExisting);
     const item = {
       anchor: describeAnchor(repExisting),
-      existingIds: existingGroup.map((e) => e.id),
+      existingIds,
       scrapedCount: members.length,
       // Fable finding5: 多対一マッチ（フラベベ5色等）は member を列挙し、将来の手動集約判断の材料を残す。
       members: members.length > 1 ? members.map((m) => ({ label: labelEntry(m), eventName: m.eventName })) : null,
@@ -1126,6 +1129,7 @@ if (prefixedIds.length > 0) {
 }
 
 const additions = [];
+const assignedIds = new Map(); // 代表エントリから今回の追記IDへの対応
 const nearDupAcceptedIds = []; // --accept-near-dup 経由で追加されたentryのid（ログ/レポート用）
 const multiVariantAcceptedIds = [];
 let nextSuffix = maxSuffix + 1;
@@ -1138,6 +1142,7 @@ for (const member of survivingAdds) {
   if (nearDupAcceptedMembers.has(member)) nearDupAcceptedIds.push(newId);
   if (multiVariantAcceptedMembers.has(member)) multiVariantAcceptedIds.push(newId);
   additions.push(orderEntry({ ...member, id: newId, source: { kind: "bulbapedia" } }));
+  assignedIds.set(member, newId);
 }
 
 // ---- 書き込み（!dry-run && additions.length>0 のときだけ。既存entriesはbyte不変で末尾追加） ----
@@ -1170,6 +1175,33 @@ if (dryRun) {
 const mode = dryRun ? "dry-run" : "apply";
 console.log(`\n=== upsert 計画（target: ${path.relative(root, targetPath)} / mode: ${mode}）===`);
 console.log(`scraped:${scrapedEntries.length}件 / 既存:${existingEntries.length}件`);
+
+const locationReview = { added: [], matched: [], unresolved: [] };
+for (const row of flatRows) {
+  if (typeof row.distributionLocation !== "string" || row.distributionLocation.trim() === "") continue;
+  const representative = representativeByRow.get(row);
+  const assignedId = assignedIds.get(representative);
+  const existingIds = matchedIds.get(representative);
+  const category = assignedId ? "added" : existingIds ? "matched" : "unresolved";
+  locationReview[category].push({
+    managementId: row.managementId,
+    l2Ids: assignedId ? [assignedId] : existingIds ?? [],
+    distributionLocation: row.distributionLocation,
+  });
+}
+const locationReviewSections = [
+  ["新規追加分", locationReview.added],
+  ["既存一致分", locationReview.matched],
+  ["L2 ID 未確定", locationReview.unresolved],
+];
+for (const [label, rows] of locationReviewSections) {
+  if (rows.length === 0) continue;
+  console.log(`\n[配布場所・要レビュー] ${label} ${rows.length}件`);
+  for (const { managementId, l2Ids, distributionLocation } of rows) {
+    const ids = l2Ids.length > 0 ? ` → L2 ${l2Ids.join(", ")}` : "";
+    console.log(`  - scraper ${managementId}${ids}: ${JSON.stringify(distributionLocation)}`);
+  }
+}
 
 // Fable finding4: 追加entryは英語eventName・かな metLocation 等の raw 値をそのまま持つため取り込み後の手レビュー前提。
 const addCaveat = additions.length > 0 ? "（英語eventName・かな metLocation 等 raw 値のまま。取り込み後の手レビュー前提）" : "";
@@ -1273,6 +1305,7 @@ if (reportPathArg) {
     inputRowCount: ingestableRows.length,
     scrapedGroups: [...losslessGroups.values()],
     existingCount: existingEntries.length,
+    locationReview,
     acceptNearDup,
     acceptMultiVariant,
     summary: {

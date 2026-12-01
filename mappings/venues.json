@@ -1,0 +1,94 @@
+{
+  "pokemon-center": {
+    "name": "ポケモンセンター",
+    "category": "pokemon-center"
+  },
+  "pokemon-store": {
+    "name": "ポケモンストア",
+    "category": "pokemon-center"
+  },
+  "pokemon-store-outlet-oyabe": {
+    "name": "ポケモンストアアウトレット 小矢部店",
+    "category": "pokemon-center"
+  },
+  "pokemon-center-nikke-park-town": {
+    "name": "ポケモンセンター出張所inニッケパークタウン",
+    "category": "pokemon-center"
+  },
+  "pokemon-center-singapore": {
+    "name": "ポケモンセンター（シンガポール）",
+    "category": "pokemon-center"
+  },
+  "pokemon-store-korea": {
+    "name": "韓国ポケモンストア",
+    "category": "pokemon-center"
+  },
+  "game-shop": {
+    "name": "ゲームショップ店舗",
+    "category": "game-shop"
+  },
+  "gamestop-us": {
+    "name": "GameStop（米国）",
+    "category": "game-shop"
+  },
+  "gamestop-canada": {
+    "name": "GameStop（カナダ）",
+    "category": "game-shop"
+  },
+  "gamestop-germany": {
+    "name": "GameStop（ドイツ）",
+    "category": "game-shop"
+  },
+  "eb-games-canada": {
+    "name": "EB Games（カナダ）",
+    "category": "game-shop"
+  },
+  "game-uk": {
+    "name": "GAME（英国）",
+    "category": "game-shop"
+  },
+  "theater": {
+    "name": "上映劇場",
+    "category": "theater"
+  },
+  "event-venue": {
+    "name": "イベント会場",
+    "category": "event-venue"
+  },
+  "world-hobby-fair-2011-winter": {
+    "name": "次世代ワールドホビーフェア '11Winter",
+    "category": "event-venue"
+  },
+  "big-palette-fukushima": {
+    "name": "ビッグパレットふくしま",
+    "category": "event-venue"
+  },
+  "bgs-2023": {
+    "name": "Brasil Game Show 2023",
+    "category": "event-venue"
+  },
+  "tournament-venue": {
+    "name": "大会会場",
+    "category": "tournament-venue"
+  },
+  "pjcs-2019": {
+    "name": "幕張メッセ（PJCS2019会場）",
+    "category": "tournament-venue"
+  },
+  "naic-2019": {
+    "name": "Greater Columbus Convention Center（2019年北米国際選手権会場）",
+    "category": "tournament-venue"
+  },
+  "spring-pokemon-league-korea-2017": {
+    "name": "Spring Pokémon League 会場（韓国・2017）",
+    "category": "tournament-venue"
+  },
+  "seven-eleven-japan": {
+    "name": "セブン-イレブン（日本）",
+    "category": "partner-store"
+  },
+  "mister-donut-japan": {
+    "name": "ミスタードーナツ（日本）",
+    "category": "partner-store"
+  }
+}

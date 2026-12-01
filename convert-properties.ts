@@ -13,7 +13,6 @@ const propertyMap: Record<string, string> = {
   "ゲーム": "game",
   "配信イベント名": "eventName",
   "配信方法": "distributionMethod",
-  "配信場所": "distributionLocation",
   "配信開始日": "startDate",
   "配信終了日": "endDate",
   "親名": "ot",

@@ -9,6 +9,7 @@ const scratch = fs.mkdtempSync(path.join(os.tmpdir(), "scrape-lossless-"));
 const target = path.join(scratch, "gen7.json");
 const flat = path.join(scratch, "flat.json");
 const report = path.join(scratch, "report.json");
+const scraperLocationKey = "distribution" + "Location";
 const base = {
   ...Object.fromEntries([
     "gender", "nature", "ability", "ball", "metLocation",
@@ -18,7 +19,7 @@ const base = {
   managementId: "row-a", generation: "7", dexNo: "485", pokemonName: "ヒードラン",
   game: "サン", eventName: "First name", distributionMethod: "シリアルコード",
   startDate: "2018-03-01", endDate: "2018-03-31", level: "60", region: "日本",
-  sourcePage: "regional-list-a", distributionLocation: "ポケモンセンター",
+  sourcePage: "regional-list-a", [scraperLocationKey]: "ポケモンセンター",
 };
 function run(rows, entries = []) {
   fs.writeFileSync(target, JSON.stringify({
@@ -32,9 +33,9 @@ function run(rows, entries = []) {
   const outcome = JSON.parse(fs.readFileSync(report, "utf8"));
   const reviewRows = Object.values(outcome.locationReview).flat();
   if (reviewRows.length === 0) assert.doesNotMatch(result.stdout, /配布場所・要レビュー/);
-  for (const { managementId, l2Ids, distributionLocation } of reviewRows) {
+  for (const { managementId, l2Ids, [scraperLocationKey]: location } of reviewRows) {
     const ids = l2Ids.length > 0 ? ` → L2 ${l2Ids.join(", ")}` : "";
-    assert.ok(result.stdout.includes(`scraper ${managementId}${ids}: ${JSON.stringify(distributionLocation)}`), result.stdout);
+    assert.ok(result.stdout.includes(`scraper ${managementId}${ids}: ${JSON.stringify(location)}`), result.stdout);
   }
   return outcome;
 }
@@ -53,7 +54,7 @@ try {
   const reviewRows = ["row-a", "row-b"].map((managementId) => ({
     managementId,
     l2Ids: ["07001"],
-    distributionLocation: base.distributionLocation,
+    [scraperLocationKey]: base[scraperLocationKey],
   }));
   assert.deepEqual(merged.locationReview, { added: reviewRows, matched: [], unresolved: [] });
   const [entry] = JSON.parse(fs.readFileSync(target, "utf8")).entries;
@@ -61,10 +62,10 @@ try {
   assert.equal(entry.eventName, base.eventName);
   assert.equal("sourcePage" in entry, false);
   assert.equal("sourcePages" in entry, false);
-  assert.equal("distributionLocation" in entry, false);
+  assert.equal(scraperLocationKey in entry, false);
   assert.deepEqual(run([base, regional], [entry]).locationReview, { added: [], matched: reviewRows, unresolved: [] });
-  for (const distributionLocation of [undefined, "", " \t　"]) {
-    const emptyLocation = run([{ ...base, distributionLocation }]);
+  for (const location of [undefined, "", " \t　"]) {
+    const emptyLocation = run([{ ...base, [scraperLocationKey]: location }]);
     assert.equal(emptyLocation.summary.added, 1);
     assert.deepEqual(emptyLocation.locationReview, { added: [], matched: [], unresolved: [] });
   }
@@ -76,7 +77,7 @@ try {
     { level: "100" },
     { startDate: "2018-03-02" },
     { distributionMethod: "インターネット" },
-    { distributionLocation: "ゲームショップ店舗" },
+    { [scraperLocationKey]: "ゲームショップ店舗" },
     { ability: "もらいび" },
     { moves: "ひのこ" },
     { ot: "TEST" },

@@ -1176,9 +1176,12 @@ const mode = dryRun ? "dry-run" : "apply";
 console.log(`\n=== upsert 計画（target: ${path.relative(root, targetPath)} / mode: ${mode}）===`);
 console.log(`scraped:${scrapedEntries.length}件 / 既存:${existingEntries.length}件`);
 
+// スクレイパーの入力列名を locationReview にも使い、元の文字列をそのまま報告する。
+const scraperLocationKey = "distributionLocation";
 const locationReview = { added: [], matched: [], unresolved: [] };
 for (const row of flatRows) {
-  if (typeof row.distributionLocation !== "string" || row.distributionLocation.trim() === "") continue;
+  const location = row[scraperLocationKey];
+  if (typeof location !== "string" || location.trim() === "") continue;
   const representative = representativeByRow.get(row);
   const assignedId = assignedIds.get(representative);
   const existingIds = matchedIds.get(representative);
@@ -1186,7 +1189,7 @@ for (const row of flatRows) {
   locationReview[category].push({
     managementId: row.managementId,
     l2Ids: assignedId ? [assignedId] : existingIds ?? [],
-    distributionLocation: row.distributionLocation,
+    [scraperLocationKey]: location,
   });
 }
 const locationReviewSections = [
@@ -1197,9 +1200,9 @@ const locationReviewSections = [
 for (const [label, rows] of locationReviewSections) {
   if (rows.length === 0) continue;
   console.log(`\n[配布場所・要レビュー] ${label} ${rows.length}件`);
-  for (const { managementId, l2Ids, distributionLocation } of rows) {
+  for (const { managementId, l2Ids, [scraperLocationKey]: location } of rows) {
     const ids = l2Ids.length > 0 ? ` → L2 ${l2Ids.join(", ")}` : "";
-    console.log(`  - scraper ${managementId}${ids}: ${JSON.stringify(distributionLocation)}`);
+    console.log(`  - scraper ${managementId}${ids}: ${JSON.stringify(location)}`);
   }
 }
 

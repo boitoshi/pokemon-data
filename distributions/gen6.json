@@ -602,7 +602,6 @@
       "ribbons": [
         "ウィッシュリボン"
       ],
-      "distributionLocation": "ポケモンセンター全店・ポケモンストア全店・ポケモンストアアウトレット 小矢部店",
       "venues": [
         "pokemon-center",
         "pokemon-store",
@@ -1001,7 +1000,6 @@
       "ribbons": [
         "クラシックリボン"
       ],
-      "distributionLocation": "ポケモンセンター（「ポケモンクリスマスパーティ2014」キャンペーン）",
       "venues": [
         "pokemon-center"
       ],
@@ -3177,7 +3175,6 @@
       "ribbons": [
         "ウィッシュリボン"
       ],
-      "distributionLocation": "全国のセブン-イレブン（セブンスポット）",
       "venues": [
         "seven-eleven-japan"
       ],
@@ -5446,7 +5443,6 @@
       "ribbons": [
         "クラシックリボン"
       ],
-      "distributionLocation": "ビッグパレットふくしま",
       "venues": [
         "big-palette-fukushima"
       ],
@@ -10083,7 +10079,6 @@
       ],
       "eventName": "ゲンガー（Phantom Forces 連動・北米）",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "GameStop（米国）／EB Games（カナダ）",
       "venues": [
         "gamestop-us",
         "eb-games-canada"
@@ -10130,7 +10125,6 @@
       ],
       "eventName": "ゲンガー（Phantom Forces 連動・欧州）",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "GAME（英国）ほか欧州各国の店舗",
       "startDate": "2014-10-15",
       "endDate": "2014-11-05",
       "region": [
@@ -10161,7 +10155,13 @@
       "source": {
         "kind": "self",
         "note": "Serebii イベントDB（events/dex/094）の各地域行による。"
-      }
+      },
+      "venues": [
+        "game-uk",
+        "gamemania",
+        "gamestop-nordics"
+      ],
+      "locationNote": "ほか、ドイツ・フランス・イタリア・スペイン・ギリシャなど欧州各国のゲーム店でも配布された（国ごとに店舗網が異なる）。スペインでは GAME 店舗の Nintendo Zone でも受け取れた。"
     },
     {
       "id": "06267",
@@ -10217,7 +10217,6 @@
       ],
       "eventName": "リザードン（SPRING 2015・英国）",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "GAME（英国）",
       "venues": [
         "game-uk"
       ],
@@ -10264,7 +10263,6 @@
       ],
       "eventName": "リザードン（FRÜHL. 2015・ドイツ）",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "GameStop（ドイツ）",
       "venues": [
         "gamestop-germany"
       ],
@@ -10309,7 +10307,6 @@
       ],
       "eventName": "リザードン（Olleh TV・韓国）",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "Olleh TV 配布（韓国）",
       "startDate": "2015-05-10",
       "endDate": "2015-06-14",
       "region": [

@@ -53,7 +53,7 @@
       "world-hobby-fair-2011-winter"
     ],
     "locationNote": "京セラドーム大阪は1/16、幕張メッセは1/22〜23、ナゴヤドームは1/30、福岡Yahoo!JAPANドームは2/6。",
-    "displayAfter": "次世代ワールドホビーフェア '11Winter　京セラドーム大阪は1/16、幕張メッセは1/22〜23、ナゴヤドームは1/30、福岡Yahoo!JAPANドームは2/6。",
+    "displayAfter": "次世代ワールドホビーフェア '11Winter 京セラドーム大阪は1/16、幕張メッセは1/22〜23、ナゴヤドームは1/30、福岡Yahoo!JAPANドームは2/6。",
     "decision": "開催回を実体とし、各会場と日程の対応を補足に保持。",
     "flags": []
   },
@@ -75,7 +75,7 @@
       "pokemon-store-outlet-oyabe"
     ],
     "locationNote": "ポケモンセンターとポケモンストアは全店、ポケモンストアアウトレットは小矢部店のみ。",
-    "displayAfter": "ポケモンセンター・ポケモンストア・ポケモンストアアウトレット 小矢部店　ポケモンセンターとポケモンストアは全店、ポケモンストアアウトレットは小矢部店のみ。",
+    "displayAfter": "ポケモンセンター・ポケモンストア・ポケモンストアアウトレット 小矢部店 ポケモンセンターとポケモンストアは全店、ポケモンストアアウトレットは小矢部店のみ。",
     "decision": "全店と小矢部店限定の係り先を保持。",
     "flags": [
       "multi-venue-note"
@@ -101,7 +101,7 @@
       "seven-eleven-japan"
     ],
     "locationNote": "全国のセブン-イレブンのセブンスポットで入手。",
-    "displayAfter": "セブン-イレブン（日本）　全国のセブン-イレブンのセブンスポットで入手。",
+    "displayAfter": "セブン-イレブン（日本） 全国のセブン-イレブンのセブンスポットで入手。",
     "decision": "全国の範囲とセブンスポットでの入手を補足に保持。",
     "flags": []
   },
@@ -131,12 +131,16 @@
   {
     "id": "06266",
     "before": "GAME（英国）ほか欧州各国の店舗",
-    "venues": [],
-    "locationNote": null,
-    "displayAfter": "",
-    "decision": "英国のGAME以外の欧州各国の店舗名が出典で未確認。",
+    "venues": [
+      "game-uk",
+      "gamemania",
+      "gamestop-nordics"
+    ],
+    "locationNote": "ほか、ドイツ・フランス・イタリア・スペイン・ギリシャなど欧州各国のゲーム店でも配布された（国ごとに店舗網が異なる）。スペインでは GAME 店舗の Nintendo Zone でも受け取れた。",
+    "displayAfter": "GAME（英国）・Game Mania（ベルギー・オランダ）・GameStop（北欧） ほか、ドイツ・フランス・イタリア・スペイン・ギリシャなど欧州各国のゲーム店でも配布された（国ごとに店舗網が異なる）。スペインでは GAME 店舗の Nintendo Zone でも受け取れた。",
+    "decision": "PR2 は要判断。英国のGAME以外の欧州各国の店舗名が出典で未確認。 PR4 で解決。公式告知は現存せず、二次情報で確認した店舗網は約20か国に及ぶ。レコード出典の Serebii の要約にある3系統（英国の GAME、Game Mania、北欧の GameStop）を実体化し、残りの配布範囲は locationNote に保持。スペインの GAME は要約の3系統に含まれず、GAME 店舗の Nintendo Zone で受け取れた旨を locationNote に記載したため、game-spain は実体に加えていない。 追加実体は gamemania（Game Mania（ベルギー・オランダ）、game-shop、根拠ID 06266, 08092）、gamestop-nordics（GameStop（北欧）、game-shop、根拠ID 06266）。",
     "flags": [
-      "undecided"
+      "new-venue"
     ]
   },
   {
@@ -247,7 +251,7 @@
       "pokemon-store"
     ],
     "locationNote": "全国のポケモンセンターとポケモンストアが対象。",
-    "displayAfter": "ポケモンセンター・ポケモンストア　全国のポケモンセンターとポケモンストアが対象。",
+    "displayAfter": "ポケモンセンター・ポケモンストア 全国のポケモンセンターとポケモンストアが対象。",
     "decision": "全国の範囲を補足に保持。",
     "flags": [
       "multi-venue-note"
@@ -500,7 +504,7 @@
       "theater"
     ],
     "locationNote": "劇場入場者特典として配布。",
-    "displayAfter": "上映劇場　劇場入場者特典として配布。",
+    "displayAfter": "上映劇場 劇場入場者特典として配布。",
     "decision": "原文の劇場を08016と同じ上映劇場に対応付け、入場者特典であることを補足に保持。",
     "flags": []
   },
@@ -583,7 +587,7 @@
       "pokemon-center"
     ],
     "locationNote": "ポケモンセンターオンラインでも配布。",
-    "displayAfter": "ポケモンセンター　ポケモンセンターオンラインでも配布。",
+    "displayAfter": "ポケモンセンター ポケモンセンターオンラインでも配布。",
     "decision": "店頭のみを実体に対応付け、オンライン経路は補足に保持。",
     "flags": []
   },
@@ -663,7 +667,7 @@
       "gamestop-us"
     ],
     "locationNote": "米国では GameStop 店舗で PokémonPass を利用。他の国ではゲームショップのオンラインストアでシリアルコードを配布。",
-    "displayAfter": "GameStop（米国）　米国では GameStop 店舗で PokémonPass を利用。他の国ではゲームショップのオンラインストアでシリアルコードを配布。",
+    "displayAfter": "GameStop（米国） 米国では GameStop 店舗で PokémonPass を利用。他の国ではゲームショップのオンラインストアでシリアルコードを配布。",
     "decision": "備考に従って米国の物理店舗網を特定し、他国のオンライン経路との対応を保持。",
     "flags": []
   },
@@ -814,7 +818,7 @@
       "game-shop"
     ],
     "locationNote": "全国のテレビゲーム取り扱い店が対象。コンビニエンスストアや、一部店舗を除く。",
-    "displayAfter": "ゲームショップ店舗　全国のテレビゲーム取り扱い店が対象。コンビニエンスストアや、一部店舗を除く。",
+    "displayAfter": "ゲームショップ店舗 全国のテレビゲーム取り扱い店が対象。コンビニエンスストアや、一部店舗を除く。",
     "decision": "原文の対象範囲と除外条件を補足に保持。オンライン配布は備考に明記済み。",
     "flags": []
   },
@@ -825,7 +829,7 @@
       "game-shop"
     ],
     "locationNote": "全国のテレビゲーム取り扱い店が対象。コンビニエンスストアや、一部店舗を除く。",
-    "displayAfter": "ゲームショップ店舗　全国のテレビゲーム取り扱い店が対象。コンビニエンスストアや、一部店舗を除く。",
+    "displayAfter": "ゲームショップ店舗 全国のテレビゲーム取り扱い店が対象。コンビニエンスストアや、一部店舗を除く。",
     "decision": "原文の対象範囲と除外条件を補足に保持。オンライン配布は備考に明記済み。",
     "flags": []
   },
@@ -1196,12 +1200,20 @@
   {
     "id": "08092",
     "before": "海外ゲームショップおよびオンラインストア",
-    "venues": [],
-    "locationNote": null,
-    "displayAfter": "",
-    "decision": "物理店舗網が出典で特定できていない。",
+    "venues": [
+      "gamestop-us",
+      "gamestop-canada",
+      "game-uk",
+      "game-spain",
+      "gamemania",
+      "micromania",
+      "gamestop-europe"
+    ],
+    "locationNote": "各国の店舗とオンラインストアでコードカードを配布。",
+    "displayAfter": "GameStop（米国）・GameStop（カナダ）・GAME（英国）・GAME（スペイン）・Game Mania（ベルギー・オランダ）・Micromania（フランス）・GameStop（欧州） 各国の店舗とオンラインストアでコードカードを配布。",
+    "decision": "PR2 は要判断。物理店舗網が出典で特定できていない。 PR4 で解決。二次情報2件で国別の店舗網を確認し、公式情報で配布期間を確認。ドイツなど複数国の GameStop を gamestop-germany で代表させると表示が実際の配布範囲より狭くなるため、欧州括りの gamestop-europe を新設。 追加実体は gamemania（Game Mania（ベルギー・オランダ）、game-shop、根拠ID 06266, 08092）、game-spain（GAME（スペイン）、game-shop、根拠ID 08092）、micromania（Micromania（フランス）、game-shop、根拠ID 08092）、gamestop-europe（GameStop（欧州）、game-shop、根拠ID 08092）。",
     "flags": [
-      "undecided"
+      "new-venue"
     ]
   },
   {
@@ -1262,7 +1274,7 @@
       "pokemon-center"
     ],
     "locationNote": "ポケモンセンターオンラインでも配布。",
-    "displayAfter": "ポケモンセンター　ポケモンセンターオンラインでも配布。",
+    "displayAfter": "ポケモンセンター ポケモンセンターオンラインでも配布。",
     "decision": "店頭のみを実体に対応付け、オンライン経路は補足に保持。",
     "flags": []
   },
@@ -1304,7 +1316,7 @@
       "game-shop"
     ],
     "locationNote": "ゲームショップ各店舗で配布。",
-    "displayAfter": "ゲームショップ店舗　ゲームショップ各店舗で配布。",
+    "displayAfter": "ゲームショップ店舗 ゲームショップ各店舗で配布。",
     "decision": "ゲームショップ店舗に対応付け、原文の「各店舗」を補足に保持。",
     "flags": []
   },
@@ -1396,12 +1408,14 @@
   {
     "id": "09021",
     "before": "大会会場付近,FantasyTeam登録者",
-    "venues": [],
-    "locationNote": null,
-    "displayAfter": "",
-    "decision": "大会会場付近とFantasyTeam登録者の条件の係り先・関係が出典で未確認。",
+    "venues": [
+      "wcs-2023"
+    ],
+    "locationNote": "横浜みなとみらい地区（JR桜木町駅前広場・横浜赤レンガ倉庫イベント広場、ポケモンアクティビティゾーン）でコードカードを配布（登録不要・先着順、なくなり次第終了）。Fantasy Team 特設サイトにチーム登録した先着10,000人にもコードが配られた。",
+    "displayAfter": "ポケモンワールドチャンピオンシップス2023会場 横浜みなとみらい地区（JR桜木町駅前広場・横浜赤レンガ倉庫イベント広場、ポケモンアクティビティゾーン）でコードカードを配布（登録不要・先着順、なくなり次第終了）。Fantasy Team 特設サイトにチーム登録した先着10,000人にもコードが配られた。",
+    "decision": "PR2 は要判断。大会会場付近とFantasyTeam登録者の条件の係り先・関係が出典で未確認。 PR4 で解決。出典を確認し、Fantasy Team 登録は別経路であるオンライン配布（登録した先着10,000人）の条件と確定。会場配布は登録不要・先着順で、オーナー確認と公式発表を伝える報道で裏付けた。 追加実体は wcs-2023（ポケモンワールドチャンピオンシップス2023会場、tournament-venue、根拠ID 09021）。",
     "flags": [
-      "undecided"
+      "new-venue"
     ]
   },
   {
@@ -1440,7 +1454,7 @@
       "bgs-2023"
     ],
     "locationNote": "米国・カナダでは GameStop 店舗、ブラジルでは BGS 2023 の Nintendo ブースで配布。",
-    "displayAfter": "GameStop（米国）・GameStop（カナダ）・Brasil Game Show 2023　米国・カナダでは GameStop 店舗、ブラジルでは BGS 2023 の Nintendo ブースで配布。",
+    "displayAfter": "GameStop（米国）・GameStop（カナダ）・Brasil Game Show 2023 米国・カナダでは GameStop 店舗、ブラジルでは BGS 2023 の Nintendo ブースで配布。",
     "decision": "原文の順に実体を対応付け、備考で確認できる地域と会場の対応を保持。",
     "flags": [
       "multi-venue-note"
@@ -1553,7 +1567,7 @@
       "winter-festa-korea-2023"
     ],
     "locationNote": "韓国の PokémonWinterfestaTournament のサブイベントで配布。",
-    "displayAfter": "WinterFesta2023会場（韓国）　韓国の PokémonWinterfestaTournament のサブイベントで配布。",
+    "displayAfter": "WinterFesta2023会場（韓国） 韓国の PokémonWinterfestaTournament のサブイベントで配布。",
     "decision": "イベント名と備考から韓国の大会のサブイベントを特定。 追加実体は winter-festa-korea-2023（WinterFesta2023会場（韓国）、event-venue、根拠ID 09053）。",
     "flags": [
       "new-venue"
@@ -1746,7 +1760,7 @@
       "pokemon-center"
     ],
     "locationNote": "ポケモンセンターオンラインでも配布。",
-    "displayAfter": "ポケモンセンター　ポケモンセンターオンラインでも配布。",
+    "displayAfter": "ポケモンセンター ポケモンセンターオンラインでも配布。",
     "decision": "店頭のみを実体に対応付け、オンライン経路は補足に保持。",
     "flags": []
   },
@@ -2001,7 +2015,7 @@
       "pokemon-center"
     ],
     "locationNote": "ポケモンセンターオンラインでも配布。",
-    "displayAfter": "ポケモンセンター　ポケモンセンターオンラインでも配布。",
+    "displayAfter": "ポケモンセンター ポケモンセンターオンラインでも配布。",
     "decision": "店頭のみを実体に対応付け、オンライン経路は補足に保持。",
     "flags": []
   },
@@ -2041,7 +2055,7 @@
       "pokemon-center"
     ],
     "locationNote": "ポケモンセンターオンラインでも配布。",
-    "displayAfter": "ポケモンセンター　ポケモンセンターオンラインでも配布。",
+    "displayAfter": "ポケモンセンター ポケモンセンターオンラインでも配布。",
     "decision": "店頭のみを実体に対応付け、オンライン経路は補足に保持。",
     "flags": []
   },
@@ -2082,12 +2096,10 @@
     "id": "09115",
     "before": "『Pokémon LEGENDS Z-A Nintendo Switch 2 Edition ＋ M次元ラッシュ』パッケージ版発売記念",
     "venues": [],
-    "locationNote": null,
-    "displayAfter": "",
-    "decision": "パッケージ版の発売記念という記載から受け取り場所を特定できない。",
-    "flags": [
-      "undecided"
-    ]
+    "locationNote": "『Pokémon LEGENDS Z-A Nintendo Switch 2 Edition ＋ M次元ラッシュ』パッケージ版の発売を記念した配布。",
+    "displayAfter": "『Pokémon LEGENDS Z-A Nintendo Switch 2 Edition ＋ M次元ラッシュ』パッケージ版の発売を記念した配布。",
+    "decision": "PR2 は要判断。パッケージ版の発売記念という記載から受け取り場所を特定できない。 PR4 で解決。任天堂公式で、旧文字列がパッケージ版の発売記念という配布名目を示し、受け取りはインターネット配信のみと確認。名目を locationNote に保持。",
+    "flags": []
   },
   {
     "id": "09116",
@@ -2096,7 +2108,7 @@
       "pokemon-center"
     ],
     "locationNote": "ポケモンセンターオンラインでも配布。",
-    "displayAfter": "ポケモンセンター　ポケモンセンターオンラインでも配布。",
+    "displayAfter": "ポケモンセンター ポケモンセンターオンラインでも配布。",
     "decision": "店頭のみを実体に対応付け、オンライン経路は補足に保持。",
     "flags": []
   },
@@ -2107,7 +2119,7 @@
       "pokemon-center"
     ],
     "locationNote": "ポケモンセンターオンラインでも配布。",
-    "displayAfter": "ポケモンセンター　ポケモンセンターオンラインでも配布。",
+    "displayAfter": "ポケモンセンター ポケモンセンターオンラインでも配布。",
     "decision": "店頭のみを実体に対応付け、オンライン経路は補足に保持。",
     "flags": []
   },
@@ -2168,23 +2180,19 @@
     "id": "09123",
     "before": "ポケモン30周年キャンペーン（第1弾）",
     "venues": [],
-    "locationNote": null,
-    "displayAfter": "",
-    "decision": "ポケモン30周年キャンペーン第1弾に現地受け取りの記載がない。",
-    "flags": [
-      "undecided"
-    ]
+    "locationNote": "ポケモン30周年キャンペーン（第1弾）",
+    "displayAfter": "ポケモン30周年キャンペーン（第1弾）",
+    "decision": "PR2 は要判断。ポケモン30周年キャンペーン第1弾に現地受け取りの記載がない。 PR4 で解決。ポケモン公式で、旧文字列がキャンペーン名を示し、受け取りはあいことば入力のみと確認。キャンペーン名を locationNote に保持。",
+    "flags": []
   },
   {
     "id": "09124",
     "before": "ポケモン30周年キャンペーン（第2弾）",
     "venues": [],
-    "locationNote": null,
-    "displayAfter": "",
-    "decision": "ポケモン30周年キャンペーン第2弾に現地受け取りの記載がない。",
-    "flags": [
-      "undecided"
-    ]
+    "locationNote": "ポケモン30周年キャンペーン（第2弾）",
+    "displayAfter": "ポケモン30周年キャンペーン（第2弾）",
+    "decision": "PR2 は要判断。ポケモン30周年キャンペーン第2弾に現地受け取りの記載がない。 PR4 で解決。ポケモン公式で、旧文字列がキャンペーン名を示し、受け取りはあいことば入力のみと確認。キャンペーン名を locationNote に保持。",
+    "flags": []
   },
   {
     "id": "CH-BP-M1-01",

@@ -23,7 +23,6 @@ const regionsMap = readJson("mappings/regions.json");
 const methodsMap = readJson("mappings/distribution-methods.json");
 const ballsMap = readJson("mappings/balls.json");
 const venuesMap = readJson("mappings/venues.json");
-const venueMigrationBefore = readJson("audits/venue-migration/before.json");
 const venueCategories = new Set([
   "pokemon-center", "game-shop", "theater", "event-venue", "tournament-venue", "partner-store",
 ]);
@@ -171,14 +170,6 @@ for (const fileName of files) {
       }
     }
 
-    if ("distributionLocation" in entry) {
-      if (!Object.hasOwn(venueMigrationBefore, entry.id)) {
-        throw new Error(`${where}: distributionLocation の新規追加は禁止です。venues / locationNote を使用してください`);
-      }
-      if (entry.distributionLocation !== venueMigrationBefore[entry.id]) {
-        throw new Error(`${where}: distributionLocation が移行基準のスナップショットとずれています。意図した修正なら audits/venue-migration/before.json も更新してください`);
-      }
-    }
     if ("venues" in entry) {
       if (!Array.isArray(entry.venues) || entry.venues.some((slug) => typeof slug !== "string")) {
         throw new Error(`${where}: venues は文字列の配列である必要があります`);

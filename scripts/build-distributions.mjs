@@ -110,7 +110,6 @@ const OUTPUT_KEY_ORDER = [
   "winner",
   "winnerX",
   "distributionMethod",
-  "distributionLocation",
   "venues",
   "locationNote",
   "venueCategories",
@@ -287,7 +286,6 @@ const KNOWN_ENTRY_KEYS = new Set([
   "eventName",
   "event",
   "distributionMethod",
-  "distributionLocation",
   "venues",
   "locationNote",
   "startDate",
@@ -352,7 +350,6 @@ function convertEntry(entry, generation) {
   Object.assign(out, convertTournamentFields(entry, managementId));
 
   out.distributionMethod = entry.distributionMethod;
-  if (entry.distributionLocation !== undefined) out.distributionLocation = entry.distributionLocation;
   if (entry.venues !== undefined) {
     out.venues = entry.venues;
     const categories = entry.venues.map((slug) => {

@@ -17,7 +17,7 @@ const existing = {
 };
 const row = {
   ...Object.fromEntries([
-    "distributionLocation", "region", "level", "gender", "nature", "ability", "ball",
+    "region", "level", "gender", "nature", "ability", "ball",
     "metLocation", "heldItem", "teraType", "shiny", "ot", "trainerId", "moves", "specialMoves",
     "ribbons", "evs", "gigantamax", "alpha", "password", "notes", "postUrl",
   ].map((key) => [key, ""])),

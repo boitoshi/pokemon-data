@@ -2036,7 +2036,6 @@
       ],
       "eventName": "モンスターボール Plus特典 ミュウ",
       "distributionMethod": "モンスターボール Plus",
-      "distributionLocation": "モンスターボール Plus",
       "startDate": "2018-11-16",
       "region": [
         "全世界"
@@ -2071,7 +2070,6 @@
       ],
       "eventName": "モンスターボール Plus特典 ミュウ（中国本土）",
       "distributionMethod": "モンスターボール Plus",
-      "distributionLocation": "モンスターボール Plus",
       "startDate": "2024-09-26",
       "endDate": "2026-05-15",
       "region": [
@@ -2584,7 +2582,6 @@
       ],
       "eventName": "PJCS2018チャンピオンの　ニドクイン",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "幕張メッセ（PJCS2019会場）",
       "venues": [
         "pjcs-2019"
       ],
@@ -6314,7 +6311,6 @@
       ],
       "eventName": "化ける！ピカピカゴーストパーティ！",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "ポケモンセンター・ポケモンストア",
       "venues": [
         "pokemon-center",
         "pokemon-store"
@@ -6346,7 +6342,6 @@
       ],
       "eventName": "2018年世界チャンピオン Paulのトリトドン",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "Greater Columbus Convention Center（2019年北米国際選手権会場）",
       "venues": [
         "naic-2019"
       ],
@@ -6386,7 +6381,6 @@
       ],
       "eventName": "カプ・コケコ（Spring Pokémon League・韓国）",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "Spring Pokémon League 会場（韓国）",
       "venues": [
         "spring-pokemon-league-korea-2017"
       ],
@@ -6433,7 +6427,6 @@
       ],
       "eventName": "ミックスオレを持ったピカチュウ",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "全国のポケモンセンター・ポケモンストア",
       "venues": [
         "pokemon-center",
         "pokemon-store"

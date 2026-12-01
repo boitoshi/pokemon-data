@@ -2445,7 +2445,6 @@
       ],
       "eventName": "GameStop Raikou",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "GameStop店舗（米国・カナダ）",
       "venues": [
         "gamestop-us",
         "gamestop-canada"
@@ -2493,7 +2492,6 @@
       ],
       "eventName": "GameStop Entei",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "GameStop店舗（米国・カナダ）",
       "venues": [
         "gamestop-us",
         "gamestop-canada"
@@ -2541,7 +2539,6 @@
       ],
       "eventName": "GameStop Suicune",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "GameStop店舗（米国・カナダ）",
       "venues": [
         "gamestop-us",
         "gamestop-canada"
@@ -2639,7 +2636,6 @@
       ],
       "eventName": "GameStop Pichu",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "GameStop店舗（米国）",
       "venues": [
         "gamestop-us"
       ],

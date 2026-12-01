@@ -26,7 +26,6 @@
         "schedule": "2026-04-08〜2026-08-31"
       },
       "distributionMethod": "メールボックス",
-      "distributionLocation": "メールボックス",
       "startDate": "2026-04-08",
       "endDate": "2026-08-31",
       "region": [
@@ -60,7 +59,6 @@
         "schedule": "2026-04-08〜2026-08-31"
       },
       "distributionMethod": "あいことば",
-      "distributionLocation": "ふしぎなおくりもの",
       "locationNote": "ふしぎなおくりもので受け取り。",
       "startDate": "2026-04-08",
       "endDate": "2026-08-31",
@@ -130,7 +128,6 @@
         "schedule": "2026-04-08〜2026-05-13"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-04-08",
       "endDate": "2026-05-13",
       "region": [
@@ -164,7 +161,6 @@
         "schedule": "2026-04-08〜2026-05-13"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-04-08",
       "endDate": "2026-05-13",
       "region": [
@@ -199,7 +195,6 @@
         "schedule": "2026-04-08〜2026-05-13"
       },
       "distributionMethod": "バトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-04-08",
       "endDate": "2026-05-13",
       "region": [
@@ -269,7 +264,6 @@
         "schedule": "2026-05-13〜2026-06-17"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-05-13",
       "endDate": "2026-06-17",
       "region": [
@@ -304,7 +298,6 @@
         "schedule": "2026-05-13〜2026-06-17"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-05-13",
       "endDate": "2026-06-17",
       "region": [
@@ -339,7 +332,6 @@
         "schedule": "2026-05-13〜2026-06-17"
       },
       "distributionMethod": "バトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-05-13",
       "endDate": "2026-06-17",
       "region": [
@@ -374,7 +366,6 @@
         "schedule": "2026-06-17〜2026-07-08"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-06-17",
       "endDate": "2026-07-08",
       "region": [
@@ -409,7 +400,6 @@
         "schedule": "2026-06-17〜2026-07-08"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-06-17",
       "endDate": "2026-07-08",
       "region": [
@@ -444,7 +434,6 @@
         "schedule": "2026-06-17〜2026-07-08"
       },
       "distributionMethod": "バトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-06-17",
       "endDate": "2026-07-08",
       "region": [
@@ -479,7 +468,6 @@
         "schedule": "2026-07-08〜2026-08-05"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-07-08",
       "endDate": "2026-08-05",
       "region": [
@@ -514,7 +502,6 @@
         "schedule": "2026-07-08〜2026-08-05"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-07-08",
       "endDate": "2026-08-05",
       "region": [
@@ -549,7 +536,6 @@
         "schedule": "2026-07-08〜2026-08-05"
       },
       "distributionMethod": "バトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-07-08",
       "endDate": "2026-08-05",
       "region": [
@@ -686,7 +672,6 @@
         "schedule": "2026-06-06〜2026-06-14"
       },
       "distributionMethod": "あいことば",
-      "distributionLocation": "ふしぎなおくりもの",
       "locationNote": "ふしぎなおくりもので受け取り。",
       "startDate": "2026-06-06",
       "endDate": "2026-06-14",
@@ -726,7 +711,6 @@
         "schedule": "2026-06-17〜2026-09-02"
       },
       "distributionMethod": "プレイ特典",
-      "distributionLocation": "メールボックス",
       "startDate": "2026-06-17",
       "endDate": "2026-09-02",
       "region": [
@@ -761,7 +745,6 @@
         "schedule": "2026-08-05〜2026-09-09"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-08-05",
       "endDate": "2026-09-09",
       "region": [
@@ -801,7 +784,6 @@
         "schedule": "2026-08-05〜2026-09-09"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-08-05",
       "endDate": "2026-09-09",
       "region": [
@@ -841,7 +823,6 @@
         "schedule": "2026-08-05〜2026-09-09"
       },
       "distributionMethod": "バトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-08-05",
       "endDate": "2026-09-09",
       "region": [
@@ -881,7 +862,6 @@
         "schedule": "2026-09-09〜2026-10-07"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-09-09",
       "endDate": "2026-10-07",
       "region": [
@@ -921,7 +901,6 @@
         "schedule": "2026-09-09〜2026-10-07"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-09-09",
       "endDate": "2026-10-07",
       "region": [
@@ -961,7 +940,6 @@
         "schedule": "2026-09-09〜2026-10-07"
       },
       "distributionMethod": "バトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-09-09",
       "endDate": "2026-10-07",
       "region": [
@@ -1001,7 +979,6 @@
         "schedule": "2026-08-21〜2026-08-24"
       },
       "distributionMethod": "大会参加賞",
-      "distributionLocation": "メールボックス",
       "startDate": "2026-08-21",
       "endDate": "2026-08-24",
       "region": [
@@ -1042,7 +1019,6 @@
         "schedule": "2026-09-18〜2026-09-21"
       },
       "distributionMethod": "大会参加賞",
-      "distributionLocation": "メールボックス",
       "startDate": "2026-09-18",
       "endDate": "2026-09-21",
       "region": [
@@ -1084,7 +1060,6 @@
         "schedule": "2026-09-25〜2026-09-28"
       },
       "distributionMethod": "大会参加賞",
-      "distributionLocation": "メールボックス",
       "startDate": "2026-09-25",
       "endDate": "2026-09-28",
       "region": [
@@ -1121,7 +1096,6 @@
         "location": "アメリカ・カリフォルニア州サンフランシスコ"
       },
       "distributionMethod": "Twitch Drops",
-      "distributionLocation": "Twitch公式配信",
       "startDate": "2026-08-29",
       "endDate": "2026-09-04",
       "region": [
@@ -1159,7 +1133,6 @@
         "location": "韓国・ソウル COEX"
       },
       "distributionMethod": "あいことば",
-      "distributionLocation": "ふしぎなおくりもの",
       "locationNote": "ふしぎなおくりもので受け取り。",
       "startDate": "2026-05-24",
       "endDate": "2026-05-31",
@@ -1204,7 +1177,6 @@
       ],
       "eventName": "月刊コロコロコミック2026年8月号のルカリオ",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "月刊コロコロコミック 8月号",
       "startDate": "2026-07-15",
       "endDate": "2026-08-14",
       "region": [
@@ -1249,7 +1221,6 @@
         "year": 2026
       },
       "distributionMethod": "Twitch Drops",
-      "distributionLocation": "Twitch公式配信",
       "startDate": "2026-06-12",
       "endDate": "2026-06-19",
       "region": [
@@ -1291,7 +1262,6 @@
       ],
       "eventName": "月刊コロコロコミック2026年9月号のリザードン",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "月刊コロコロコミック 9月号",
       "startDate": "2026-08-12",
       "endDate": "2026-09-11",
       "region": [
@@ -1337,7 +1307,6 @@
         "schedule": "2026-10-07〜2026-11-04"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-10-07",
       "endDate": "2026-11-04",
       "region": [
@@ -1373,7 +1342,6 @@
         "schedule": "2026-10-07〜2026-11-04"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-10-07",
       "endDate": "2026-11-04",
       "region": [
@@ -1409,7 +1377,6 @@
         "schedule": "2026-10-07〜2026-11-04"
       },
       "distributionMethod": "バトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-10-07",
       "endDate": "2026-11-04",
       "region": [
@@ -1445,7 +1412,6 @@
         "schedule": "2026-11-04〜2026-12-02"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-11-04",
       "endDate": "2026-12-02",
       "region": [
@@ -1481,7 +1447,6 @@
         "schedule": "2026-11-04〜2026-12-02"
       },
       "distributionMethod": "プレミアムバトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-11-04",
       "endDate": "2026-12-02",
       "region": [
@@ -1517,7 +1482,6 @@
         "schedule": "2026-11-04〜2026-12-02"
       },
       "distributionMethod": "バトルパス",
-      "distributionLocation": "バトルパス報酬",
       "startDate": "2026-11-04",
       "endDate": "2026-12-02",
       "region": [
@@ -1553,7 +1517,6 @@
         "schedule": "2026-10-23〜2026-10-26"
       },
       "distributionMethod": "大会参加賞",
-      "distributionLocation": "メールボックス",
       "startDate": "2026-10-23",
       "endDate": "2026-10-26",
       "region": [
@@ -1589,7 +1552,6 @@
         "schedule": "2026-10-30〜2026-11-02"
       },
       "distributionMethod": "大会参加賞",
-      "distributionLocation": "メールボックス",
       "startDate": "2026-10-30",
       "endDate": "2026-11-02",
       "region": [
@@ -1627,7 +1589,6 @@
         "schedule": "2026-11-20〜2026-11-23"
       },
       "distributionMethod": "大会参加賞",
-      "distributionLocation": "メールボックス",
       "startDate": "2026-11-20",
       "endDate": "2026-11-23",
       "region": [

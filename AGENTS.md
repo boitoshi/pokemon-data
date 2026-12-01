@@ -22,7 +22,7 @@
 - `trainers/` — ジムリーダー・四天王の名簿と手持ちの正本（詳細は `trainers/README.md`）
 - `tcg/releases.json` — ポケモンカードゲームの発売スケジュール正本（手書き。content-hub `scripts/generate_pokeca_releases_html.py` が読む）
 - `audits/` — 確認記録（証拠記録。現在は第3世代配信の受け取り経路。配信正本は変更しない）
-- `audits/venue-migration/` — 配布場所の移行基準スナップショットと確認記録
+- `audits/venue-migration/` — 配布場所の移行台帳と確認記録
 - `schemas/data-contracts.json` — 主要データファイルの必須キー・最小件数の契約（`scripts/validate-data.mjs` が読む）
 - `build/pokemon.json` — 上記を join した成果物（L3・コミット方式）
 - `build/abbreviations.json` — ゲーム名・配布方法の略称対照表（L3・コミット方式。`scripts/build-abbreviations.mjs` で生成。content-hub `scripts/sync-distribution-apps.py` が読む）
@@ -40,6 +40,7 @@
 ## 編集ルール
 
 - `distributions/*.json` が配信データの正本。他リポジトリの配信データを直接編集しない
+- 配布場所は `venues` にマスターのスラッグ、`locationNote` に読者向けの補足を書く。取り込み元の場所文字列は `locationReview` で確認する
 - `build/` は生成物。手で編集せず、ソース側を直してから再生成する
 - **統合・削除した配信の `id` は使い回さない**（備考の「（id: …）」参照や公開ページの URL が別の配信を指してしまう。2026-09-28 に 09114 で実例。`npm run validate` が参照先のポケモン違いを止める）
 - `notes` は読者向けの備考だけ。確認日は `verified`、出典URLは `references`、統合などの作業メモは git 履歴に残す

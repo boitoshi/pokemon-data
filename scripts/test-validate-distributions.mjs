@@ -14,8 +14,6 @@ try {
   for (const dir of ["distributions", "pokemon", "games", "abilities", "mappings"]) {
     fs.cpSync(path.join(root, dir), path.join(temp, dir), { recursive: true });
   }
-  const auditDir = "audits/venue-migration";
-  fs.cpSync(path.join(root, auditDir), path.join(temp, auditDir), { recursive: true });
   const gen9 = read("distributions/gen9.json");
   const gen8 = read("distributions/gen8.json");
   const kinds = JSON.parse(fs.readFileSync(path.join(root, "distributions/schema.json"), "utf8"))
@@ -40,20 +38,11 @@ try {
   }
   check(0);
   const venueFixture = structuredClone(gen9);
-  const before = read(`${auditDir}/before.json`);
-  const entry = venueFixture.entries.find((e) => !Object.hasOwn(before, e.id));
+  const [entry] = venueFixture.entries;
   const validator = ["validate-distributions.mjs"];
-  const legacyEntry = venueFixture.entries.find((e) => Object.hasOwn(before, e.id));
-  legacyEntry.distributionLocation = before[legacyEntry.id];
+  entry.distributionLocation = "ポケモンセンター";
   write("distributions/gen9.json", venueFixture);
-  check(0, undefined, validator);
-  legacyEntry.distributionLocation += " ";
-  write("distributions/gen9.json", venueFixture);
-  check(1, /移行基準のスナップショットとずれています.*before\.json も更新/, validator);
-  legacyEntry.distributionLocation = before[legacyEntry.id];
-  entry.distributionLocation = "配布場所";
-  write("distributions/gen9.json", venueFixture);
-  check(1, /distributionLocation の新規追加/, validator);
+  check(1, /未知のフィールド "distributionLocation"/, validator);
   delete entry.distributionLocation;
   for (const venues of ["pokemon-center", [], [1], ["toString"], ["pokemon-center", "pokemon-center"]]) {
     entry.venues = venues;

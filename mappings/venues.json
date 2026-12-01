@@ -130,5 +130,29 @@
   "wcs-2026": {
     "name": "ポケモンワールドチャンピオンシップス2026会場",
     "category": "tournament-venue"
+  },
+  "wcs-2023": {
+    "name": "ポケモンワールドチャンピオンシップス2023会場",
+    "category": "tournament-venue"
+  },
+  "gamemania": {
+    "name": "Game Mania（ベルギー・オランダ）",
+    "category": "game-shop"
+  },
+  "gamestop-nordics": {
+    "name": "GameStop（北欧）",
+    "category": "game-shop"
+  },
+  "game-spain": {
+    "name": "GAME（スペイン）",
+    "category": "game-shop"
+  },
+  "micromania": {
+    "name": "Micromania（フランス）",
+    "category": "game-shop"
+  },
+  "gamestop-europe": {
+    "name": "GameStop（欧州）",
+    "category": "game-shop"
   }
 }

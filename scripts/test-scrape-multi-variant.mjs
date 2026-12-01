@@ -12,7 +12,7 @@ const flat = path.join(scratch, "flat.json");
 const report = path.join(scratch, "report.json");
 const envelope = { schemaVersion: 1, dataset: "gen3", generation: 3, provenance: "scraper:bulbapedia", entries: [] };
 const emptyFields = [
-  "distributionLocation", "endDate", "region", "level", "gender", "nature", "ability", "ball",
+  "endDate", "region", "level", "gender", "nature", "ability", "ball",
   "metLocation", "heldItem", "teraType", "shiny", "ot", "trainerId", "moves", "specialMoves",
   "ribbons", "evs", "gigantamax", "alpha", "password", "notes", "postUrl",
 ];

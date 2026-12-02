@@ -2166,6 +2166,13 @@
     ],
     "eventName": "スクリーンからやってきた　ダークライ",
     "distributionMethod": "ローカル通信",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": "2007年7月1日・7日に行われた映画の試写会でも配布。",
+    "venueCategories": [
+      "theater"
+    ],
     "startDate": "2007-07-01",
     "endDate": "2007-09-09",
     "ot": "えいがかん",
@@ -2184,6 +2191,12 @@
     ],
     "ribbons": [
       "クラシックリボン"
+    ],
+    "references": [
+      {
+        "url": "https://bulbapedia.bulbagarden.net/wiki/List_of_local_Japanese_event_Pok%C3%A9mon_distributions_in_Generation_IV",
+        "label": "Bulbapedia: 第4世代の日本のローカル配布一覧"
+      }
     ],
     "region": "日本"
   },
@@ -2770,6 +2783,13 @@
     ],
     "eventName": "スクリーンからやってきた　シェイミ",
     "distributionMethod": "ローカル通信",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": "2008年7月6日に東京・中野サンプラザで開かれた先行イベントでも配布。",
+    "venueCategories": [
+      "theater"
+    ],
     "startDate": "2008-07-06",
     "endDate": "2008-09-30",
     "ot": "えいがかん",
@@ -2788,6 +2808,12 @@
     ],
     "ribbons": [
       "クラシックリボン"
+    ],
+    "references": [
+      {
+        "url": "https://bulbapedia.bulbagarden.net/wiki/List_of_local_Japanese_event_Pok%C3%A9mon_distributions_in_Generation_IV",
+        "label": "Bulbapedia: 第4世代の日本のローカル配布一覧（中野サンプラザの先行イベント）"
+      }
     ],
     "region": "日本"
   },
@@ -3148,6 +3174,13 @@
     ],
     "eventName": "スクリーンからやってきた　アルセウス",
     "distributionMethod": "ローカル通信",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": "2009年7月5日に東京・中野サンプラザと大阪・御堂会館で開かれた先行イベントでも配布。",
+    "venueCategories": [
+      "theater"
+    ],
     "startDate": "2009-07-05",
     "endDate": "2009-09-30",
     "ot": "えいがかん",
@@ -3166,6 +3199,12 @@
     ],
     "ribbons": [
       "クラシックリボン"
+    ],
+    "references": [
+      {
+        "url": "https://bulbapedia.bulbagarden.net/wiki/List_of_local_Japanese_event_Pok%C3%A9mon_distributions_in_Generation_IV",
+        "label": "Bulbapedia: 第4世代の日本のローカル配布一覧（中野サンプラザ・御堂会館の先行イベント）"
+      }
     ],
     "region": "日本"
   },
@@ -3552,6 +3591,13 @@
     ],
     "eventName": "スクリーンからやってきた　セレビィ",
     "distributionMethod": "ローカル通信",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": "2010年7月3日に行われた先行イベントでも配布。",
+    "venueCategories": [
+      "theater"
+    ],
     "startDate": "2010-07-03",
     "endDate": "2010-09-30",
     "ot": "えいがかん",
@@ -6049,6 +6095,13 @@
     ],
     "eventName": "メロエッタ　プレゼント",
     "distributionMethod": "ローカル通信",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": "2012年7月1日に行われた先行イベントでも配布。",
+    "venueCategories": [
+      "theater"
+    ],
     "startDate": "2012-07-14",
     "endDate": "2012-09-30",
     "ot": "えいがかん",
@@ -7297,6 +7350,13 @@
     ],
     "eventName": "あかいゲノセクト　プレゼント",
     "distributionMethod": "ローカル通信",
+    "venues": [
+      "theater"
+    ],
+    "locationNote": "2013年6月29日に行われた先行イベントでも配布。",
+    "venueCategories": [
+      "theater"
+    ],
     "startDate": "2013-07-13",
     "endDate": "2013-09-30",
     "ot": "えいがかん",

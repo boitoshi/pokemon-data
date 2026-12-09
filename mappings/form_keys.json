@@ -175,6 +175,16 @@
     ]
   },
   {
+    "dexNo": 658,
+    "formId": "battle-bond",
+    "sourceKey": "greninja-battle-bond",
+    "aliases": [
+      "Greninja (Ability: Battle Bond)",
+      "Greninja (Battle Bond)",
+      "Greninja Battle Bond"
+    ]
+  },
+  {
     "dexNo": 666,
     "formId": "fancy",
     "sourceKey": "vivillon-fancy",
@@ -397,6 +407,33 @@
     "sourceKey": "squawkabilly-yellow-plumage",
     "aliases": [
       "Squawkabilly (Yellow Plumage)"
+    ]
+  },
+  {
+    "dexNo": 978,
+    "formId": "curly",
+    "sourceKey": "tatsugiri-curly",
+    "aliases": [
+      "Tatsugiri (Curly Form)",
+      "Tatsugiri Curly Form"
+    ]
+  },
+  {
+    "dexNo": 978,
+    "formId": "droopy",
+    "sourceKey": "tatsugiri-droopy",
+    "aliases": [
+      "Tatsugiri (Droopy Form)",
+      "Tatsugiri Droopy Form"
+    ]
+  },
+  {
+    "dexNo": 978,
+    "formId": "stretchy",
+    "sourceKey": "tatsugiri-stretchy",
+    "aliases": [
+      "Tatsugiri (Stretchy Form)",
+      "Tatsugiri Stretchy Form"
     ]
   }
 ]

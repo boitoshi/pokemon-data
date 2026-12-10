@@ -10764,6 +10764,12 @@
     "ribbons": [
       "クラシックリボン"
     ],
+    "references": [
+      {
+        "url": "https://web.archive.org/web/20151107065306/http://www.pokemon.co.jp:80/ex/anime-special/present/",
+        "label": "ポケモン公式「伝説のポケモンたちを毎週プレゼント」（当時の保存版・配信期間、国内ソフト限定、色違い、レベル、わざ、特性、親名、共通シリアルコード）"
+      }
+    ],
     "region": "日本",
     "shiny": "あり"
   },
@@ -10798,6 +10804,12 @@
     ],
     "ribbons": [
       "クラシックリボン"
+    ],
+    "references": [
+      {
+        "url": "https://web.archive.org/web/20151107065306/http://www.pokemon.co.jp:80/ex/anime-special/present/",
+        "label": "ポケモン公式「伝説のポケモンたちを毎週プレゼント」（当時の保存版・配信期間、国内ソフト限定、色違い、レベル、わざ、特性、親名、共通シリアルコード）"
+      }
     ],
     "region": "日本",
     "shiny": "あり"
@@ -18273,6 +18285,12 @@
       "クラシックリボン"
     ],
     "notes": "欧州各国の店舗でシリアルコードを配布。イタリア語版での親名は Cartesio。ロンドンの Hyper Japan 2016（2016-07-15〜17）でも色違いゼルネアスのコードが配られた（任天堂英国の告知で一次確認）が、本配布と同一のものかは一次では未確認。個体仕様・期間は Serebii のイベントDB による。",
+    "references": [
+      {
+        "url": "https://www.nintendo.com/en-gb/News/2016/June/Hyper-Japan-2016-First-Details-Revealed-1117949.html",
+        "label": "任天堂英国公式「Hyper Japan 2016」（英国会場の配布日程・色違い・レベル・個別コード）"
+      }
+    ],
     "region": "欧州",
     "shiny": "あり"
   },
@@ -18589,6 +18607,12 @@
       "クラシックリボン"
     ],
     "notes": "アニメ「XYZ」連動の Fates Collide 配布の北米分。日本分（06052）・韓国分（06248）とは親名・ID が別。個体仕様・期間は Serebii のイベントDB による。",
+    "references": [
+      {
+        "url": "https://web.archive.org/web/20160514111036/http://xy10.pokemontcgxy.com:80/en-us/legendary.php",
+        "label": "Pokémon公式「XY—Fates Collide」北米向け特設サイト（2016年5月14日の保存版・配信期間、色違い、わざ、Nintendo Network での受け取り）"
+      }
+    ],
     "region": "北米",
     "shiny": "あり"
   },
@@ -18625,6 +18649,12 @@
       "クラシックリボン"
     ],
     "notes": "アニメ「XYZ」連動の Fates Collide 配布の北米分。日本分（06053）・韓国分（06249）とは親名・ID が別。個体仕様・期間は Serebii のイベントDB による。",
+    "references": [
+      {
+        "url": "https://web.archive.org/web/20160514111036/http://xy10.pokemontcgxy.com:80/en-us/legendary.php",
+        "label": "Pokémon公式「XY—Fates Collide」北米向け特設サイト（2016年5月14日の保存版・配信期間、色違い、わざ、Nintendo Network での受け取り）"
+      }
+    ],
     "region": "北米",
     "shiny": "あり"
   },

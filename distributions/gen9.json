@@ -4758,7 +4758,23 @@
       "region": [
         "全世界"
       ],
+      "level": 100,
+      "gender": "なし",
+      "nature": "ひかえめ",
+      "ability": "ダークオーラ",
+      "ball": "プレシャスボール",
+      "metLocation": "すてきな場所",
       "shiny": "fixed",
+      "ot": {
+        "JPN": "カロス"
+      },
+      "trainerId": "261210",
+      "moves": [
+        "デスウイング",
+        "ねっぷう",
+        "あくのはどう",
+        "ぼうふう"
+      ],
       "password": "ENJ0YH0L1DAYS",
       "notes": "ポケモン30周年キャンペーンの第2弾。あいことばは『ぽこ あ ポケモン』と共通で、そちらでは家具セット「あったかぬくぬくセット」が受け取れる。あいことばの「0」は2つともゼロ、「1」はイチ。",
       "references": [
@@ -4772,7 +4788,20 @@
         }
       ],
       "postUrl": "https://www.pokebros.net/za-shiny-yveltal/",
-      "locationNote": "ポケモン30周年キャンペーン（第2弾）"
+      "locationNote": "ポケモン30周年キャンペーン（第2弾）",
+      "verified": {
+        "method": "in-game",
+        "fields": [
+          "level",
+          "nature",
+          "moves",
+          "ball",
+          "ot",
+          "trainerId",
+          "metLocation"
+        ],
+        "date": "2026-12-11"
+      }
     }
   ]
 }

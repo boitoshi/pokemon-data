@@ -701,6 +701,14 @@
           "name": "ファイアロー"
         },
         {
+          "dexNo": 666,
+          "name": "ビビヨン"
+        },
+        {
+          "dexNo": 670,
+          "name": "フラエッテ"
+        },
+        {
           "dexNo": 671,
           "name": "フラージェス"
         },
@@ -711,6 +719,10 @@
         {
           "dexNo": 676,
           "name": "トリミアン"
+        },
+        {
+          "dexNo": 678,
+          "name": "ニャオニクス"
         },
         {
           "dexNo": 681,
@@ -765,6 +777,10 @@
           "name": "オーロット"
         },
         {
+          "dexNo": 711,
+          "name": "パンプジン"
+        },
+        {
           "dexNo": 713,
           "name": "クレベース"
         },
@@ -791,6 +807,10 @@
         {
           "dexNo": 740,
           "name": "ケケンカニ"
+        },
+        {
+          "dexNo": 745,
+          "name": "ルガルガン"
         },
         {
           "dexNo": 748,
@@ -885,6 +905,10 @@
           "name": "バサギリ"
         },
         {
+          "dexNo": 902,
+          "name": "イダイトウ"
+        },
+        {
           "dexNo": 903,
           "name": "オオニューラ"
         },
@@ -899,6 +923,10 @@
         {
           "dexNo": 914,
           "name": "ウェーニバル"
+        },
+        {
+          "dexNo": 925,
+          "name": "イッカネズミ"
         },
         {
           "dexNo": 934,
@@ -961,7 +989,7 @@
           "name": "カミツオロチ"
         }
       ],
-      "end": "2026-06-17",
+      "end": "2026-06-17T10:59+09:00",
       "id": "M-A",
       "name": "レギュレーションM-A",
       "references": [
@@ -972,17 +1000,9 @@
             "start",
             "end"
           ]
-        },
-        {
-          "url": "https://victoryroad.pro/champions-regulations/",
-          "checkedAt": "2026-11-26",
-          "fields": [
-            "start",
-            "end"
-          ]
         }
       ],
-      "start": "2026-04-08",
+      "start": "2026-04-08T11:00+09:00",
       "listStatus": "partial",
       "addedForms": [
         {
@@ -1358,7 +1378,7 @@
           "name": "サーフゴー"
         }
       ],
-      "end": "2026-09-09",
+      "end": "2026-09-09T10:59+09:00",
       "id": "M-B",
       "name": "レギュレーションM-B",
       "references": [
@@ -1369,17 +1389,9 @@
             "start",
             "end"
           ]
-        },
-        {
-          "url": "https://victoryroad.pro/champions-regulations/",
-          "checkedAt": "2026-11-26",
-          "fields": [
-            "start",
-            "end"
-          ]
         }
       ],
-      "start": "2026-06-17",
+      "start": "2026-06-17T11:00+09:00",
       "listStatus": "partial",
       "addedForms": [],
       "unlistedForms": [],
@@ -1421,7 +1433,8 @@
           "publishable": true,
           "evidence": "games/champions-verification/M-B.megas.json"
         }
-      }
+      },
+      "listNote": null
     },
     {
       "addedMegas": [
@@ -1500,6 +1513,10 @@
           "name": "フォクスライ"
         },
         {
+          "dexNo": 849,
+          "name": "ストリンダー"
+        },
+        {
           "dexNo": 853,
           "name": "オトスパス"
         },
@@ -1516,12 +1533,20 @@
           "name": "バチンウニ"
         },
         {
+          "dexNo": 876,
+          "name": "イエッサン"
+        },
+        {
           "dexNo": 923,
           "name": "パーモット"
         },
         {
           "dexNo": 930,
           "name": "オリーヴァ"
+        },
+        {
+          "dexNo": 931,
+          "name": "イキリンコ"
         },
         {
           "dexNo": 943,
@@ -1543,17 +1568,9 @@
             "start",
             "end"
           ]
-        },
-        {
-          "url": "https://victoryroad.pro/champions-regulations/",
-          "checkedAt": "2026-11-26",
-          "fields": [
-            "start",
-            "end"
-          ]
         }
       ],
-      "start": "2026-09-09",
+      "start": "2026-09-09T11:00+09:00",
       "listStatus": "partial",
       "addedForms": [
         {
@@ -1652,6 +1669,14 @@
     {
       "addedMegas": [
         {
+          "dexNo": 380,
+          "formName": "メガラティアス"
+        },
+        {
+          "dexNo": 381,
+          "formName": "メガラティオス"
+        },
+        {
           "dexNo": 485,
           "formName": "メガヒードラン"
         },
@@ -1662,8 +1687,88 @@
       ],
       "addedPokemon": [
         {
+          "dexNo": 326,
+          "name": "ブーピッグ"
+        },
+        {
+          "dexNo": 330,
+          "name": "フライゴン"
+        },
+        {
+          "dexNo": 335,
+          "name": "ザングース"
+        },
+        {
+          "dexNo": 336,
+          "name": "ハブネーク"
+        },
+        {
+          "dexNo": 352,
+          "name": "カクレオン"
+        },
+        {
+          "dexNo": 377,
+          "name": "レジロック"
+        },
+        {
+          "dexNo": 378,
+          "name": "レジアイス"
+        },
+        {
+          "dexNo": 379,
+          "name": "レジスチル"
+        },
+        {
+          "dexNo": 380,
+          "name": "ラティアス"
+        },
+        {
+          "dexNo": 381,
+          "name": "ラティオス"
+        },
+        {
+          "dexNo": 474,
+          "name": "ポリゴンＺ"
+        },
+        {
           "dexNo": 485,
           "name": "ヒードラン"
+        },
+        {
+          "dexNo": 486,
+          "name": "レジギガス"
+        },
+        {
+          "dexNo": 615,
+          "name": "フリージオ"
+        },
+        {
+          "dexNo": 638,
+          "name": "コバルオン"
+        },
+        {
+          "dexNo": 639,
+          "name": "テラキオン"
+        },
+        {
+          "dexNo": 640,
+          "name": "ビリジオン"
+        },
+        {
+          "dexNo": 894,
+          "name": "レジエレキ"
+        },
+        {
+          "dexNo": 895,
+          "name": "レジドラゴ"
+        },
+        {
+          "dexNo": 945,
+          "name": "タギングル"
+        },
+        {
+          "dexNo": 973,
+          "name": "カラミンゴ"
         },
         {
           "dexNo": 977,
@@ -1680,11 +1785,11 @@
       "references": [
         {
           "url": "https://champions-news.pokemon-home.com/en/page/878.html",
-          "checkedAt": "2026-11-26",
+          "checkedAt": "2026-12-09",
           "fields": [
             "start",
             "end",
-            "announcementNotes"
+            "addedMegas"
           ]
         },
         {
@@ -1694,48 +1799,69 @@
             "announcedTotalCount",
             "announcedMegaCount"
           ]
+        },
+        {
+          "url": "https://web-view.app.pokemonchampions.jp/battle/pages/events/rs179440087330payxlf/en/pokemon.html",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "addedPokemon"
+          ]
+        },
+        {
+          "url": "https://champions-news.pokemon-home.com/en/page/883.html",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "unlistedForms"
+          ]
         }
       ],
-      "start": "2026-12-02",
-      "listStatus": "partial",
+      "start": "2026-12-02T11:00+09:00",
+      "listStatus": "complete",
       "addedForms": [],
-      "unlistedForms": [],
+      "unlistedForms": [
+        {
+          "dexNo": 658,
+          "sourceKey": "greninja-battle-bond",
+          "name": "Greninja (Ability: Battle Bond)"
+        },
+        {
+          "dexNo": 978,
+          "sourceKey": "tatsugiri-curly",
+          "name": "Tatsugiri (Curly Form)"
+        },
+        {
+          "dexNo": 978,
+          "sourceKey": "tatsugiri-droopy",
+          "name": "Tatsugiri (Droopy Form)"
+        },
+        {
+          "dexNo": 978,
+          "sourceKey": "tatsugiri-stretchy",
+          "name": "Tatsugiri (Stretchy Form)"
+        }
+      ],
       "announcedTotalCount": 24,
       "announcedMegaCount": 4,
-      "announcementNotes": {
-        "species": {
-          "text": "レギュレーションの詳細は後日発表予定。",
-          "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html"
-        },
-        "forms": {
-          "text": "レギュレーションの詳細は後日発表予定。",
-          "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html"
-        },
-        "megas": {
-          "text": "レギュレーションの詳細は後日発表予定。",
-          "sourceUrl": "https://champions-news.pokemon-home.com/en/page/878.html"
-        }
-      },
       "listNote": "英語版公式告知の24にはポケモンのフォルムを数える単位の説明がない。",
       "verification": {
         "species": {
-          "method": "official-named",
-          "result": "named",
-          "coverage": "partial",
+          "method": "official-cumulative",
+          "result": "verified",
+          "coverage": "complete",
           "publishable": true,
           "evidence": "games/champions-verification/M-D.species.json"
         },
         "forms": {
-          "method": "insufficient-sources",
-          "result": "no-source",
-          "coverage": "partial",
+          "method": "official-additions",
+          "result": "verified",
+          "coverage": "complete",
           "publishable": true,
           "evidence": "games/champions-verification/M-D.forms.json"
         },
         "megas": {
-          "method": "official-named",
-          "result": "named",
-          "coverage": "partial",
+          "method": "official-additions",
+          "result": "verified",
+          "coverage": "complete",
           "publishable": true,
           "evidence": "games/champions-verification/M-D.megas.json"
         }

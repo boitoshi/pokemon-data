@@ -9,6 +9,8 @@ import { spawnSync } from "node:child_process";
 const root = process.cwd();
 const scratch = fs.mkdtempSync(path.join(os.tmpdir(), "build-ivs-"));
 try {
+  fs.mkdirSync(path.join(scratch, "mappings"));
+  fs.writeFileSync(path.join(scratch, "mappings/venues.json"), "{}");
   fs.mkdirSync(path.join(scratch, "games"));
   fs.copyFileSync(path.join(root, "games/titles.json"), path.join(scratch, "games/titles.json"));
   fs.mkdirSync(path.join(scratch, "distributions"));

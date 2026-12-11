@@ -602,7 +602,12 @@
       "ribbons": [
         "ウィッシュリボン"
       ],
-      "distributionLocation": "ポケモンセンター全店・ポケモンストア全店・ポケモンストアアウトレット 小矢部店",
+      "venues": [
+        "pokemon-center",
+        "pokemon-store",
+        "pokemon-store-outlet-oyabe"
+      ],
+      "locationNote": "ポケモンセンターとポケモンストアは全店、ポケモンストアアウトレットは小矢部店のみ。",
       "notes": "店舗内で「インターネットで　受け取る」を選択して受け取る。ポケモンセンター・ポケモンストア以外の場所で「インターネットで　受け取る」を選んでも受け取れない。セブン-イレブンで先行配信されたもの（id: 06085）と基本的に同じ個体。"
     },
     {
@@ -995,7 +1000,9 @@
       "ribbons": [
         "クラシックリボン"
       ],
-      "distributionLocation": "ポケモンセンター（「ポケモンクリスマスパーティ2014」キャンペーン）",
+      "venues": [
+        "pokemon-center"
+      ],
       "notes": "「ポケモンクリスマスパーティ2014」キャンペーンとして、シリコンバンド購入者にシリアルコードを配布。endDate はシリアルコードの有効期限。会場での無償配布（id: 06144）と同じ個体。"
     },
     {
@@ -1916,6 +1923,12 @@
       ],
       "ribbons": [
         "クラシックリボン"
+      ],
+      "references": [
+        {
+          "url": "https://web.archive.org/web/20151107065306/http://www.pokemon.co.jp:80/ex/anime-special/present/",
+          "label": "ポケモン公式「伝説のポケモンたちを毎週プレゼント」（当時の保存版・配信期間、国内ソフト限定、色違い、レベル、わざ、特性、親名、共通シリアルコード）"
+        }
       ]
     },
     {
@@ -1953,6 +1966,12 @@
       ],
       "ribbons": [
         "クラシックリボン"
+      ],
+      "references": [
+        {
+          "url": "https://web.archive.org/web/20151107065306/http://www.pokemon.co.jp:80/ex/anime-special/present/",
+          "label": "ポケモン公式「伝説のポケモンたちを毎週プレゼント」（当時の保存版・配信期間、国内ソフト限定、色違い、レベル、わざ、特性、親名、共通シリアルコード）"
+        }
       ]
     },
     {
@@ -3168,7 +3187,10 @@
       "ribbons": [
         "ウィッシュリボン"
       ],
-      "distributionLocation": "全国のセブン-イレブン（セブンスポット）",
+      "venues": [
+        "seven-eleven-japan"
+      ],
+      "locationNote": "全国のセブン-イレブンのセブンスポットで入手。",
       "notes": "ふしぎなおくりもの（シリアルコード）。⚠ 2016-07-09〜08-31 はシリアルコードの入力可能期間で、コードの入手は 2016-07-09〜07-15 に全国のセブン-イレブンのセブンスポットで行う必要があった。ポケモンセンター等での配布（id: 06016）は基本的に同じ個体。"
     },
     {
@@ -5433,7 +5455,9 @@
       "ribbons": [
         "クラシックリボン"
       ],
-      "distributionLocation": "ビッグパレットふくしま",
+      "venues": [
+        "big-palette-fukushima"
+      ],
       "notes": "会場での無償配布（1日限り）。シリコンバンド購入者向けのシリアルコード配布（id: 06027）と同じ個体。"
     },
     {
@@ -10014,7 +10038,13 @@
       "source": {
         "kind": "self",
         "note": "Serebii イベントDB（events/dex/716）の Europe 分（Descartes、ID 05026、2016-05-13〜07-18）による。Hyper Japan 分は任天堂英国公式記事で存在を確認。"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.nintendo.com/en-gb/News/2016/June/Hyper-Japan-2016-First-Details-Revealed-1117949.html",
+          "label": "任天堂英国公式「Hyper Japan 2016」（英国会場の配布日程・色違い・レベル・個別コード）"
+        }
+      ]
     },
     {
       "id": "06264",
@@ -10067,7 +10097,10 @@
       ],
       "eventName": "ゲンガー（Phantom Forces 連動・北米）",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "GameStop（米国）／EB Games（カナダ）",
+      "venues": [
+        "gamestop-us",
+        "eb-games-canada"
+      ],
       "startDate": "2014-10-13",
       "endDate": "2014-10-26",
       "region": [
@@ -10110,7 +10143,6 @@
       ],
       "eventName": "ゲンガー（Phantom Forces 連動・欧州）",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "GAME（英国）ほか欧州各国の店舗",
       "startDate": "2014-10-15",
       "endDate": "2014-11-05",
       "region": [
@@ -10141,7 +10173,13 @@
       "source": {
         "kind": "self",
         "note": "Serebii イベントDB（events/dex/094）の各地域行による。"
-      }
+      },
+      "venues": [
+        "game-uk",
+        "gamemania",
+        "gamestop-nordics"
+      ],
+      "locationNote": "ほか、ドイツ・フランス・イタリア・スペイン・ギリシャなど欧州各国のゲーム店でも配布された（国ごとに店舗網が異なる）。スペインでは GAME 店舗の Nintendo Zone でも受け取れた。"
     },
     {
       "id": "06267",
@@ -10197,7 +10235,9 @@
       ],
       "eventName": "リザードン（SPRING 2015・英国）",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "GAME（英国）",
+      "venues": [
+        "game-uk"
+      ],
       "startDate": "2015-04-03",
       "endDate": "2015-07-03",
       "region": [
@@ -10241,7 +10281,9 @@
       ],
       "eventName": "リザードン（FRÜHL. 2015・ドイツ）",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "GameStop（ドイツ）",
+      "venues": [
+        "gamestop-germany"
+      ],
       "startDate": "2015-04-01",
       "endDate": "2015-07-03",
       "region": [
@@ -10283,7 +10325,6 @@
       ],
       "eventName": "リザードン（Olleh TV・韓国）",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "Olleh TV 配布（韓国）",
       "startDate": "2015-05-10",
       "endDate": "2015-06-14",
       "region": [
@@ -10355,7 +10396,13 @@
       "source": {
         "kind": "self",
         "note": "Serebii イベントDB（events/dex/716）の America 行による。"
-      }
+      },
+      "references": [
+        {
+          "url": "https://web.archive.org/web/20160514111036/http://xy10.pokemontcgxy.com:80/en-us/legendary.php",
+          "label": "Pokémon公式「XY—Fates Collide」北米向け特設サイト（2016年5月14日の保存版・配信期間、色違い、わざ、Nintendo Network での受け取り）"
+        }
+      ]
     },
     {
       "id": "06272",
@@ -10397,7 +10444,13 @@
       "source": {
         "kind": "self",
         "note": "Serebii イベントDB（events/dex/717）の America 行による。"
-      }
+      },
+      "references": [
+        {
+          "url": "https://web.archive.org/web/20160514111036/http://xy10.pokemontcgxy.com:80/en-us/legendary.php",
+          "label": "Pokémon公式「XY—Fates Collide」北米向け特設サイト（2016年5月14日の保存版・配信期間、色違い、わざ、Nintendo Network での受け取り）"
+        }
+      ]
     },
     {
       "id": "06273",

@@ -14,7 +14,7 @@
       ],
       "eventName": "サトシのポケモンたちといっしょに『ポケットモンスター ソード・シールド』でバトル！",
       "distributionMethod": "あいことば",
-      "distributionLocation": "アニメ「ポケットモンスター」放送中に公開",
+      "locationNote": "アニメ「ポケットモンスター」放送中にあいことばを公開。",
       "startDate": "2022-09-16",
       "endDate": "2022-09-29",
       "region": [
@@ -61,7 +61,9 @@
       ],
       "eventName": "色違いムゲンダイナ",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ゲームショップ店舗",
+      "venues": [
+        "game-shop"
+      ],
       "startDate": "2022-10-21",
       "endDate": "2022-11-24",
       "region": [
@@ -116,7 +118,7 @@
       ],
       "eventName": "サトシのポケモンたちといっしょに『ポケットモンスター ソード・シールド』でバトル！",
       "distributionMethod": "あいことば",
-      "distributionLocation": "アニメ「ポケットモンスター」放送中に公開",
+      "locationNote": "アニメ「ポケットモンスター」放送中にあいことばを公開。",
       "startDate": "2022-09-09",
       "endDate": "2022-09-22",
       "region": [
@@ -164,7 +166,9 @@
       ],
       "eventName": "まぼろしのポケモン ゲノセクト",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ゲームショップ店舗",
+      "venues": [
+        "game-shop"
+      ],
       "startDate": "2022-09-09",
       "endDate": "2023-01-01",
       "region": [
@@ -204,7 +208,9 @@
       ],
       "eventName": "まぼろしのポケモン ボルケニオン",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ゲームショップ店舗",
+      "venues": [
+        "game-shop"
+      ],
       "startDate": "2022-09-09",
       "endDate": "2023-01-01",
       "region": [
@@ -244,7 +250,9 @@
       ],
       "eventName": "まぼろしのポケモン マーシャドー",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ゲームショップ店舗",
+      "venues": [
+        "game-shop"
+      ],
       "startDate": "2022-09-09",
       "endDate": "2023-01-01",
       "region": [
@@ -284,7 +292,9 @@
       ],
       "eventName": "おつきみピッピ",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ポケモンセンター",
+      "venues": [
+        "pokemon-center"
+      ],
       "startDate": "2022-09-03",
       "endDate": "2022-09-30",
       "region": [
@@ -329,7 +339,9 @@
       ],
       "eventName": "おつきみピッピ",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ポケモンセンター",
+      "venues": [
+        "pokemon-center"
+      ],
       "startDate": "2022-09-03",
       "endDate": "2022-09-30",
       "region": [
@@ -373,7 +385,9 @@
       ],
       "eventName": "おつきみピッピ",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ポケモンセンター",
+      "venues": [
+        "pokemon-center"
+      ],
       "startDate": "2022-09-03",
       "endDate": "2022-09-30",
       "region": [
@@ -417,7 +431,7 @@
       ],
       "eventName": "サトシのポケモンたちといっしょに『ポケットモンスター ソード・シールド』でバトル！",
       "distributionMethod": "あいことば",
-      "distributionLocation": "アニメ「ポケットモンスター」放送中に公開",
+      "locationNote": "アニメ「ポケットモンスター」放送中にあいことばを公開。",
       "startDate": "2022-09-02",
       "endDate": "2022-09-15",
       "region": [
@@ -464,7 +478,9 @@
       ],
       "eventName": "夏の思い出、ゲットだぜ！25周年ポケモン映画祭",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "上映劇場",
+      "venues": [
+        "theater"
+      ],
       "startDate": "2022-08-26",
       "endDate": "2022-09-30",
       "region": [
@@ -503,7 +519,9 @@
       ],
       "eventName": "夏の思い出、ゲットだぜ！25周年ポケモン映画祭",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "上映劇場",
+      "venues": [
+        "theater"
+      ],
       "startDate": "2022-08-26",
       "endDate": "2022-09-30",
       "region": [
@@ -543,7 +561,7 @@
       ],
       "eventName": "サトシのポケモンたちといっしょに『ポケットモンスター ソード・シールド』でバトル！",
       "distributionMethod": "あいことば",
-      "distributionLocation": "アニメ「ポケットモンスター」放送中に公開",
+      "locationNote": "アニメ「ポケットモンスター」放送中にあいことばを公開。",
       "startDate": "2022-08-26",
       "endDate": "2022-09-08",
       "region": [
@@ -590,7 +608,9 @@
       ],
       "eventName": "夏の思い出、ゲットだぜ！25周年ポケモン映画祭",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "上映劇場",
+      "venues": [
+        "theater"
+      ],
       "startDate": "2022-08-19",
       "endDate": "2022-09-30",
       "region": [
@@ -630,7 +650,9 @@
       ],
       "eventName": "2022 Pokémon World Championships開催記念",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "大会会場",
+      "venues": [
+        "wcs-2022"
+      ],
       "startDate": "2022-08-18",
       "endDate": "2022-08-21",
       "region": [
@@ -677,7 +699,7 @@
       ],
       "eventName": "2022 Pokémon World Championships開催記念",
       "distributionMethod": "あいことば",
-      "distributionLocation": "大会ストリーミング",
+      "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2022-08-18",
       "endDate": "2022-08-22",
       "region": [
@@ -738,7 +760,7 @@
       ],
       "eventName": "ヒスイのガーディ",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "韓国オンラインストア",
+      "locationNote": "韓国のオンラインストアで配布。",
       "startDate": "2022-08-18",
       "endDate": "2022-10-31",
       "region": [
@@ -777,7 +799,7 @@
       ],
       "eventName": "サトシのポケモンたちといっしょに『ポケットモンスター ソード・シールド』でバトル！",
       "distributionMethod": "あいことば",
-      "distributionLocation": "アニメ「ポケットモンスター」放送中に公開",
+      "locationNote": "アニメ「ポケットモンスター」放送中にあいことばを公開。",
       "startDate": "2022-08-12",
       "endDate": "2022-08-25",
       "region": [
@@ -825,7 +847,9 @@
       ],
       "eventName": "夏の思い出、ゲットだぜ！25周年ポケモン映画祭",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "上映劇場",
+      "venues": [
+        "theater"
+      ],
       "startDate": "2022-08-11",
       "endDate": "2022-09-30",
       "region": [
@@ -872,7 +896,9 @@
       ],
       "eventName": "夏の思い出、ゲットだぜ！25周年ポケモン映画祭",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "上映劇場",
+      "venues": [
+        "theater"
+      ],
       "startDate": "2022-08-11",
       "endDate": "2022-09-30",
       "region": [
@@ -913,7 +939,7 @@
       ],
       "eventName": "2022 Pokémon North America International Championships開催記念",
       "distributionMethod": "あいことば",
-      "distributionLocation": "大会ストリーミング",
+      "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2022-06-24",
       "endDate": "2022-06-27",
       "region": [
@@ -966,7 +992,7 @@
       ],
       "eventName": "PokémonChampionships2021−2022シンガポール開催記念",
       "distributionMethod": "あいことば",
-      "distributionLocation": "大会ストリーミング",
+      "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2022-06-18",
       "endDate": "2022-06-19",
       "region": [
@@ -1020,7 +1046,7 @@
       ],
       "eventName": "【韓国】Pokémon Trainers Cup2022開催記念",
       "distributionMethod": "あいことば",
-      "distributionLocation": "大会ストリーミング",
+      "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2022-06-11",
       "endDate": "2022-06-12",
       "region": [
@@ -1073,7 +1099,7 @@
       ],
       "eventName": "ジャパンチャンピオンシップス2022開催記念",
       "distributionMethod": "あいことば",
-      "distributionLocation": "大会ストリーミング",
+      "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2022-06-11",
       "endDate": "2022-06-12",
       "region": [
@@ -1128,7 +1154,9 @@
       ],
       "eventName": "テンイむらのレジギガス",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "上映劇場",
+      "venues": [
+        "theater"
+      ],
       "startDate": "2022-06-01",
       "endDate": "2022-07-31",
       "region": [
@@ -1168,7 +1196,7 @@
       ],
       "eventName": "ヒカリのポッチャマ",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "韓国ポケモンストア通信販売",
+      "locationNote": "韓国ポケモンストアの通信販売で配布。",
       "startDate": "2022-06-01",
       "endDate": "2022-07-31",
       "region": [
@@ -1207,7 +1235,9 @@
       ],
       "eventName": "テンイむらのレジギガス",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "上映劇場",
+      "venues": [
+        "theater"
+      ],
       "startDate": "2022-06-01",
       "endDate": "2022-07-31",
       "region": [
@@ -1246,7 +1276,7 @@
       ],
       "eventName": "ヒカリのポッチャマ",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "韓国ポケモンストア通信販売",
+      "locationNote": "韓国ポケモンストアの通信販売で配布。",
       "startDate": "2022-06-01",
       "endDate": "2022-07-31",
       "region": [
@@ -1285,7 +1315,7 @@
       ],
       "eventName": "2022 Pokémon Europe International Championships開催記念",
       "distributionMethod": "あいことば",
-      "distributionLocation": "大会ストリーミング",
+      "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2022-04-22",
       "endDate": "2022-04-25",
       "region": [
@@ -1338,8 +1368,7 @@
         "shield"
       ],
       "eventName": "2022 International Challenge April",
-      "distributionMethod": "シリアルコード",
-      "distributionLocation": "2022 International Challenge April大会参加賞",
+      "distributionMethod": "大会参加賞",
       "startDate": "2022-04-18",
       "region": [
         "全世界"
@@ -1386,8 +1415,7 @@
         "shield"
       ],
       "eventName": "2022 International Challenge March",
-      "distributionMethod": "シリアルコード",
-      "distributionLocation": "2022 International Challenge March大会参加賞",
+      "distributionMethod": "大会参加賞",
       "startDate": "2022-03-14",
       "region": [
         "全世界"
@@ -1434,7 +1462,6 @@
       ],
       "eventName": "Teresa Rocaのヒスイガーディ",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "海外ゲームショップおよびオンラインストア",
       "startDate": "2022-02-25",
       "endDate": "2022-06-01",
       "region": [
@@ -1462,7 +1489,17 @@
       ],
       "ivsGuaranteed": 0,
       "notes": "ポケカ「スターバース」発売記念。フェザーボール20個が受け取れるシリアルコードもついていた。",
-      "postUrl": "https://www.pokebros.net/la-hisuian-growlithe/"
+      "postUrl": "https://www.pokebros.net/la-hisuian-growlithe/",
+      "venues": [
+        "gamestop-us",
+        "gamestop-canada",
+        "game-uk",
+        "game-spain",
+        "gamemania",
+        "micromania",
+        "gamestop-europe"
+      ],
+      "locationNote": "各国の店舗とオンラインストアでコードカードを配布。"
     },
     {
       "id": "08059",
@@ -1474,8 +1511,7 @@
         "shield"
       ],
       "eventName": "2022 International Challenge February",
-      "distributionMethod": "シリアルコード",
-      "distributionLocation": "2022 International Challenge February大会参加賞",
+      "distributionMethod": "大会参加賞",
       "startDate": "2022-02-21",
       "region": [
         "全世界"
@@ -1522,7 +1558,9 @@
       ],
       "eventName": "プロジェクトポッチャマポッチャマルシェ",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ポケモンセンター",
+      "venues": [
+        "pokemon-center"
+      ],
       "startDate": "2022-02-05",
       "endDate": "2023-02-28",
       "region": [
@@ -1567,7 +1605,9 @@
       ],
       "eventName": "プロジェクトポッチャマポッチャマルシェ",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ポケモンセンター",
+      "venues": [
+        "pokemon-center"
+      ],
       "startDate": "2022-02-05",
       "endDate": "2023-02-28",
       "region": [
@@ -1613,7 +1653,6 @@
       ],
       "eventName": "【台湾】ポケモン映画2020鑑賞者特典",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "映画チケット（前売り券・当日問わず）",
       "startDate": "2021-12-10",
       "endDate": "2022-03-31",
       "region": [
@@ -1661,7 +1700,6 @@
       ],
       "eventName": "【台湾】ポケモン映画2020鑑賞者特典",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "映画チケット（前売り券・当日問わず）",
       "startDate": "2021-12-10",
       "endDate": "2022-03-31",
       "region": [
@@ -1709,7 +1747,7 @@
       ],
       "eventName": "【台湾】ポケモン映画2020鑑賞者特典",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "映画チケット（前売り券・当日問わず）",
+      "locationNote": "映画チケットで入手。前売り券・当日券のどちらでも対象。",
       "startDate": "2021-12-10",
       "endDate": "2022-03-31",
       "region": [
@@ -1756,7 +1794,6 @@
       ],
       "eventName": "早期購入特典",
       "distributionMethod": "インターネット",
-      "distributionLocation": "インターネット",
       "startDate": "2021-11-19",
       "endDate": "2022-02-21",
       "region": [
@@ -1788,7 +1825,10 @@
       ],
       "eventName": "ポケモンセンターわくわくおたんじょうび",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ポケモンセンター",
+      "venues": [
+        "pokemon-center",
+        "pokemon-center-singapore"
+      ],
       "startDate": "2021-11-19",
       "endDate": "2023-01-31",
       "region": [
@@ -1832,7 +1872,10 @@
       ],
       "eventName": "ポケモンセンターわくわくおたんじょうび",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ポケモンセンター",
+      "venues": [
+        "pokemon-center",
+        "pokemon-center-singapore"
+      ],
       "startDate": "2022-01-28",
       "endDate": "2023-01-31",
       "region": [
@@ -1877,7 +1920,10 @@
       ],
       "eventName": "ポケモンセンターわくわくおたんじょうび",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ポケモンセンター",
+      "venues": [
+        "pokemon-center",
+        "pokemon-center-singapore"
+      ],
       "startDate": "2021-11-01",
       "endDate": "2023-01-31",
       "region": [
@@ -1922,7 +1968,7 @@
       ],
       "eventName": "ポケモングローバルエキシビション開催記念",
       "distributionMethod": "あいことば",
-      "distributionLocation": "大会ストリーミング",
+      "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2021-10-31",
       "endDate": "2021-11-03",
       "region": [
@@ -1972,7 +2018,10 @@
       ],
       "eventName": "全国のテレビゲーム取り扱い店で、色違いのザシアン・ザマゼンタをプレゼント！",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "全国のテレビゲーム取り扱い店（コンビニエンスストアや、一部店舗を除く）",
+      "venues": [
+        "game-shop"
+      ],
+      "locationNote": "全国のテレビゲーム取り扱い店が対象。コンビニエンスストアや、一部店舗を除く。",
       "startDate": "2021-10-22",
       "endDate": "2021-11-25",
       "region": [
@@ -2028,7 +2077,10 @@
       ],
       "eventName": "全国のテレビゲーム取り扱い店で、色違いのザシアン・ザマゼンタをプレゼント！",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "全国のテレビゲーム取り扱い店（コンビニエンスストアや、一部店舗を除く）",
+      "venues": [
+        "game-shop"
+      ],
+      "locationNote": "全国のテレビゲーム取り扱い店が対象。コンビニエンスストアや、一部店舗を除く。",
       "startDate": "2021-10-22",
       "endDate": "2021-11-25",
       "region": [
@@ -2084,7 +2136,6 @@
       ],
       "eventName": "ポケモン映画2020公開記念",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "PokémonTrainerClubニュースレター",
       "startDate": "2021-10-07",
       "endDate": "2021-12-31",
       "region": [
@@ -2135,7 +2186,6 @@
       ],
       "eventName": "ポケモン映画2020公開記念",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "PokémonTrainerClubニュースレター",
       "startDate": "2021-10-07",
       "endDate": "2021-12-31",
       "region": [
@@ -2183,7 +2233,6 @@
       ],
       "eventName": "【韓国】ポケモン映画2020鑑賞者特典",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "映画チケット（前売り券）",
       "startDate": "2021-09-15",
       "endDate": "2021-11-30",
       "region": [
@@ -2232,7 +2281,6 @@
       ],
       "eventName": "【韓国】ポケモン映画2020鑑賞者特典",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "映画チケット（前売り券）",
       "startDate": "2021-09-15",
       "endDate": "2021-11-30",
       "region": [
@@ -2281,7 +2329,7 @@
       ],
       "eventName": "【韓国】ポケモン映画2020鑑賞者特典",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "映画チケット（前売り券）",
+      "locationNote": "映画チケットの前売り券で入手。",
       "startDate": "2021-09-15",
       "endDate": "2021-11-30",
       "region": [
@@ -2329,7 +2377,7 @@
       ],
       "eventName": "【韓国】PokémonTrainersCup2021開催記念",
       "distributionMethod": "あいことば",
-      "distributionLocation": "大会ストリーミング",
+      "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2021-08-21",
       "endDate": "2021-08-22",
       "region": [
@@ -2382,7 +2430,7 @@
       ],
       "eventName": "【特別大会】Pokémon Players Cup開催記念",
       "distributionMethod": "あいことば",
-      "distributionLocation": "大会ストリーミング",
+      "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2021-08-14",
       "endDate": "2021-08-16",
       "region": [
@@ -2436,7 +2484,7 @@
       ],
       "eventName": "ポケモンジャパンチャンピオンシップス2021開催記念",
       "distributionMethod": "あいことば",
-      "distributionLocation": "大会ストリーミング",
+      "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2021-07-18",
       "endDate": "2021-07-19",
       "region": [
@@ -2491,7 +2539,6 @@
       ],
       "eventName": "『Pokémon HOME』『ポケモン ソード・シールド』でポケモンを受け取ろう！",
       "distributionMethod": "インターネット",
-      "distributionLocation": "インターネット",
       "startDate": "2021-06-17",
       "endDate": "2021-06-30",
       "region": [
@@ -2538,7 +2585,6 @@
       ],
       "eventName": "『Pokémon HOME』『ポケモン ソード・シールド』でポケモンを受け取ろう！",
       "distributionMethod": "インターネット",
-      "distributionLocation": "インターネット",
       "startDate": "2021-06-17",
       "endDate": "2021-06-30",
       "region": [
@@ -2585,7 +2631,7 @@
       ],
       "eventName": "포켓몬 어드벤처, 환상의 포켓몬을 잡아라（韓国版幻のポケモンゲットチャレンジ）",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "特設サイト",
+      "locationNote": "特設サイトでシリアルコードを入手。",
       "startDate": "2021-04-26",
       "endDate": "2021-10-31",
       "region": [
@@ -2624,7 +2670,7 @@
       ],
       "eventName": "포켓몬 어드벤처, 환상의 포켓몬을 잡아라（韓国版幻のポケモンゲットチャレンジ）",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "特設サイト",
+      "locationNote": "特設サイトでシリアルコードを入手。",
       "startDate": "2021-04-26",
       "endDate": "2021-10-31",
       "region": [
@@ -2663,7 +2709,7 @@
       ],
       "eventName": "포켓몬 어드벤처, 환상의 포켓몬을 잡아라（韓国版幻のポケモンゲットチャレンジ）",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "特設サイト",
+      "locationNote": "特設サイトでシリアルコードを入手。",
       "startDate": "2021-04-26",
       "endDate": "2021-10-31",
       "region": [
@@ -2702,7 +2748,6 @@
       ],
       "eventName": "ゲームフリークのうたうピカチュウ",
       "distributionMethod": "インターネット",
-      "distributionLocation": "インターネット",
       "startDate": "2021-02-25",
       "endDate": "2021-03-25",
       "region": [
@@ -2747,7 +2792,10 @@
       ],
       "eventName": "ロックスターストリンダー",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "海外ゲームショップ",
+      "venues": [
+        "gamestop-us"
+      ],
+      "locationNote": "米国では GameStop 店舗で PokémonPass を利用。他の国ではゲームショップのオンラインストアでシリアルコードを配布。",
       "startDate": "2021-02-19",
       "endDate": "2021-06-30",
       "region": [
@@ -2789,7 +2837,6 @@
       ],
       "eventName": "KIBOのピカチュウ",
       "distributionMethod": "インターネット",
-      "distributionLocation": "インターネット",
       "startDate": "2021-01-01",
       "endDate": "2021-01-15",
       "region": [
@@ -2834,7 +2881,9 @@
       ],
       "eventName": "とうちゃんのザルード",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "映画上映劇場",
+      "venues": [
+        "theater"
+      ],
       "startDate": "2020-12-25",
       "endDate": "2021-03-31",
       "region": [
@@ -2887,7 +2936,9 @@
       ],
       "eventName": "ミスド×ポケモン",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ミスタードーナツテンポ",
+      "venues": [
+        "mister-donut-japan"
+      ],
       "startDate": "2020-12-04",
       "endDate": "2021-02-05",
       "region": [
@@ -2930,7 +2981,7 @@
       ],
       "eventName": "幻のポケモンゲットチャレンジ",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "特設サイト",
+      "locationNote": "特設サイトでシリアルコードを入手。",
       "startDate": "2020-11-20",
       "endDate": "2021-05-31",
       "region": [
@@ -2969,7 +3020,7 @@
       ],
       "eventName": "幻のポケモンゲットチャレンジ",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "特設サイト",
+      "locationNote": "特設サイトでシリアルコードを入手。",
       "startDate": "2020-11-20",
       "endDate": "2021-05-31",
       "region": [
@@ -3008,7 +3059,7 @@
       ],
       "eventName": "幻のポケモンゲットチャレンジ",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "特設サイト",
+      "locationNote": "特設サイトでシリアルコードを入手。",
       "startDate": "2020-11-20",
       "endDate": "2021-05-31",
       "region": [
@@ -3047,7 +3098,7 @@
       ],
       "eventName": "幻のポケモンザルード",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "【海外】PokémonTrainerClub newsletter or 各国ゲームショップオンライン",
+      "locationNote": "海外では PokémonTrainerClub のニュースレター、または各国ゲームショップのオンライン経由で配布。",
       "startDate": "2020-11-13",
       "endDate": "2021-03-31",
       "region": [
@@ -3096,7 +3147,9 @@
       ],
       "eventName": "ポケモンセンターわくわくおたんじょうび",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "【シンガポール】ポケモンセンター",
+      "venues": [
+        "pokemon-center-singapore"
+      ],
       "startDate": "2020-11-06",
       "endDate": "2022-01-31",
       "region": [
@@ -3138,7 +3191,10 @@
       ],
       "eventName": "ポケモンセンターわくわくおたんじょうび",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ポケモンセンター、ポケモンセンターオンライン",
+      "venues": [
+        "pokemon-center"
+      ],
+      "locationNote": "ポケモンセンターオンラインでも配布。",
       "startDate": "2020-11-01",
       "endDate": "2022-01-31",
       "region": [
@@ -3181,7 +3237,10 @@
       ],
       "eventName": "【韓国】ミュウツーの逆襲Evolution公開記念",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "劇場入場者特典",
+      "venues": [
+        "theater"
+      ],
+      "locationNote": "劇場入場者特典として配布。",
       "startDate": "2020-10-30",
       "endDate": "2020-11-30",
       "region": [
@@ -3225,7 +3284,7 @@
       ],
       "eventName": "サトピカゲットキャンペーン",
       "distributionMethod": "あいことば",
-      "distributionLocation": "テレビアニメ「ポケットモンスター」番組内",
+      "locationNote": "テレビアニメ「ポケットモンスター」の番組内で公開。",
       "startDate": "2020-10-30",
       "endDate": "2020-11-30",
       "region": [
@@ -3275,7 +3334,7 @@
       ],
       "eventName": "サトピカゲットキャンペーン",
       "distributionMethod": "あいことば",
-      "distributionLocation": "ポケットモンスターソード・シールド　エキスパンションパス映像内",
+      "locationNote": "『ポケットモンスター ソード・シールド エキスパンションパス』の映像内で公開。",
       "startDate": "2020-10-29",
       "endDate": "2020-11-30",
       "region": [
@@ -3331,7 +3390,7 @@
       ],
       "eventName": "サトピカゲットキャンペーン",
       "distributionMethod": "あいことば",
-      "distributionLocation": "特設サイト内",
+      "locationNote": "特設サイト内で公開。",
       "startDate": "2020-10-29",
       "endDate": "2020-11-30",
       "region": [
@@ -3387,7 +3446,7 @@
       ],
       "eventName": "サトピカゲットキャンペーン",
       "distributionMethod": "あいことば",
-      "distributionLocation": "テレビアニメ「ポケットモンスター」番組内",
+      "locationNote": "テレビアニメ「ポケットモンスター」の番組内で公開。",
       "startDate": "2020-10-23",
       "endDate": "2020-11-30",
       "region": [
@@ -3437,7 +3496,7 @@
       ],
       "eventName": "サトピカゲットキャンペーン",
       "distributionMethod": "あいことば",
-      "distributionLocation": "「ポケモンの家（うち）あつまる？」公式サイト",
+      "locationNote": "「ポケモンの家（うち）あつまる？」公式サイトで公開。",
       "startDate": "2020-10-18",
       "endDate": "2020-11-30",
       "region": [
@@ -3487,7 +3546,7 @@
       ],
       "eventName": "サトピカゲットキャンペーン",
       "distributionMethod": "あいことば",
-      "distributionLocation": "テレビアニメ「ポケットモンスター」番組内",
+      "locationNote": "テレビアニメ「ポケットモンスター」の番組内で公開。",
       "startDate": "2020-10-16",
       "endDate": "2020-11-30",
       "region": [
@@ -3537,7 +3596,7 @@
       ],
       "eventName": "サトピカゲットキャンペーン",
       "distributionMethod": "あいことば",
-      "distributionLocation": "テレビアニメ「ポケットモンスター」番組内",
+      "locationNote": "テレビアニメ「ポケットモンスター」の番組内で公開。",
       "startDate": "2020-10-09",
       "endDate": "2020-11-30",
       "region": [
@@ -3587,7 +3646,7 @@
       ],
       "eventName": "サトピカゲットキャンペーン",
       "distributionMethod": "あいことば",
-      "distributionLocation": "TVアニメ「ポケットモンスター」お引っ越し記念４週連続金ピカオンライントークライブ！",
+      "locationNote": "TVアニメ「ポケットモンスター」お引っ越し記念４週連続金ピカオンライントークライブ！で公開。",
       "startDate": "2020-10-02",
       "endDate": "2020-11-30",
       "region": [
@@ -3637,7 +3696,7 @@
       ],
       "eventName": "ジャパンチャンピオンシップ2020開催記念",
       "distributionMethod": "あいことば",
-      "distributionLocation": "大会ストリーミング",
+      "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2020-08-22",
       "endDate": "2020-08-23",
       "region": [
@@ -3692,7 +3751,7 @@
       ],
       "eventName": "【特別大会】Pokémon Players Cup開催記念",
       "distributionMethod": "あいことば",
-      "distributionLocation": "大会ストリーミング",
+      "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2020-08-22",
       "endDate": "2020-08-31",
       "region": [
@@ -3741,7 +3800,7 @@
       ],
       "eventName": "韓国PokémonTrainersCup2020開催記念",
       "distributionMethod": "あいことば",
-      "distributionLocation": "大会ストリーミング",
+      "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2020-08-09",
       "endDate": "2020-08-10",
       "region": [
@@ -3795,7 +3854,6 @@
       ],
       "eventName": "ポケモン映画2020特別前売券特典",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "特別前売券",
       "startDate": "2020-08-07",
       "endDate": "2021-03-31",
       "region": [
@@ -3844,7 +3902,6 @@
       ],
       "eventName": "ポケモン映画2020特別前売券特典",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "特別前売券",
       "startDate": "2020-08-07",
       "endDate": "2021-03-31",
       "region": [
@@ -3893,7 +3950,6 @@
       ],
       "eventName": "さあ！冒険の準備だ！ガラルの仲間にけいけんアメやきんのたまもとにかくいっぱいもらえるキャンペーン！",
       "distributionMethod": "インターネット",
-      "distributionLocation": "インターネット",
       "startDate": "2020-06-12",
       "endDate": "2020-06-16",
       "region": [
@@ -3931,7 +3987,6 @@
       ],
       "eventName": "さあ！冒険の準備だ！ガラルの仲間にけいけんアメやきんのたまもとにかくいっぱいもらえるキャンペーン！",
       "distributionMethod": "インターネット",
-      "distributionLocation": "インターネット",
       "startDate": "2020-06-05",
       "endDate": "2020-06-11",
       "region": [
@@ -3969,7 +4024,6 @@
       ],
       "eventName": "さあ！冒険の準備だ！ガラルの仲間にけいけんアメやきんのたまもとにかくいっぱいもらえるキャンペーン！",
       "distributionMethod": "インターネット",
-      "distributionLocation": "インターネット",
       "startDate": "2020-05-29",
       "endDate": "2020-06-04",
       "region": [
@@ -4007,7 +4061,6 @@
       ],
       "eventName": "さあ！冒険の準備だ！ガラルの仲間にけいけんアメやきんのたまもとにかくいっぱいもらえるキャンペーン！",
       "distributionMethod": "インターネット",
-      "distributionLocation": "インターネット",
       "startDate": "2020-05-22",
       "endDate": "2020-05-28",
       "region": [
@@ -4044,7 +4097,9 @@
       ],
       "eventName": "ポケモンセンターわくわくおたんじょうび",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "【シンガポール】ポケモンセンター",
+      "venues": [
+        "pokemon-center-singapore"
+      ],
       "startDate": "2020-03-07",
       "endDate": "2021-01-31",
       "region": [
@@ -4085,7 +4140,9 @@
       ],
       "eventName": "ポケモンセンターわくわくおたんじょうび",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "【シンガポール】ポケモンセンター",
+      "venues": [
+        "pokemon-center-singapore"
+      ],
       "startDate": "2020-03-07",
       "endDate": "2021-01-31",
       "region": [
@@ -4126,7 +4183,9 @@
       ],
       "eventName": "次世代ワールドホビーフェア '20 Winter",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "イベント会場",
+      "venues": [
+        "world-hobby-fair-2020-winter"
+      ],
       "startDate": "2020-01-19",
       "endDate": "2020-02-29",
       "region": [
@@ -4172,7 +4231,9 @@
       ],
       "eventName": "次世代ワールドホビーフェア '20 Winter",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "イベント会場",
+      "venues": [
+        "world-hobby-fair-2020-winter"
+      ],
       "startDate": "2020-01-19",
       "endDate": "2020-02-29",
       "region": [
@@ -4218,7 +4279,9 @@
       ],
       "eventName": "ジャンプフェスタ2020",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "イベント会場",
+      "venues": [
+        "jump-festa-2020"
+      ],
       "startDate": "2019-12-21",
       "endDate": "2019-12-22",
       "region": [
@@ -4264,7 +4327,6 @@
       ],
       "eventName": "早期購入特典",
       "distributionMethod": "インターネット",
-      "distributionLocation": "インターネット",
       "startDate": "2019-11-15",
       "endDate": "2020-01-15",
       "region": [
@@ -4301,7 +4363,6 @@
       ],
       "eventName": "モンスターボール Plus",
       "distributionMethod": "モンスターボール Plus",
-      "distributionLocation": "モンスターボール Plus",
       "startDate": "2019-11-15",
       "region": [
         "全世界"
@@ -4336,7 +4397,9 @@
       ],
       "eventName": "ポケモンセンターわくわくおたんじょうび",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ポケモンセンター",
+      "venues": [
+        "pokemon-center"
+      ],
       "startDate": "2019-11-15",
       "endDate": "2021-01-31",
       "region": [
@@ -4378,7 +4441,9 @@
       ],
       "eventName": "ポケモンセンターわくわくおたんじょうび",
       "distributionMethod": "シリアルコード",
-      "distributionLocation": "ポケモンセンター",
+      "venues": [
+        "pokemon-center"
+      ],
       "startDate": "2019-11-15",
       "endDate": "2021-01-31",
       "region": [

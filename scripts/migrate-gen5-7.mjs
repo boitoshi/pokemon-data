@@ -78,7 +78,6 @@ const OUTPUT_KEY_ORDER = [
   "eventName",
   "event",
   "distributionMethod",
-  "distributionLocation",
   "startDate",
   "endDate",
   "region",
@@ -277,7 +276,6 @@ function convertEntry(entry) {
     throw new Error(`distributionMethod が空です (managementId=${entry.managementId})`);
   }
   out.distributionMethod = applyFixMap("distributionMethod", entry.distributionMethod);
-  if (entry.distributionLocation !== "") out.distributionLocation = entry.distributionLocation;
 
   out.startDate = entry.startDate;
   if (entry.endDate !== "") out.endDate = entry.endDate;

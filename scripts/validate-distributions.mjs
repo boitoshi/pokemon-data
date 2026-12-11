@@ -22,6 +22,23 @@ const ribbonsMap = readJson("mappings/ribbons.json");
 const regionsMap = readJson("mappings/regions.json");
 const methodsMap = readJson("mappings/distribution-methods.json");
 const ballsMap = readJson("mappings/balls.json");
+const venuesMap = readJson("mappings/venues.json");
+const venueCategories = new Set([
+  "pokemon-center", "game-shop", "theater", "event-venue", "tournament-venue", "partner-store",
+]);
+if (venuesMap === null || typeof venuesMap !== "object" || Array.isArray(venuesMap)) {
+  throw new Error("mappings/venues.json: オブジェクトである必要があります");
+}
+for (const [slug, venue] of Object.entries(venuesMap)) {
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
+    throw new Error(`mappings/venues.json: スラッグ "${slug}" が不正です`);
+  }
+  if (venue === null || typeof venue !== "object" || Array.isArray(venue) ||
+      Object.keys(venue).length !== 2 || !Object.hasOwn(venue, "name") || !Object.hasOwn(venue, "category") ||
+      typeof venue.name !== "string" || venue.name.trim() === "" || !venueCategories.has(venue.category)) {
+    throw new Error(`mappings/venues.json: "${slug}" は表示名 name と所定の分類 category のみを持つ必要があります`);
+  }
+}
 const teraTypeNames = new Set(Object.values(readJson("mappings/types.json")));
 // moveByTeraType を持つエントリの moves[slot] に置く目印
 const TERA_MOVE_MARKER = "（テラスタイプで変わる）";
@@ -151,6 +168,26 @@ for (const fileName of files) {
       if (!entryPropertyNames.has(key)) {
         throw new Error(`${where}: 未知のフィールド "${key}" があります（distributions/schema.json の entry.properties に未定義）`);
       }
+    }
+
+    if ("venues" in entry) {
+      if (!Array.isArray(entry.venues) || entry.venues.some((slug) => typeof slug !== "string")) {
+        throw new Error(`${where}: venues は文字列の配列である必要があります`);
+      }
+      if (entry.venues.length === 0) {
+        throw new Error(`${where}: venues は1件以上必要です`);
+      }
+      if (new Set(entry.venues).size !== entry.venues.length) {
+        throw new Error(`${where}: venues に重複があります`);
+      }
+      for (const slug of entry.venues) {
+        if (!Object.hasOwn(venuesMap, slug)) {
+          throw new Error(`${where}: venues の "${slug}" が mappings/venues.json にありません`);
+        }
+      }
+    }
+    if ("locationNote" in entry && (typeof entry.locationNote !== "string" || entry.locationNote.trim() === "")) {
+      throw new Error(`${where}: locationNote には空白以外の文字を含む文字列が必要です`);
     }
 
     // schema の event は type: object で、kind は必須ではない。kind があるときだけ enum で検証する。

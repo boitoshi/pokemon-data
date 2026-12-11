@@ -2036,7 +2036,6 @@
       ],
       "eventName": "モンスターボール Plus特典 ミュウ",
       "distributionMethod": "モンスターボール Plus",
-      "distributionLocation": "モンスターボール Plus",
       "startDate": "2018-11-16",
       "region": [
         "全世界"
@@ -2071,7 +2070,6 @@
       ],
       "eventName": "モンスターボール Plus特典 ミュウ（中国本土）",
       "distributionMethod": "モンスターボール Plus",
-      "distributionLocation": "モンスターボール Plus",
       "startDate": "2024-09-26",
       "endDate": "2026-05-15",
       "region": [
@@ -2584,7 +2582,9 @@
       ],
       "eventName": "PJCS2018チャンピオンの　ニドクイン",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "幕張メッセ（PJCS2019会場）",
+      "venues": [
+        "pjcs-2019"
+      ],
       "startDate": "2019-06-08",
       "endDate": "2019-06-09",
       "region": [
@@ -5850,7 +5850,18 @@
       ],
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "notes": "体験版から本編への転送に期限はない。ただし、本編で受け取った個体を『Pokémon HOME』へ送るには『ポケモンバンク』経由が必要。バンクの新規ダウンロードは2023年3月28日に終了しているため、送れるのはバンクを導入済みの本体のみで、そのバンクも2027年2月26日12時にサービスを終了する。それ以降は HOME へ送れなくなる。",
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/info/2022/02/220216_gm01.html",
+          "label": "ポケモン公式: 『ポケモンバンク』サービス終了のお知らせ（2027年2月26日12:00にサービス終了）"
+        },
+        {
+          "url": "https://support.nintendo.com/jp/information/2022/0216.html",
+          "label": "任天堂: ニンテンドーeショップサービス終了に伴うお知らせ（ポケモンバンクの新規ダウンロードは2023年3月28日に終了）"
+        }
+      ]
     },
     {
       "id": "07154",
@@ -6311,7 +6322,10 @@
       ],
       "eventName": "化ける！ピカピカゴーストパーティ！",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "ポケモンセンター・ポケモンストア",
+      "venues": [
+        "pokemon-center",
+        "pokemon-store"
+      ],
       "startDate": "2017-09-22",
       "endDate": "2017-11-16",
       "region": [
@@ -6339,7 +6353,9 @@
       ],
       "eventName": "2018年世界チャンピオン Paulのトリトドン",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "Greater Columbus Convention Center（2019年北米国際選手権会場）",
+      "venues": [
+        "naic-2019"
+      ],
       "startDate": "2019-06-21",
       "endDate": "2019-06-23",
       "region": [
@@ -6376,7 +6392,9 @@
       ],
       "eventName": "カプ・コケコ（Spring Pokémon League・韓国）",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "Spring Pokémon League 会場（韓国）",
+      "venues": [
+        "spring-pokemon-league-korea-2017"
+      ],
       "startDate": "2017-04-08",
       "endDate": "2017-04-09",
       "region": [
@@ -6406,6 +6424,66 @@
       "source": {
         "kind": "self",
         "note": "Serebii イベントDB（events/dex/785）の South Korea 行による。"
+      }
+    },
+    {
+      "id": "07171",
+      "dexNo": 25,
+      "pokemonName": "ピカチュウ",
+      "games": [
+        "sun",
+        "moon",
+        "ultra_sun",
+        "ultra_moon"
+      ],
+      "eventName": "ミックスオレを持ったピカチュウ",
+      "distributionMethod": "ローカル通信",
+      "venues": [
+        "pokemon-center",
+        "pokemon-store"
+      ],
+      "locationNote": "全国のポケモンセンターとポケモンストアが対象。",
+      "startDate": "2018-03-14",
+      "endDate": "2018-04-22",
+      "region": [
+        "日本"
+      ],
+      "level": 5,
+      "ability": "せいでんき",
+      "ball": "プレシャスボール",
+      "heldItem": "ミックスオレ",
+      "ot": {
+        "JPN": "ポケカフェ"
+      },
+      "trainerId": "180314",
+      "moves": [
+        "おいわい",
+        "あまいかおり",
+        "カウンター",
+        "リフレッシュ"
+      ],
+      "ribbons": [
+        "プレミアリボン"
+      ],
+      "notes": "ポケモンセンタートウキョーDX・ポケモンカフェのオープン記念配布。ソフト1本につき1匹受け取れた。",
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/sp/pokecen_tokyodx/present/",
+          "label": "ポケットモンスターオフィシャルサイトの配布告知"
+        },
+        {
+          "url": "https://projectpokemon.org/home/files/file/2687-pokemon-cafe-pikachu/",
+          "label": "Project Pokémonのふしぎなカード資料（WC ID 287）"
+        },
+        {
+          "url": "https://3secondsgameover.com/e/pokepresent_20180316124150",
+          "label": "配布当時の来店・受け取り記録"
+        }
+      ],
+      "source": {
+        "kind": "official",
+        "url": "https://www.pokemon.co.jp/sp/pokecen_tokyodx/present/",
+        "note": "配布期間・実施店舗・対象ソフト・受け取り条件は公式告知。個体の詳細とローカル通信はふしぎなカード資料および当時の受け取り記録を参照。"
       }
     }
   ]

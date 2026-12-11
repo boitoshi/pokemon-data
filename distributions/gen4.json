@@ -326,7 +326,17 @@
       ],
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/List_of_local_Japanese_event_Pok%C3%A9mon_distributions_in_Generation_IV",
+          "label": "Bulbapedia: 第4世代の日本のローカル配布一覧"
+        }
+      ],
+      "venues": [
+        "theater"
+      ],
+      "locationNote": "2007年7月1日・7日に行われた映画の試写会でも配布。"
     },
     {
       "id": "04010",
@@ -1025,7 +1035,17 @@
       ],
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/List_of_local_Japanese_event_Pok%C3%A9mon_distributions_in_Generation_IV",
+          "label": "Bulbapedia: 第4世代の日本のローカル配布一覧（中野サンプラザの先行イベント）"
+        }
+      ],
+      "venues": [
+        "theater"
+      ],
+      "locationNote": "2008年7月6日に東京・中野サンプラザで開かれた先行イベントでも配布。"
     },
     {
       "id": "04029",
@@ -1460,7 +1480,17 @@
       ],
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/List_of_local_Japanese_event_Pok%C3%A9mon_distributions_in_Generation_IV",
+          "label": "Bulbapedia: 第4世代の日本のローカル配布一覧（中野サンプラザ・御堂会館の先行イベント）"
+        }
+      ],
+      "venues": [
+        "theater"
+      ],
+      "locationNote": "2009年7月5日に東京・中野サンプラザと大阪・御堂会館で開かれた先行イベントでも配布。"
     },
     {
       "id": "04040",
@@ -1920,7 +1950,11 @@
       ],
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "venues": [
+        "theater"
+      ],
+      "locationNote": "2010年7月3日に行われた先行イベントでも配布。"
     },
     {
       "id": "04051",
@@ -2445,7 +2479,10 @@
       ],
       "eventName": "GameStop Raikou",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "GameStop店舗（米国・カナダ）",
+      "venues": [
+        "gamestop-us",
+        "gamestop-canada"
+      ],
       "startDate": "2011-01-03",
       "endDate": "2011-01-09",
       "region": [
@@ -2489,7 +2526,10 @@
       ],
       "eventName": "GameStop Entei",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "GameStop店舗（米国・カナダ）",
+      "venues": [
+        "gamestop-us",
+        "gamestop-canada"
+      ],
       "startDate": "2011-01-17",
       "endDate": "2011-01-23",
       "region": [
@@ -2533,7 +2573,10 @@
       ],
       "eventName": "GameStop Suicune",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "GameStop店舗（米国・カナダ）",
+      "venues": [
+        "gamestop-us",
+        "gamestop-canada"
+      ],
       "startDate": "2011-01-31",
       "endDate": "2011-02-06",
       "region": [
@@ -2627,7 +2670,9 @@
       ],
       "eventName": "GameStop Pichu",
       "distributionMethod": "ローカル通信",
-      "distributionLocation": "GameStop店舗（米国）",
+      "venues": [
+        "gamestop-us"
+      ],
       "startDate": "2010-01-30",
       "endDate": "2010-02-14",
       "region": [

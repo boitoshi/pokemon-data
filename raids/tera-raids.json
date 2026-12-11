@@ -1,7 +1,7 @@
 {
   "$schema": "tera-raids-v1",
-  "checkedUntil": "2026-11-13",
-  "checkedAt": "2026-11-07",
+  "checkedUntil": "2026-12-11",
+  "checkedAt": "2026-12-11",
   "commonNotes": [
     "★7の黒い結晶のテラレイドバトルで出会えるポケモンは、1つのセーブデータにつき1匹だけ捕まえられる。捕まえたあとも期間内なら参加して報酬は受け取れる。"
   ],
@@ -964,6 +964,97 @@
       "reward": "さいきょうのあかし",
       "notes": "再登場。最強のサザンドラの翌週の開催。★7黒い結晶。過去のイベントテラレイドバトルで「最強のヌメルゴン」を捕まえたことがあるセーブデータでは捕まえられない。",
       "sourceUrl": "https://sv-news.pokemon.co.jp/ja/page/486.html"
+    },
+    {
+      "id": "sv-2026-11-kommo-o",
+      "raidType": "mightiest",
+      "eventName": "最強のジャラランガ",
+      "pokemonName": "ジャラランガ",
+      "dexNo": 784,
+      "games": [
+        "scarlet",
+        "violet"
+      ],
+      "teraType": "かくとう",
+      "startDate": "2026-11-13",
+      "endDate": "2026-11-20",
+      "startTime": "09:00",
+      "endTime": "08:59",
+      "reward": "さいきょうのあかし",
+      "notes": "再登場。最強のヌメルゴンの翌週の開催。★7黒い結晶。過去のイベントテラレイドバトルで「最強のジャラランガ」を捕まえたことがあるセーブデータでは捕まえられない。",
+      "sourceUrl": "https://sv-news.pokemon.co.jp/ja/page/487.html"
+    },
+    {
+      "id": "sv-2026-11-dragapult",
+      "raidType": "mightiest",
+      "eventName": "最強のドラパルト",
+      "pokemonName": "ドラパルト",
+      "dexNo": 887,
+      "games": [
+        "scarlet",
+        "violet"
+      ],
+      "teraType": "ドラゴン",
+      "startDate": "2026-11-20",
+      "endDate": "2026-11-27",
+      "startTime": "09:00",
+      "endTime": "08:59",
+      "reward": "さいきょうのあかし",
+      "notes": "再登場。最強のジャラランガの翌週の開催。★7黒い結晶。過去のイベントテラレイドバトルで「最強のドラパルト」を捕まえたことがあるセーブデータでは捕まえられない。",
+      "sourceUrl": "https://sv-news.pokemon.co.jp/ja/page/488.html"
+    },
+    {
+      "id": "sv-2026-11-baxcalibur",
+      "raidType": "mightiest",
+      "eventName": "最強のセグレイブ",
+      "pokemonName": "セグレイブ",
+      "dexNo": 998,
+      "games": [
+        "scarlet",
+        "violet"
+      ],
+      "teraType": "こおり",
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-04",
+      "startTime": "09:00",
+      "endTime": "08:59",
+      "reward": "さいきょうのあかし",
+      "notes": "再登場。最強のドラパルトの翌週の開催。★7黒い結晶。過去のイベントテラレイドバトルで「最強のセグレイブ」を捕まえたことがあるセーブデータでは捕まえられない。",
+      "sourceUrl": "https://sv-news.pokemon.co.jp/ja/page/489.html"
+    },
+    {
+      "id": "sv-2026-12-walking-wake",
+      "raidType": "event",
+      "eventName": "ウネルミナモ再登場",
+      "pokemonName": "ウネルミナモ",
+      "dexNo": 1009,
+      "games": [
+        "scarlet"
+      ],
+      "teraType": "みず",
+      "startDate": "2026-12-04",
+      "endDate": "2027-01-08",
+      "startTime": "09:00",
+      "endTime": "08:59",
+      "notes": "★5の通常結晶。『スカーレット』のみ出現（『バイオレット』はテツノイサハ）。通常のプレイでは出会えない。1セーブデータにつき1匹。過去のイベントで捕獲済みなら再捕獲不可。",
+      "sourceUrl": "https://sv-news.pokemon.co.jp/ja/page/491.html"
+    },
+    {
+      "id": "sv-2026-12-iron-leaves",
+      "raidType": "event",
+      "eventName": "テツノイサハ再登場",
+      "pokemonName": "テツノイサハ",
+      "dexNo": 1010,
+      "games": [
+        "violet"
+      ],
+      "teraType": "エスパー",
+      "startDate": "2026-12-04",
+      "endDate": "2027-01-08",
+      "startTime": "09:00",
+      "endTime": "08:59",
+      "notes": "★5の通常結晶。『バイオレット』のみ出現（『スカーレット』はウネルミナモ）。通常のプレイでは出会えない。1セーブデータにつき1匹。過去のイベントで捕獲済みなら再捕獲不可。",
+      "sourceUrl": "https://sv-news.pokemon.co.jp/ja/page/491.html"
     }
   ]
 }

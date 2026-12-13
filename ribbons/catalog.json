@@ -2257,10 +2257,14 @@
               "ultra_moon"
             ],
             "availability": "ended",
-            "note": "配布ポケモンに最初から付いている。配布実績は第7世代の大会配布（ワルビアル）だけで、配布は終了。受け取れたのが SM だけか USUM もかは未確認"
+            "note": "配布ポケモンに最初から付いている。配布実績は第7世代の大会配布（ワルビアル）だけで、配布は終了。受け取り先はサン・ムーン・ウルトラサン・ウルトラムーンの4作品（公式の配布告知）"
           }
         ],
         "references": [
+          {
+            "url": "https://www.pokemon.com/uk/play-pokemon/internationals/2018/north-america/pokemon-distribution",
+            "label": "Pokémon 公式（英国）: 2018年世界大会会場でのワルビアル配布（ローカル通信・対象ソフト4作品）"
+          },
           {
             "url": "https://github.com/kwsch/PKHeX/tree/09e7f18fbb33635e35cf9ffcbfd3322403780f8e/PKHeX.Core/Resources/legality/mgdb",
             "label": "PKHeX: 配布データ mgdb（wc4〜wa9。2026-09-27 のコミット）"
@@ -2270,7 +2274,7 @@
             "label": "Bulbapedia: List of Ribbons in the games"
           }
         ],
-        "checkedAt": "2026-09-30"
+        "checkedAt": "2026-12-14"
       }
     ]
   },

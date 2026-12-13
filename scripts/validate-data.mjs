@@ -50,6 +50,30 @@ for (const [apiKey, mapping] of Object.entries(pokemonNames)) {
   }
 }
 
+// pokemon/evolutions.json: キーは進化先の図鑑番号。両端が all.json にあり、名前が一致すること
+const evolutions = readJson("pokemon/evolutions.json");
+for (const [key, evo] of Object.entries(evolutions)) {
+  if (key.startsWith("_")) continue;
+  if (String(evo.no) !== key) {
+    throw new Error(`pokemon/evolutions.json key ${key} does not match no ${evo.no}`);
+  }
+  if (evo.from === evo.no) {
+    throw new Error(`pokemon/evolutions.json ${key}: from equals no`);
+  }
+  for (const [no, name, label] of [[evo.no, evo.name_ja, "no"], [evo.from, evo.from_ja, "from"]]) {
+    const entry = pokemon[String(no)];
+    if (!entry) {
+      throw new Error(`pokemon/evolutions.json ${key}: ${label} references missing dex number: ${no}`);
+    }
+    if (entry.name_ja !== name) {
+      throw new Error(`pokemon/evolutions.json ${key}: ${label} name mismatch: ${name} != ${entry.name_ja}`);
+    }
+  }
+  if ("viaForm" in evo && (typeof evo.viaForm !== "string" || evo.viaForm === "")) {
+    throw new Error(`pokemon/evolutions.json ${key}: viaForm must be a non-empty string`);
+  }
+}
+
 const validTypes = new Set(Object.values(readJson("mappings/types.json")));
 function validateTypes(types, label) {
   if (!Array.isArray(types) || types.length < 1 || types.length > 2) {

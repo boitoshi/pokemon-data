@@ -3,6 +3,10 @@
     "requiredKeys": ["no", "name_ja", "name_en", "gen", "is_legendary", "is_mythical", "types"],
     "minEntries": 1000
   },
+  "pokemon/evolutions.json": {
+    "requiredKeys": ["no", "name_ja", "from", "from_ja"],
+    "minEntries": 480
+  },
   "games/titles.json": {
     "requiredKeys": ["id", "name", "name_en", "generation", "platform", "group"],
     "minEntries": 40

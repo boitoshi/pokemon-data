@@ -8,6 +8,7 @@
 
 - `pokemon/all.json` — ポケモンマスターデータ（種族・フォーム）の正本
 - `pokemon/history.json` — 種族・フォームの時系列の事実（過去タイプ・フォーム登場ソフト）の正本（手書き。fetch系スクリプトは読まない・書かない。ADR 0016）
+- `pokemon/evolutions.json` — 種族の進化関係（進化前 → 進化先。キーは進化先の図鑑番号）の正本（種まき後は手書き。`scripts/seed-evolutions.py` は種まきと外部データとの差の確認だけで、正本を上書きしない。content-hub ADR 0022）
 - `pokemon/game-compatibility.json` — 作品（ゲームグループ）に入れる種族の対応（全国図鑑番号）。`scripts/validate-game-compatibility.mjs` が検証し、ribbon-tracker `scripts/generate-game-compatibility.mjs` が読む
 - `forms/special-forms.json` — 特殊フォーム（メガ・リージョン・キョダイマックス等）の定義の正本（手書き。`scripts/fetch-forms.py` の入力で、`pokemon/all.json` の forms はここから生成。ADR 0012）
 - `games/` — ゲームタイトル・グループ・世代定義の正本

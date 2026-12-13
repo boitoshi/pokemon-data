@@ -15,9 +15,12 @@ ROOT = Path(__file__).resolve().parent.parent
 CSV_BASE = "https://raw.githubusercontent.com/PokeAPI/pokeapi/8ad646541e6b13fd4a51734ea7444bfd4da224be/data/v2/csv/"
 TRAINER_FILES = ("trainers/elite-four.json", "trainers/gym-leaders.json")
 FALLBACK_NAMES = {"Crabominite", "Hawluchanite", "Chesnaughtite", "Lucarionite Z"}
+# ダイマックスクリスタル（★And458 等。日英とも星の記号＋英数字で対比にならない）は収録しない（2026-12-13 オーナー判断）
+EXCLUDED_PREFIXES = ("dynamax-crystal-",)
 DESCRIPTION = (
     "もちものの英日対比表。PokeAPI の items.csv のうち英日両方の名前がそろう項目を収録する。"
     "ZA の新メガストーン4件は trainers データ側の既存の日本語表記を維持する。"
+    "ダイマックスクリスタル（★And458 等）は対比にならないので収録しない。"
 )
 SOURCE = (
     "PokeAPI data v2 CSV（commit 8ad646541e6b13fd4a51734ea7444bfd4da224be の items.csv / item_names.csv、"
@@ -69,6 +72,8 @@ def main() -> None:
     for item in sorted(items, key=lambda row: int(row["id"])):
         item_id = int(item["id"])
         identifier = item["identifier"]
+        if identifier.startswith(EXCLUDED_PREFIXES):
+            continue
         localized = names.get(item_id, {})
         en = localized.get("9", "")
         ja = localized.get("1", "")

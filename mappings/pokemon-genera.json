@@ -1,0 +1,5129 @@
+{
+  "_description": "ポケモンの分類名の英日対比表。全国図鑑1〜1025の種族を対象とし、キーは pokemon_names.json と共通。",
+  "_source": "PokeAPI data v2 CSV（commit 8ad646541e6b13fd4a51734ea7444bfd4da224be の pokemon_species_names.csv の genus 列、日本語 local_language_id=1、英語 local_language_id=9）。mappings/pokemon_names.json と全国図鑑番号で照合。",
+  "bulbasaur": {
+    "en": "Seed Pokémon",
+    "ja": "たねポケモン",
+    "dex_no": 1
+  },
+  "ivysaur": {
+    "en": "Seed Pokémon",
+    "ja": "たねポケモン",
+    "dex_no": 2
+  },
+  "venusaur": {
+    "en": "Seed Pokémon",
+    "ja": "たねポケモン",
+    "dex_no": 3
+  },
+  "charmander": {
+    "en": "Lizard Pokémon",
+    "ja": "とかげポケモン",
+    "dex_no": 4
+  },
+  "charmeleon": {
+    "en": "Flame Pokémon",
+    "ja": "かえんポケモン",
+    "dex_no": 5
+  },
+  "charizard": {
+    "en": "Flame Pokémon",
+    "ja": "かえんポケモン",
+    "dex_no": 6
+  },
+  "squirtle": {
+    "en": "Tiny Turtle Pokémon",
+    "ja": "かめのこポケモン",
+    "dex_no": 7
+  },
+  "wartortle": {
+    "en": "Turtle Pokémon",
+    "ja": "かめポケモン",
+    "dex_no": 8
+  },
+  "blastoise": {
+    "en": "Shellfish Pokémon",
+    "ja": "こうらポケモン",
+    "dex_no": 9
+  },
+  "caterpie": {
+    "en": "Worm Pokémon",
+    "ja": "いもむしポケモン",
+    "dex_no": 10
+  },
+  "metapod": {
+    "en": "Cocoon Pokémon",
+    "ja": "さなぎポケモン",
+    "dex_no": 11
+  },
+  "butterfree": {
+    "en": "Butterfly Pokémon",
+    "ja": "ちょうちょポケモン",
+    "dex_no": 12
+  },
+  "weedle": {
+    "en": "Hairy Bug Pokémon",
+    "ja": "けむしポケモン",
+    "dex_no": 13
+  },
+  "kakuna": {
+    "en": "Cocoon Pokémon",
+    "ja": "さなぎポケモン",
+    "dex_no": 14
+  },
+  "beedrill": {
+    "en": "Poison Bee Pokémon",
+    "ja": "どくばちポケモン",
+    "dex_no": 15
+  },
+  "pidgey": {
+    "en": "Tiny Bird Pokémon",
+    "ja": "ことりポケモン",
+    "dex_no": 16
+  },
+  "pidgeotto": {
+    "en": "Bird Pokémon",
+    "ja": "とりポケモン",
+    "dex_no": 17
+  },
+  "pidgeot": {
+    "en": "Bird Pokémon",
+    "ja": "とりポケモン",
+    "dex_no": 18
+  },
+  "rattata": {
+    "en": "Mouse Pokémon",
+    "ja": "ねずみポケモン",
+    "dex_no": 19
+  },
+  "raticate": {
+    "en": "Mouse Pokémon",
+    "ja": "ねずみポケモン",
+    "dex_no": 20
+  },
+  "spearow": {
+    "en": "Tiny Bird Pokémon",
+    "ja": "ことりポケモン",
+    "dex_no": 21
+  },
+  "fearow": {
+    "en": "Beak Pokémon",
+    "ja": "くちばしポケモン",
+    "dex_no": 22
+  },
+  "ekans": {
+    "en": "Snake Pokémon",
+    "ja": "へびポケモン",
+    "dex_no": 23
+  },
+  "arbok": {
+    "en": "Cobra Pokémon",
+    "ja": "コブラポケモン",
+    "dex_no": 24
+  },
+  "pikachu": {
+    "en": "Mouse Pokémon",
+    "ja": "ねずみポケモン",
+    "dex_no": 25
+  },
+  "raichu": {
+    "en": "Mouse Pokémon",
+    "ja": "ねずみポケモン",
+    "dex_no": 26
+  },
+  "sandshrew": {
+    "en": "Mouse Pokémon",
+    "ja": "ねずみポケモン",
+    "dex_no": 27
+  },
+  "sandslash": {
+    "en": "Mouse Pokémon",
+    "ja": "ねずみポケモン",
+    "dex_no": 28
+  },
+  "nidoran-f": {
+    "en": "Poison Pin Pokémon",
+    "ja": "どくばりポケモン",
+    "dex_no": 29
+  },
+  "nidorina": {
+    "en": "Poison Pin Pokémon",
+    "ja": "どくばりポケモン",
+    "dex_no": 30
+  },
+  "nidoqueen": {
+    "en": "Drill Pokémon",
+    "ja": "ドリルポケモン",
+    "dex_no": 31
+  },
+  "nidoran-m": {
+    "en": "Poison Pin Pokémon",
+    "ja": "どくばりポケモン",
+    "dex_no": 32
+  },
+  "nidorino": {
+    "en": "Poison Pin Pokémon",
+    "ja": "どくばりポケモン",
+    "dex_no": 33
+  },
+  "nidoking": {
+    "en": "Drill Pokémon",
+    "ja": "ドリルポケモン",
+    "dex_no": 34
+  },
+  "clefairy": {
+    "en": "Fairy Pokémon",
+    "ja": "ようせいポケモン",
+    "dex_no": 35
+  },
+  "clefable": {
+    "en": "Fairy Pokémon",
+    "ja": "ようせいポケモン",
+    "dex_no": 36
+  },
+  "vulpix": {
+    "en": "Fox Pokémon",
+    "ja": "きつねポケモン",
+    "dex_no": 37
+  },
+  "ninetales": {
+    "en": "Fox Pokémon",
+    "ja": "きつねポケモン",
+    "dex_no": 38
+  },
+  "jigglypuff": {
+    "en": "Balloon Pokémon",
+    "ja": "ふうせんポケモン",
+    "dex_no": 39
+  },
+  "wigglytuff": {
+    "en": "Balloon Pokémon",
+    "ja": "ふうせんポケモン",
+    "dex_no": 40
+  },
+  "zubat": {
+    "en": "Bat Pokémon",
+    "ja": "こうもりポケモン",
+    "dex_no": 41
+  },
+  "golbat": {
+    "en": "Bat Pokémon",
+    "ja": "こうもりポケモン",
+    "dex_no": 42
+  },
+  "oddish": {
+    "en": "Weed Pokémon",
+    "ja": "ざっそうポケモン",
+    "dex_no": 43
+  },
+  "gloom": {
+    "en": "Weed Pokémon",
+    "ja": "ざっそうポケモン",
+    "dex_no": 44
+  },
+  "vileplume": {
+    "en": "Flower Pokémon",
+    "ja": "フラワーポケモン",
+    "dex_no": 45
+  },
+  "paras": {
+    "en": "Mushroom Pokémon",
+    "ja": "きのこポケモン",
+    "dex_no": 46
+  },
+  "parasect": {
+    "en": "Mushroom Pokémon",
+    "ja": "きのこポケモン",
+    "dex_no": 47
+  },
+  "venonat": {
+    "en": "Insect Pokémon",
+    "ja": "こんちゅうポケモン",
+    "dex_no": 48
+  },
+  "venomoth": {
+    "en": "Poison Moth Pokémon",
+    "ja": "どくがポケモン",
+    "dex_no": 49
+  },
+  "diglett": {
+    "en": "Mole Pokémon",
+    "ja": "もぐらポケモン",
+    "dex_no": 50
+  },
+  "dugtrio": {
+    "en": "Mole Pokémon",
+    "ja": "もぐらポケモン",
+    "dex_no": 51
+  },
+  "meowth": {
+    "en": "Scratch Cat Pokémon",
+    "ja": "ばけねこポケモン",
+    "dex_no": 52
+  },
+  "persian": {
+    "en": "Classy Cat Pokémon",
+    "ja": "シャムネコポケモン",
+    "dex_no": 53
+  },
+  "psyduck": {
+    "en": "Duck Pokémon",
+    "ja": "あひるポケモン",
+    "dex_no": 54
+  },
+  "golduck": {
+    "en": "Duck Pokémon",
+    "ja": "あひるポケモン",
+    "dex_no": 55
+  },
+  "mankey": {
+    "en": "Pig Monkey Pokémon",
+    "ja": "ぶたざるポケモン",
+    "dex_no": 56
+  },
+  "primeape": {
+    "en": "Pig Monkey Pokémon",
+    "ja": "ぶたざるポケモン",
+    "dex_no": 57
+  },
+  "growlithe": {
+    "en": "Puppy Pokémon",
+    "ja": "こいぬポケモン",
+    "dex_no": 58
+  },
+  "arcanine": {
+    "en": "Legendary Pokémon",
+    "ja": "でんせつポケモン",
+    "dex_no": 59
+  },
+  "poliwag": {
+    "en": "Tadpole Pokémon",
+    "ja": "おたまポケモン",
+    "dex_no": 60
+  },
+  "poliwhirl": {
+    "en": "Tadpole Pokémon",
+    "ja": "おたまポケモン",
+    "dex_no": 61
+  },
+  "poliwrath": {
+    "en": "Tadpole Pokémon",
+    "ja": "おたまポケモン",
+    "dex_no": 62
+  },
+  "abra": {
+    "en": "Psi Pokémon",
+    "ja": "ねんりきポケモン",
+    "dex_no": 63
+  },
+  "kadabra": {
+    "en": "Psi Pokémon",
+    "ja": "ねんりきポケモン",
+    "dex_no": 64
+  },
+  "alakazam": {
+    "en": "Psi Pokémon",
+    "ja": "ねんりきポケモン",
+    "dex_no": 65
+  },
+  "machop": {
+    "en": "Superpower Pokémon",
+    "ja": "かいりきポケモン",
+    "dex_no": 66
+  },
+  "machoke": {
+    "en": "Superpower Pokémon",
+    "ja": "かいりきポケモン",
+    "dex_no": 67
+  },
+  "machamp": {
+    "en": "Superpower Pokémon",
+    "ja": "かいりきポケモン",
+    "dex_no": 68
+  },
+  "bellsprout": {
+    "en": "Flower Pokémon",
+    "ja": "フラワーポケモン",
+    "dex_no": 69
+  },
+  "weepinbell": {
+    "en": "Flycatcher Pokémon",
+    "ja": "ハエとりポケモン",
+    "dex_no": 70
+  },
+  "victreebel": {
+    "en": "Flycatcher Pokémon",
+    "ja": "ハエとりポケモン",
+    "dex_no": 71
+  },
+  "tentacool": {
+    "en": "Jellyfish Pokémon",
+    "ja": "くらげポケモン",
+    "dex_no": 72
+  },
+  "tentacruel": {
+    "en": "Jellyfish Pokémon",
+    "ja": "くらげポケモン",
+    "dex_no": 73
+  },
+  "geodude": {
+    "en": "Rock Pokémon",
+    "ja": "がんせきポケモン",
+    "dex_no": 74
+  },
+  "graveler": {
+    "en": "Rock Pokémon",
+    "ja": "がんせきポケモン",
+    "dex_no": 75
+  },
+  "golem": {
+    "en": "Megaton Pokémon",
+    "ja": "メガトンポケモン",
+    "dex_no": 76
+  },
+  "ponyta": {
+    "en": "Fire Horse Pokémon",
+    "ja": "ひのうまポケモン",
+    "dex_no": 77
+  },
+  "rapidash": {
+    "en": "Fire Horse Pokémon",
+    "ja": "ひのうまポケモン",
+    "dex_no": 78
+  },
+  "slowpoke": {
+    "en": "Dopey Pokémon",
+    "ja": "まぬけポケモン",
+    "dex_no": 79
+  },
+  "slowbro": {
+    "en": "Hermit Crab Pokémon",
+    "ja": "やどかりポケモン",
+    "dex_no": 80
+  },
+  "magnemite": {
+    "en": "Magnet Pokémon",
+    "ja": "じしゃくポケモン",
+    "dex_no": 81
+  },
+  "magneton": {
+    "en": "Magnet Pokémon",
+    "ja": "じしゃくポケモン",
+    "dex_no": 82
+  },
+  "farfetchd": {
+    "en": "Wild Duck Pokémon",
+    "ja": "かるがもポケモン",
+    "dex_no": 83
+  },
+  "doduo": {
+    "en": "Twin Bird Pokémon",
+    "ja": "ふたごどりポケモン",
+    "dex_no": 84
+  },
+  "dodrio": {
+    "en": "Triple Bird Pokémon",
+    "ja": "みつごどりポケモン",
+    "dex_no": 85
+  },
+  "seel": {
+    "en": "Sea Lion Pokémon",
+    "ja": "あしかポケモン",
+    "dex_no": 86
+  },
+  "dewgong": {
+    "en": "Sea Lion Pokémon",
+    "ja": "あしかポケモン",
+    "dex_no": 87
+  },
+  "grimer": {
+    "en": "Sludge Pokémon",
+    "ja": "ヘドロポケモン",
+    "dex_no": 88
+  },
+  "muk": {
+    "en": "Sludge Pokémon",
+    "ja": "ヘドロポケモン",
+    "dex_no": 89
+  },
+  "shellder": {
+    "en": "Bivalve Pokémon",
+    "ja": "２まいがいポケモン",
+    "dex_no": 90
+  },
+  "cloyster": {
+    "en": "Bivalve Pokémon",
+    "ja": "２まいがいポケモン",
+    "dex_no": 91
+  },
+  "gastly": {
+    "en": "Gas Pokémon",
+    "ja": "ガスじょうポケモン",
+    "dex_no": 92
+  },
+  "haunter": {
+    "en": "Gas Pokémon",
+    "ja": "ガスじょうポケモン",
+    "dex_no": 93
+  },
+  "gengar": {
+    "en": "Shadow Pokémon",
+    "ja": "シャドーポケモン",
+    "dex_no": 94
+  },
+  "onix": {
+    "en": "Rock Snake Pokémon",
+    "ja": "いわへびポケモン",
+    "dex_no": 95
+  },
+  "drowzee": {
+    "en": "Hypnosis Pokémon",
+    "ja": "さいみんポケモン",
+    "dex_no": 96
+  },
+  "hypno": {
+    "en": "Hypnosis Pokémon",
+    "ja": "さいみんポケモン",
+    "dex_no": 97
+  },
+  "krabby": {
+    "en": "River Crab Pokémon",
+    "ja": "さわがにポケモン",
+    "dex_no": 98
+  },
+  "kingler": {
+    "en": "Pincer Pokémon",
+    "ja": "はさみポケモン",
+    "dex_no": 99
+  },
+  "voltorb": {
+    "en": "Ball Pokémon",
+    "ja": "ボールポケモン",
+    "dex_no": 100
+  },
+  "electrode": {
+    "en": "Ball Pokémon",
+    "ja": "ボールポケモン",
+    "dex_no": 101
+  },
+  "exeggcute": {
+    "en": "Egg Pokémon",
+    "ja": "たまごポケモン",
+    "dex_no": 102
+  },
+  "exeggutor": {
+    "en": "Coconut Pokémon",
+    "ja": "やしのみポケモン",
+    "dex_no": 103
+  },
+  "cubone": {
+    "en": "Lonely Pokémon",
+    "ja": "こどくポケモン",
+    "dex_no": 104
+  },
+  "marowak": {
+    "en": "Bone Keeper Pokémon",
+    "ja": "ほねずきポケモン",
+    "dex_no": 105
+  },
+  "hitmonlee": {
+    "en": "Kicking Pokémon",
+    "ja": "キックポケモン",
+    "dex_no": 106
+  },
+  "hitmonchan": {
+    "en": "Punching Pokémon",
+    "ja": "パンチポケモン",
+    "dex_no": 107
+  },
+  "lickitung": {
+    "en": "Licking Pokémon",
+    "ja": "なめまわしポケモン",
+    "dex_no": 108
+  },
+  "koffing": {
+    "en": "Poison Gas Pokémon",
+    "ja": "どくガスポケモン",
+    "dex_no": 109
+  },
+  "weezing": {
+    "en": "Poison Gas Pokémon",
+    "ja": "どくガスポケモン",
+    "dex_no": 110
+  },
+  "rhyhorn": {
+    "en": "Spikes Pokémon",
+    "ja": "とげとげポケモン",
+    "dex_no": 111
+  },
+  "rhydon": {
+    "en": "Drill Pokémon",
+    "ja": "ドリルポケモン",
+    "dex_no": 112
+  },
+  "chansey": {
+    "en": "Egg Pokémon",
+    "ja": "たまごポケモン",
+    "dex_no": 113
+  },
+  "tangela": {
+    "en": "Vine Pokémon",
+    "ja": "ツルじょうポケモン",
+    "dex_no": 114
+  },
+  "kangaskhan": {
+    "en": "Parent Pokémon",
+    "ja": "おやこポケモン",
+    "dex_no": 115
+  },
+  "horsea": {
+    "en": "Dragon Pokémon",
+    "ja": "ドラゴンポケモン",
+    "dex_no": 116
+  },
+  "seadra": {
+    "en": "Dragon Pokémon",
+    "ja": "ドラゴンポケモン",
+    "dex_no": 117
+  },
+  "goldeen": {
+    "en": "Goldfish Pokémon",
+    "ja": "きんぎょポケモン",
+    "dex_no": 118
+  },
+  "seaking": {
+    "en": "Goldfish Pokémon",
+    "ja": "きんぎょポケモン",
+    "dex_no": 119
+  },
+  "staryu": {
+    "en": "Star Shape Pokémon",
+    "ja": "ほしがたポケモン",
+    "dex_no": 120
+  },
+  "starmie": {
+    "en": "Mysterious Pokémon",
+    "ja": "なぞのポケモン",
+    "dex_no": 121
+  },
+  "mr-mime": {
+    "en": "Barrier Pokémon",
+    "ja": "バリアーポケモン",
+    "dex_no": 122
+  },
+  "scyther": {
+    "en": "Mantis Pokémon",
+    "ja": "かまきりポケモン",
+    "dex_no": 123
+  },
+  "jynx": {
+    "en": "Human Shape Pokémon",
+    "ja": "ひとがたポケモン",
+    "dex_no": 124
+  },
+  "electabuzz": {
+    "en": "Electric Pokémon",
+    "ja": "でんげきポケモン",
+    "dex_no": 125
+  },
+  "magmar": {
+    "en": "Spitfire Pokémon",
+    "ja": "ひふきポケモン",
+    "dex_no": 126
+  },
+  "pinsir": {
+    "en": "Stag Beetle Pokémon",
+    "ja": "くわがたポケモン",
+    "dex_no": 127
+  },
+  "tauros": {
+    "en": "Wild Bull Pokémon",
+    "ja": "あばれうしポケモン",
+    "dex_no": 128
+  },
+  "magikarp": {
+    "en": "Fish Pokémon",
+    "ja": "さかなポケモン",
+    "dex_no": 129
+  },
+  "gyarados": {
+    "en": "Atrocious Pokémon",
+    "ja": "きょうあくポケモン",
+    "dex_no": 130
+  },
+  "lapras": {
+    "en": "Transport Pokémon",
+    "ja": "のりものポケモン",
+    "dex_no": 131
+  },
+  "ditto": {
+    "en": "Transform Pokémon",
+    "ja": "へんしんポケモン",
+    "dex_no": 132
+  },
+  "eevee": {
+    "en": "Evolution Pokémon",
+    "ja": "しんかポケモン",
+    "dex_no": 133
+  },
+  "vaporeon": {
+    "en": "Bubble Jet Pokémon",
+    "ja": "あわはきポケモン",
+    "dex_no": 134
+  },
+  "jolteon": {
+    "en": "Lightning Pokémon",
+    "ja": "かみなりポケモン",
+    "dex_no": 135
+  },
+  "flareon": {
+    "en": "Flame Pokémon",
+    "ja": "ほのおポケモン",
+    "dex_no": 136
+  },
+  "porygon": {
+    "en": "Virtual Pokémon",
+    "ja": "バーチャルポケモン",
+    "dex_no": 137
+  },
+  "omanyte": {
+    "en": "Spiral Pokémon",
+    "ja": "うずまきポケモン",
+    "dex_no": 138
+  },
+  "omastar": {
+    "en": "Spiral Pokémon",
+    "ja": "うずまきポケモン",
+    "dex_no": 139
+  },
+  "kabuto": {
+    "en": "Shellfish Pokémon",
+    "ja": "こうらポケモン",
+    "dex_no": 140
+  },
+  "kabutops": {
+    "en": "Shellfish Pokémon",
+    "ja": "こうらポケモン",
+    "dex_no": 141
+  },
+  "aerodactyl": {
+    "en": "Fossil Pokémon",
+    "ja": "かせきポケモン",
+    "dex_no": 142
+  },
+  "snorlax": {
+    "en": "Sleeping Pokémon",
+    "ja": "いねむりポケモン",
+    "dex_no": 143
+  },
+  "articuno": {
+    "en": "Freeze Pokémon",
+    "ja": "れいとうポケモン",
+    "dex_no": 144
+  },
+  "zapdos": {
+    "en": "Electric Pokémon",
+    "ja": "でんげきポケモン",
+    "dex_no": 145
+  },
+  "moltres": {
+    "en": "Flame Pokémon",
+    "ja": "かえんポケモン",
+    "dex_no": 146
+  },
+  "dratini": {
+    "en": "Dragon Pokémon",
+    "ja": "ドラゴンポケモン",
+    "dex_no": 147
+  },
+  "dragonair": {
+    "en": "Dragon Pokémon",
+    "ja": "ドラゴンポケモン",
+    "dex_no": 148
+  },
+  "dragonite": {
+    "en": "Dragon Pokémon",
+    "ja": "ドラゴンポケモン",
+    "dex_no": 149
+  },
+  "mewtwo": {
+    "en": "Genetic Pokémon",
+    "ja": "いでんしポケモン",
+    "dex_no": 150
+  },
+  "mew": {
+    "en": "New Species Pokémon",
+    "ja": "しんしゅポケモン",
+    "dex_no": 151
+  },
+  "chikorita": {
+    "en": "Leaf Pokémon",
+    "ja": "はっぱポケモン",
+    "dex_no": 152
+  },
+  "bayleef": {
+    "en": "Leaf Pokémon",
+    "ja": "はっぱポケモン",
+    "dex_no": 153
+  },
+  "meganium": {
+    "en": "Herb Pokémon",
+    "ja": "ハーブポケモン",
+    "dex_no": 154
+  },
+  "cyndaquil": {
+    "en": "Fire Mouse Pokémon",
+    "ja": "ひねずみポケモン",
+    "dex_no": 155
+  },
+  "quilava": {
+    "en": "Volcano Pokémon",
+    "ja": "かざんポケモン",
+    "dex_no": 156
+  },
+  "typhlosion": {
+    "en": "Volcano Pokémon",
+    "ja": "かざんポケモン",
+    "dex_no": 157
+  },
+  "totodile": {
+    "en": "Big Jaw Pokémon",
+    "ja": "おおあごポケモン",
+    "dex_no": 158
+  },
+  "croconaw": {
+    "en": "Big Jaw Pokémon",
+    "ja": "おおあごポケモン",
+    "dex_no": 159
+  },
+  "feraligatr": {
+    "en": "Big Jaw Pokémon",
+    "ja": "おおあごポケモン",
+    "dex_no": 160
+  },
+  "sentret": {
+    "en": "Scout Pokémon",
+    "ja": "みはりポケモン",
+    "dex_no": 161
+  },
+  "furret": {
+    "en": "Long Body Pokémon",
+    "ja": "どうながポケモン",
+    "dex_no": 162
+  },
+  "hoothoot": {
+    "en": "Owl Pokémon",
+    "ja": "ふくろうポケモン",
+    "dex_no": 163
+  },
+  "noctowl": {
+    "en": "Owl Pokémon",
+    "ja": "ふくろうポケモン",
+    "dex_no": 164
+  },
+  "ledyba": {
+    "en": "Five Star Pokémon",
+    "ja": "いつつぼしポケモン",
+    "dex_no": 165
+  },
+  "ledian": {
+    "en": "Five Star Pokémon",
+    "ja": "いつつぼしポケモン",
+    "dex_no": 166
+  },
+  "spinarak": {
+    "en": "String Spit Pokémon",
+    "ja": "いとはきポケモン",
+    "dex_no": 167
+  },
+  "ariados": {
+    "en": "Long Leg Pokémon",
+    "ja": "あしながポケモン",
+    "dex_no": 168
+  },
+  "crobat": {
+    "en": "Bat Pokémon",
+    "ja": "こうもりポケモン",
+    "dex_no": 169
+  },
+  "chinchou": {
+    "en": "Angler Pokémon",
+    "ja": "あんこうポケモン",
+    "dex_no": 170
+  },
+  "lanturn": {
+    "en": "Light Pokémon",
+    "ja": "ライトポケモン",
+    "dex_no": 171
+  },
+  "pichu": {
+    "en": "Tiny Mouse Pokémon",
+    "ja": "こねずみポケモン",
+    "dex_no": 172
+  },
+  "cleffa": {
+    "en": "Star Shape Pokémon",
+    "ja": "ほしがたポケモン",
+    "dex_no": 173
+  },
+  "igglybuff": {
+    "en": "Balloon Pokémon",
+    "ja": "ふうせんポケモン",
+    "dex_no": 174
+  },
+  "togepi": {
+    "en": "Spike Ball Pokémon",
+    "ja": "はりたまポケモン",
+    "dex_no": 175
+  },
+  "togetic": {
+    "en": "Happiness Pokémon",
+    "ja": "しあわせポケモン",
+    "dex_no": 176
+  },
+  "natu": {
+    "en": "Tiny Bird Pokémon",
+    "ja": "ことりポケモン",
+    "dex_no": 177
+  },
+  "xatu": {
+    "en": "Mystic Pokémon",
+    "ja": "せいれいポケモン",
+    "dex_no": 178
+  },
+  "mareep": {
+    "en": "Wool Pokémon",
+    "ja": "わたげポケモン",
+    "dex_no": 179
+  },
+  "flaaffy": {
+    "en": "Wool Pokémon",
+    "ja": "わたげポケモン",
+    "dex_no": 180
+  },
+  "ampharos": {
+    "en": "Light Pokémon",
+    "ja": "ライトポケモン",
+    "dex_no": 181
+  },
+  "bellossom": {
+    "en": "Flower Pokémon",
+    "ja": "フラワーポケモン",
+    "dex_no": 182
+  },
+  "marill": {
+    "en": "Aqua Mouse Pokémon",
+    "ja": "みずねずみポケモン",
+    "dex_no": 183
+  },
+  "azumarill": {
+    "en": "Aqua Rabbit Pokémon",
+    "ja": "みずうさぎポケモン",
+    "dex_no": 184
+  },
+  "sudowoodo": {
+    "en": "Imitation Pokémon",
+    "ja": "まねポケモン",
+    "dex_no": 185
+  },
+  "politoed": {
+    "en": "Frog Pokémon",
+    "ja": "かえるポケモン",
+    "dex_no": 186
+  },
+  "hoppip": {
+    "en": "Cottonweed Pokémon",
+    "ja": "わたくさポケモン",
+    "dex_no": 187
+  },
+  "skiploom": {
+    "en": "Cottonweed Pokémon",
+    "ja": "わたくさポケモン",
+    "dex_no": 188
+  },
+  "jumpluff": {
+    "en": "Cottonweed Pokémon",
+    "ja": "わたくさポケモン",
+    "dex_no": 189
+  },
+  "aipom": {
+    "en": "Long Tail Pokémon",
+    "ja": "おながポケモン",
+    "dex_no": 190
+  },
+  "sunkern": {
+    "en": "Seed Pokémon",
+    "ja": "たねポケモン",
+    "dex_no": 191
+  },
+  "sunflora": {
+    "en": "Sun Pokémon",
+    "ja": "たいようポケモン",
+    "dex_no": 192
+  },
+  "yanma": {
+    "en": "Clear Wing Pokémon",
+    "ja": "うすばねポケモン",
+    "dex_no": 193
+  },
+  "wooper": {
+    "en": "Water Fish Pokémon",
+    "ja": "みずうおポケモン",
+    "dex_no": 194
+  },
+  "quagsire": {
+    "en": "Water Fish Pokémon",
+    "ja": "みずうおポケモン",
+    "dex_no": 195
+  },
+  "espeon": {
+    "en": "Sun Pokémon",
+    "ja": "たいようポケモン",
+    "dex_no": 196
+  },
+  "umbreon": {
+    "en": "Moonlight Pokémon",
+    "ja": "げっこうポケモン",
+    "dex_no": 197
+  },
+  "murkrow": {
+    "en": "Darkness Pokémon",
+    "ja": "くらやみポケモン",
+    "dex_no": 198
+  },
+  "slowking": {
+    "en": "Royal Pokémon",
+    "ja": "おうじゃポケモン",
+    "dex_no": 199
+  },
+  "misdreavus": {
+    "en": "Screech Pokémon",
+    "ja": "よなきポケモン",
+    "dex_no": 200
+  },
+  "unown": {
+    "en": "Symbol Pokémon",
+    "ja": "シンボルポケモン",
+    "dex_no": 201
+  },
+  "wobbuffet": {
+    "en": "Patient Pokémon",
+    "ja": "がまんポケモン",
+    "dex_no": 202
+  },
+  "girafarig": {
+    "en": "Long Neck Pokémon",
+    "ja": "くびながポケモン",
+    "dex_no": 203
+  },
+  "pineco": {
+    "en": "Bagworm Pokémon",
+    "ja": "みのむしポケモン",
+    "dex_no": 204
+  },
+  "forretress": {
+    "en": "Bagworm Pokémon",
+    "ja": "みのむしポケモン",
+    "dex_no": 205
+  },
+  "dunsparce": {
+    "en": "Land Snake Pokémon",
+    "ja": "つちへびポケモン",
+    "dex_no": 206
+  },
+  "gligar": {
+    "en": "Fly Scorpion Pokémon",
+    "ja": "とびさそりポケモン",
+    "dex_no": 207
+  },
+  "steelix": {
+    "en": "Iron Snake Pokémon",
+    "ja": "てつへびポケモン",
+    "dex_no": 208
+  },
+  "snubbull": {
+    "en": "Fairy Pokémon",
+    "ja": "ようせいポケモン",
+    "dex_no": 209
+  },
+  "granbull": {
+    "en": "Fairy Pokémon",
+    "ja": "ようせいポケモン",
+    "dex_no": 210
+  },
+  "qwilfish": {
+    "en": "Balloon Pokémon",
+    "ja": "ふうせんポケモン",
+    "dex_no": 211
+  },
+  "scizor": {
+    "en": "Pincer Pokémon",
+    "ja": "はさみポケモン",
+    "dex_no": 212
+  },
+  "shuckle": {
+    "en": "Mold Pokémon",
+    "ja": "はっこうポケモン",
+    "dex_no": 213
+  },
+  "heracross": {
+    "en": "Single Horn Pokémon",
+    "ja": "１ぽんヅノポケモン",
+    "dex_no": 214
+  },
+  "sneasel": {
+    "en": "Sharp Claw Pokémon",
+    "ja": "かぎづめポケモン",
+    "dex_no": 215
+  },
+  "teddiursa": {
+    "en": "Little Bear Pokémon",
+    "ja": "こぐまポケモン",
+    "dex_no": 216
+  },
+  "ursaring": {
+    "en": "Hibernator Pokémon",
+    "ja": "とうみんポケモン",
+    "dex_no": 217
+  },
+  "slugma": {
+    "en": "Lava Pokémon",
+    "ja": "ようがんポケモン",
+    "dex_no": 218
+  },
+  "magcargo": {
+    "en": "Lava Pokémon",
+    "ja": "ようがんポケモン",
+    "dex_no": 219
+  },
+  "swinub": {
+    "en": "Pig Pokémon",
+    "ja": "いのぶたポケモン",
+    "dex_no": 220
+  },
+  "piloswine": {
+    "en": "Swine Pokémon",
+    "ja": "いのししポケモン",
+    "dex_no": 221
+  },
+  "corsola": {
+    "en": "Coral Pokémon",
+    "ja": "さんごポケモン",
+    "dex_no": 222
+  },
+  "remoraid": {
+    "en": "Jet Pokémon",
+    "ja": "ふんしゃポケモン",
+    "dex_no": 223
+  },
+  "octillery": {
+    "en": "Jet Pokémon",
+    "ja": "ふんしゃポケモン",
+    "dex_no": 224
+  },
+  "delibird": {
+    "en": "Delivery Pokémon",
+    "ja": "はこびやポケモン",
+    "dex_no": 225
+  },
+  "mantine": {
+    "en": "Kite Pokémon",
+    "ja": "カイトポケモン",
+    "dex_no": 226
+  },
+  "skarmory": {
+    "en": "Armor Bird Pokémon",
+    "ja": "よろいどりポケモン",
+    "dex_no": 227
+  },
+  "houndour": {
+    "en": "Dark Pokémon",
+    "ja": "ダークポケモン",
+    "dex_no": 228
+  },
+  "houndoom": {
+    "en": "Dark Pokémon",
+    "ja": "ダークポケモン",
+    "dex_no": 229
+  },
+  "kingdra": {
+    "en": "Dragon Pokémon",
+    "ja": "ドラゴンポケモン",
+    "dex_no": 230
+  },
+  "phanpy": {
+    "en": "Long Nose Pokémon",
+    "ja": "ながはなポケモン",
+    "dex_no": 231
+  },
+  "donphan": {
+    "en": "Armor Pokémon",
+    "ja": "よろいポケモン",
+    "dex_no": 232
+  },
+  "porygon2": {
+    "en": "Virtual Pokémon",
+    "ja": "バーチャルポケモン",
+    "dex_no": 233
+  },
+  "stantler": {
+    "en": "Big Horn Pokémon",
+    "ja": "おおツノポケモン",
+    "dex_no": 234
+  },
+  "smeargle": {
+    "en": "Painter Pokémon",
+    "ja": "えかきポケモン",
+    "dex_no": 235
+  },
+  "tyrogue": {
+    "en": "Scuffle Pokémon",
+    "ja": "けんかポケモン",
+    "dex_no": 236
+  },
+  "hitmontop": {
+    "en": "Handstand Pokémon",
+    "ja": "さかだちポケモン",
+    "dex_no": 237
+  },
+  "smoochum": {
+    "en": "Kiss Pokémon",
+    "ja": "くちづけポケモン",
+    "dex_no": 238
+  },
+  "elekid": {
+    "en": "Electric Pokémon",
+    "ja": "でんきポケモン",
+    "dex_no": 239
+  },
+  "magby": {
+    "en": "Live Coal Pokémon",
+    "ja": "ひだねポケモン",
+    "dex_no": 240
+  },
+  "miltank": {
+    "en": "Milk Cow Pokémon",
+    "ja": "ちちうしポケモン",
+    "dex_no": 241
+  },
+  "blissey": {
+    "en": "Happiness Pokémon",
+    "ja": "しあわせポケモン",
+    "dex_no": 242
+  },
+  "raikou": {
+    "en": "Thunder Pokémon",
+    "ja": "いかずちポケモン",
+    "dex_no": 243
+  },
+  "entei": {
+    "en": "Volcano Pokémon",
+    "ja": "かざんポケモン",
+    "dex_no": 244
+  },
+  "suicune": {
+    "en": "Aurora Pokémon",
+    "ja": "オーロラポケモン",
+    "dex_no": 245
+  },
+  "larvitar": {
+    "en": "Rock Skin Pokémon",
+    "ja": "いわはだポケモン",
+    "dex_no": 246
+  },
+  "pupitar": {
+    "en": "Hard Shell Pokémon",
+    "ja": "だんがんポケモン",
+    "dex_no": 247
+  },
+  "tyranitar": {
+    "en": "Armor Pokémon",
+    "ja": "よろいポケモン",
+    "dex_no": 248
+  },
+  "lugia": {
+    "en": "Diving Pokémon",
+    "ja": "せんすいポケモン",
+    "dex_no": 249
+  },
+  "ho-oh": {
+    "en": "Rainbow Pokémon",
+    "ja": "にじいろポケモン",
+    "dex_no": 250
+  },
+  "celebi": {
+    "en": "Time Travel Pokémon",
+    "ja": "ときわたりポケモン",
+    "dex_no": 251
+  },
+  "treecko": {
+    "en": "Wood Gecko Pokémon",
+    "ja": "もりトカゲポケモン",
+    "dex_no": 252
+  },
+  "grovyle": {
+    "en": "Wood Gecko Pokémon",
+    "ja": "もりトカゲポケモン",
+    "dex_no": 253
+  },
+  "sceptile": {
+    "en": "Forest Pokémon",
+    "ja": "みつりんポケモン",
+    "dex_no": 254
+  },
+  "torchic": {
+    "en": "Chick Pokémon",
+    "ja": "ひよこポケモン",
+    "dex_no": 255
+  },
+  "combusken": {
+    "en": "Young Fowl Pokémon",
+    "ja": "わかどりポケモン",
+    "dex_no": 256
+  },
+  "blaziken": {
+    "en": "Blaze Pokémon",
+    "ja": "もうかポケモン",
+    "dex_no": 257
+  },
+  "mudkip": {
+    "en": "Mud Fish Pokémon",
+    "ja": "ぬまうおポケモン",
+    "dex_no": 258
+  },
+  "marshtomp": {
+    "en": "Mud Fish Pokémon",
+    "ja": "ぬまうおポケモン",
+    "dex_no": 259
+  },
+  "swampert": {
+    "en": "Mud Fish Pokémon",
+    "ja": "ぬまうおポケモン",
+    "dex_no": 260
+  },
+  "poochyena": {
+    "en": "Bite Pokémon",
+    "ja": "かみつきポケモン",
+    "dex_no": 261
+  },
+  "mightyena": {
+    "en": "Bite Pokémon",
+    "ja": "かみつきポケモン",
+    "dex_no": 262
+  },
+  "zigzagoon": {
+    "en": "Tiny Raccoon Pokémon",
+    "ja": "まめだぬきポケモン",
+    "dex_no": 263
+  },
+  "linoone": {
+    "en": "Rushing Pokémon",
+    "ja": "とっしんポケモン",
+    "dex_no": 264
+  },
+  "wurmple": {
+    "en": "Worm Pokémon",
+    "ja": "いもむしポケモン",
+    "dex_no": 265
+  },
+  "silcoon": {
+    "en": "Cocoon Pokémon",
+    "ja": "さなぎポケモン",
+    "dex_no": 266
+  },
+  "beautifly": {
+    "en": "Butterfly Pokémon",
+    "ja": "ちょうちょポケモン",
+    "dex_no": 267
+  },
+  "cascoon": {
+    "en": "Cocoon Pokémon",
+    "ja": "さなぎポケモン",
+    "dex_no": 268
+  },
+  "dustox": {
+    "en": "Poison Moth Pokémon",
+    "ja": "どくがポケモン",
+    "dex_no": 269
+  },
+  "lotad": {
+    "en": "Water Weed Pokémon",
+    "ja": "うきくさポケモン",
+    "dex_no": 270
+  },
+  "lombre": {
+    "en": "Jolly Pokémon",
+    "ja": "ようきポケモン",
+    "dex_no": 271
+  },
+  "ludicolo": {
+    "en": "Carefree Pokémon",
+    "ja": "のうてんきポケモン",
+    "dex_no": 272
+  },
+  "seedot": {
+    "en": "Acorn Pokémon",
+    "ja": "どんぐりポケモン",
+    "dex_no": 273
+  },
+  "nuzleaf": {
+    "en": "Wily Pokémon",
+    "ja": "いじわるポケモン",
+    "dex_no": 274
+  },
+  "shiftry": {
+    "en": "Wicked Pokémon",
+    "ja": "よこしまポケモン",
+    "dex_no": 275
+  },
+  "taillow": {
+    "en": "Tiny Swallow Pokémon",
+    "ja": "こツバメポケモン",
+    "dex_no": 276
+  },
+  "swellow": {
+    "en": "Swallow Pokémon",
+    "ja": "ツバメポケモン",
+    "dex_no": 277
+  },
+  "wingull": {
+    "en": "Seagull Pokémon",
+    "ja": "うみねこポケモン",
+    "dex_no": 278
+  },
+  "pelipper": {
+    "en": "Water Bird Pokémon",
+    "ja": "みずどりポケモン",
+    "dex_no": 279
+  },
+  "ralts": {
+    "en": "Feeling Pokémon",
+    "ja": "きもちポケモン",
+    "dex_no": 280
+  },
+  "kirlia": {
+    "en": "Emotion Pokémon",
+    "ja": "かんじょうポケモン",
+    "dex_no": 281
+  },
+  "gardevoir": {
+    "en": "Embrace Pokémon",
+    "ja": "ほうようポケモン",
+    "dex_no": 282
+  },
+  "surskit": {
+    "en": "Pond Skater Pokémon",
+    "ja": "あめんぼポケモン",
+    "dex_no": 283
+  },
+  "masquerain": {
+    "en": "Eyeball Pokémon",
+    "ja": "めだまポケモン",
+    "dex_no": 284
+  },
+  "shroomish": {
+    "en": "Mushroom Pokémon",
+    "ja": "きのこポケモン",
+    "dex_no": 285
+  },
+  "breloom": {
+    "en": "Mushroom Pokémon",
+    "ja": "きのこポケモン",
+    "dex_no": 286
+  },
+  "slakoth": {
+    "en": "Slacker Pokémon",
+    "ja": "なまけものポケモン",
+    "dex_no": 287
+  },
+  "vigoroth": {
+    "en": "Wild Monkey Pokémon",
+    "ja": "あばれザルポケモン",
+    "dex_no": 288
+  },
+  "slaking": {
+    "en": "Lazy Pokémon",
+    "ja": "ものぐさポケモン",
+    "dex_no": 289
+  },
+  "nincada": {
+    "en": "Trainee Pokémon",
+    "ja": "したづみポケモン",
+    "dex_no": 290
+  },
+  "ninjask": {
+    "en": "Ninja Pokémon",
+    "ja": "しのびポケモン",
+    "dex_no": 291
+  },
+  "shedinja": {
+    "en": "Shed Pokémon",
+    "ja": "ぬけがらポケモン",
+    "dex_no": 292
+  },
+  "whismur": {
+    "en": "Whisper Pokémon",
+    "ja": "ささやきポケモン",
+    "dex_no": 293
+  },
+  "loudred": {
+    "en": "Big Voice Pokémon",
+    "ja": "おおごえポケモン",
+    "dex_no": 294
+  },
+  "exploud": {
+    "en": "Loud Noise Pokémon",
+    "ja": "そうおんポケモン",
+    "dex_no": 295
+  },
+  "makuhita": {
+    "en": "Guts Pokémon",
+    "ja": "こんじょうポケモン",
+    "dex_no": 296
+  },
+  "hariyama": {
+    "en": "Arm Thrust Pokémon",
+    "ja": "つっぱりポケモン",
+    "dex_no": 297
+  },
+  "azurill": {
+    "en": "Polka Dot Pokémon",
+    "ja": "みずたまポケモン",
+    "dex_no": 298
+  },
+  "nosepass": {
+    "en": "Compass Pokémon",
+    "ja": "コンパスポケモン",
+    "dex_no": 299
+  },
+  "skitty": {
+    "en": "Kitten Pokémon",
+    "ja": "こねこポケモン",
+    "dex_no": 300
+  },
+  "delcatty": {
+    "en": "Prim Pokémon",
+    "ja": "おすましポケモン",
+    "dex_no": 301
+  },
+  "sableye": {
+    "en": "Darkness Pokémon",
+    "ja": "くらやみポケモン",
+    "dex_no": 302
+  },
+  "mawile": {
+    "en": "Deceiver Pokémon",
+    "ja": "あざむきポケモン",
+    "dex_no": 303
+  },
+  "aron": {
+    "en": "Iron Armor Pokémon",
+    "ja": "てつヨロイポケモン",
+    "dex_no": 304
+  },
+  "lairon": {
+    "en": "Iron Armor Pokémon",
+    "ja": "てつヨロイポケモン",
+    "dex_no": 305
+  },
+  "aggron": {
+    "en": "Iron Armor Pokémon",
+    "ja": "てつヨロイポケモン",
+    "dex_no": 306
+  },
+  "meditite": {
+    "en": "Meditate Pokémon",
+    "ja": "めいそうポケモン",
+    "dex_no": 307
+  },
+  "medicham": {
+    "en": "Meditate Pokémon",
+    "ja": "めいそうポケモン",
+    "dex_no": 308
+  },
+  "electrike": {
+    "en": "Lightning Pokémon",
+    "ja": "いなずまポケモン",
+    "dex_no": 309
+  },
+  "manectric": {
+    "en": "Discharge Pokémon",
+    "ja": "ほうでんポケモン",
+    "dex_no": 310
+  },
+  "plusle": {
+    "en": "Cheering Pokémon",
+    "ja": "おうえんポケモン",
+    "dex_no": 311
+  },
+  "minun": {
+    "en": "Cheering Pokémon",
+    "ja": "おうえんポケモン",
+    "dex_no": 312
+  },
+  "volbeat": {
+    "en": "Firefly Pokémon",
+    "ja": "ほたるポケモン",
+    "dex_no": 313
+  },
+  "illumise": {
+    "en": "Firefly Pokémon",
+    "ja": "ほたるポケモン",
+    "dex_no": 314
+  },
+  "roselia": {
+    "en": "Thorn Pokémon",
+    "ja": "いばらポケモン",
+    "dex_no": 315
+  },
+  "gulpin": {
+    "en": "Stomach Pokémon",
+    "ja": "いぶくろポケモン",
+    "dex_no": 316
+  },
+  "swalot": {
+    "en": "Poison Bag Pokémon",
+    "ja": "どくぶくろポケモン",
+    "dex_no": 317
+  },
+  "carvanha": {
+    "en": "Savage Pokémon",
+    "ja": "どうもうポケモン",
+    "dex_no": 318
+  },
+  "sharpedo": {
+    "en": "Brutal Pokémon",
+    "ja": "きょうぼうポケモン",
+    "dex_no": 319
+  },
+  "wailmer": {
+    "en": "Ball Whale Pokémon",
+    "ja": "たまくじらポケモン",
+    "dex_no": 320
+  },
+  "wailord": {
+    "en": "Float Whale Pokémon",
+    "ja": "うきくじらポケモン",
+    "dex_no": 321
+  },
+  "numel": {
+    "en": "Numb Pokémon",
+    "ja": "どんかんポケモン",
+    "dex_no": 322
+  },
+  "camerupt": {
+    "en": "Eruption Pokémon",
+    "ja": "ふんかポケモン",
+    "dex_no": 323
+  },
+  "torkoal": {
+    "en": "Coal Pokémon",
+    "ja": "せきたんポケモン",
+    "dex_no": 324
+  },
+  "spoink": {
+    "en": "Bounce Pokémon",
+    "ja": "とびはねポケモン",
+    "dex_no": 325
+  },
+  "grumpig": {
+    "en": "Manipulate Pokémon",
+    "ja": "あやつりポケモン",
+    "dex_no": 326
+  },
+  "spinda": {
+    "en": "Spot Panda Pokémon",
+    "ja": "ぶちパンダポケモン",
+    "dex_no": 327
+  },
+  "trapinch": {
+    "en": "Ant Pit Pokémon",
+    "ja": "ありじごくポケモン",
+    "dex_no": 328
+  },
+  "vibrava": {
+    "en": "Vibration Pokémon",
+    "ja": "しんどうポケモン",
+    "dex_no": 329
+  },
+  "flygon": {
+    "en": "Mystic Pokémon",
+    "ja": "せいれいポケモン",
+    "dex_no": 330
+  },
+  "cacnea": {
+    "en": "Cactus Pokémon",
+    "ja": "サボテンポケモン",
+    "dex_no": 331
+  },
+  "cacturne": {
+    "en": "Scarecrow Pokémon",
+    "ja": "カカシぐさポケモン",
+    "dex_no": 332
+  },
+  "swablu": {
+    "en": "Cotton Bird Pokémon",
+    "ja": "わたどりポケモン",
+    "dex_no": 333
+  },
+  "altaria": {
+    "en": "Humming Pokémon",
+    "ja": "ハミングポケモン",
+    "dex_no": 334
+  },
+  "zangoose": {
+    "en": "Cat Ferret Pokémon",
+    "ja": "ネコイタチポケモン",
+    "dex_no": 335
+  },
+  "seviper": {
+    "en": "Fang Snake Pokémon",
+    "ja": "キバへびポケモン",
+    "dex_no": 336
+  },
+  "lunatone": {
+    "en": "Meteorite Pokémon",
+    "ja": "いんせきポケモン",
+    "dex_no": 337
+  },
+  "solrock": {
+    "en": "Meteorite Pokémon",
+    "ja": "いんせきポケモン",
+    "dex_no": 338
+  },
+  "barboach": {
+    "en": "Whiskers Pokémon",
+    "ja": "ひげうおポケモン",
+    "dex_no": 339
+  },
+  "whiscash": {
+    "en": "Whiskers Pokémon",
+    "ja": "ひげうおポケモン",
+    "dex_no": 340
+  },
+  "corphish": {
+    "en": "Ruffian Pokémon",
+    "ja": "ごろつきポケモン",
+    "dex_no": 341
+  },
+  "crawdaunt": {
+    "en": "Rogue Pokémon",
+    "ja": "ならずものポケモン",
+    "dex_no": 342
+  },
+  "baltoy": {
+    "en": "Clay Doll Pokémon",
+    "ja": "どぐうポケモン",
+    "dex_no": 343
+  },
+  "claydol": {
+    "en": "Clay Doll Pokémon",
+    "ja": "どぐうポケモン",
+    "dex_no": 344
+  },
+  "lileep": {
+    "en": "Sea Lily Pokémon",
+    "ja": "ウミユリポケモン",
+    "dex_no": 345
+  },
+  "cradily": {
+    "en": "Barnacle Pokémon",
+    "ja": "いわつぼポケモン",
+    "dex_no": 346
+  },
+  "anorith": {
+    "en": "Old Shrimp Pokémon",
+    "ja": "むかしエビポケモン",
+    "dex_no": 347
+  },
+  "armaldo": {
+    "en": "Plate Pokémon",
+    "ja": "かっちゅうポケモン",
+    "dex_no": 348
+  },
+  "feebas": {
+    "en": "Fish Pokémon",
+    "ja": "さかなポケモン",
+    "dex_no": 349
+  },
+  "milotic": {
+    "en": "Tender Pokémon",
+    "ja": "いつくしみポケモン",
+    "dex_no": 350
+  },
+  "castform": {
+    "en": "Weather Pokémon",
+    "ja": "てんきポケモン",
+    "dex_no": 351
+  },
+  "kecleon": {
+    "en": "Color Swap Pokémon",
+    "ja": "いろへんげポケモン",
+    "dex_no": 352
+  },
+  "shuppet": {
+    "en": "Puppet Pokémon",
+    "ja": "にんぎょうポケモン",
+    "dex_no": 353
+  },
+  "banette": {
+    "en": "Marionette Pokémon",
+    "ja": "ぬいぐるみポケモン",
+    "dex_no": 354
+  },
+  "duskull": {
+    "en": "Requiem Pokémon",
+    "ja": "おむかえポケモン",
+    "dex_no": 355
+  },
+  "dusclops": {
+    "en": "Beckon Pokémon",
+    "ja": "てまねきポケモン",
+    "dex_no": 356
+  },
+  "tropius": {
+    "en": "Fruit Pokémon",
+    "ja": "フルーツポケモン",
+    "dex_no": 357
+  },
+  "chimecho": {
+    "en": "Wind Chime Pokémon",
+    "ja": "ふうりんポケモン",
+    "dex_no": 358
+  },
+  "absol": {
+    "en": "Disaster Pokémon",
+    "ja": "わざわいポケモン",
+    "dex_no": 359
+  },
+  "wynaut": {
+    "en": "Bright Pokémon",
+    "ja": "ほがらかポケモン",
+    "dex_no": 360
+  },
+  "snorunt": {
+    "en": "Snow Hat Pokémon",
+    "ja": "ゆきかさポケモン",
+    "dex_no": 361
+  },
+  "glalie": {
+    "en": "Face Pokémon",
+    "ja": "がんめんポケモン",
+    "dex_no": 362
+  },
+  "spheal": {
+    "en": "Clap Pokémon",
+    "ja": "てたたきポケモン",
+    "dex_no": 363
+  },
+  "sealeo": {
+    "en": "Ball Roll Pokémon",
+    "ja": "たままわしポケモン",
+    "dex_no": 364
+  },
+  "walrein": {
+    "en": "Ice Break Pokémon",
+    "ja": "こおりわりポケモン",
+    "dex_no": 365
+  },
+  "clamperl": {
+    "en": "Bivalve Pokémon",
+    "ja": "２まいがいポケモン",
+    "dex_no": 366
+  },
+  "huntail": {
+    "en": "Deep Sea Pokémon",
+    "ja": "しんかいポケモン",
+    "dex_no": 367
+  },
+  "gorebyss": {
+    "en": "South Sea Pokémon",
+    "ja": "なんかいポケモン",
+    "dex_no": 368
+  },
+  "relicanth": {
+    "en": "Longevity Pokémon",
+    "ja": "ちょうじゅポケモン",
+    "dex_no": 369
+  },
+  "luvdisc": {
+    "en": "Rendezvous Pokémon",
+    "ja": "ランデブーポケモン",
+    "dex_no": 370
+  },
+  "bagon": {
+    "en": "Rock Head Pokémon",
+    "ja": "いしあたまポケモン",
+    "dex_no": 371
+  },
+  "shelgon": {
+    "en": "Endurance Pokémon",
+    "ja": "にんたいポケモン",
+    "dex_no": 372
+  },
+  "salamence": {
+    "en": "Dragon Pokémon",
+    "ja": "ドラゴンポケモン",
+    "dex_no": 373
+  },
+  "beldum": {
+    "en": "Iron Ball Pokémon",
+    "ja": "てっきゅうポケモン",
+    "dex_no": 374
+  },
+  "metang": {
+    "en": "Iron Claw Pokémon",
+    "ja": "てつツメポケモン",
+    "dex_no": 375
+  },
+  "metagross": {
+    "en": "Iron Leg Pokémon",
+    "ja": "てつあしポケモン",
+    "dex_no": 376
+  },
+  "regirock": {
+    "en": "Rock Peak Pokémon",
+    "ja": "いわやまポケモン",
+    "dex_no": 377
+  },
+  "regice": {
+    "en": "Iceberg Pokémon",
+    "ja": "ひょうざんポケモン",
+    "dex_no": 378
+  },
+  "registeel": {
+    "en": "Iron Pokémon",
+    "ja": "くろがねポケモン",
+    "dex_no": 379
+  },
+  "latias": {
+    "en": "Eon Pokémon",
+    "ja": "むげんポケモン",
+    "dex_no": 380
+  },
+  "latios": {
+    "en": "Eon Pokémon",
+    "ja": "むげんポケモン",
+    "dex_no": 381
+  },
+  "kyogre": {
+    "en": "Sea Basin Pokémon",
+    "ja": "かいていポケモン",
+    "dex_no": 382
+  },
+  "groudon": {
+    "en": "Continent Pokémon",
+    "ja": "たいりくポケモン",
+    "dex_no": 383
+  },
+  "rayquaza": {
+    "en": "Sky High Pokémon",
+    "ja": "てんくうポケモン",
+    "dex_no": 384
+  },
+  "jirachi": {
+    "en": "Wish Pokémon",
+    "ja": "ねがいごとポケモン",
+    "dex_no": 385
+  },
+  "deoxys": {
+    "en": "DNA Pokémon",
+    "ja": "ＤＮＡポケモン",
+    "dex_no": 386
+  },
+  "turtwig": {
+    "en": "Tiny Leaf Pokémon",
+    "ja": "わかばポケモン",
+    "dex_no": 387
+  },
+  "grotle": {
+    "en": "Grove Pokémon",
+    "ja": "こだちポケモン",
+    "dex_no": 388
+  },
+  "torterra": {
+    "en": "Continent Pokémon",
+    "ja": "たいりくポケモン",
+    "dex_no": 389
+  },
+  "chimchar": {
+    "en": "Chimp Pokémon",
+    "ja": "こざるポケモン",
+    "dex_no": 390
+  },
+  "monferno": {
+    "en": "Playful Pokémon",
+    "ja": "やんちゃポケモン",
+    "dex_no": 391
+  },
+  "infernape": {
+    "en": "Flame Pokémon",
+    "ja": "かえんポケモン",
+    "dex_no": 392
+  },
+  "piplup": {
+    "en": "Penguin Pokémon",
+    "ja": "ペンギンポケモン",
+    "dex_no": 393
+  },
+  "prinplup": {
+    "en": "Penguin Pokémon",
+    "ja": "ペンギンポケモン",
+    "dex_no": 394
+  },
+  "empoleon": {
+    "en": "Emperor Pokémon",
+    "ja": "こうていポケモン",
+    "dex_no": 395
+  },
+  "starly": {
+    "en": "Starling Pokémon",
+    "ja": "むくどりポケモン",
+    "dex_no": 396
+  },
+  "staravia": {
+    "en": "Starling Pokémon",
+    "ja": "むくどりポケモン",
+    "dex_no": 397
+  },
+  "staraptor": {
+    "en": "Predator Pokémon",
+    "ja": "もうきんポケモン",
+    "dex_no": 398
+  },
+  "bidoof": {
+    "en": "Plump Mouse Pokémon",
+    "ja": "まるねずみポケモン",
+    "dex_no": 399
+  },
+  "bibarel": {
+    "en": "Beaver Pokémon",
+    "ja": "ビーバーポケモン",
+    "dex_no": 400
+  },
+  "kricketot": {
+    "en": "Cricket Pokémon",
+    "ja": "こおろぎポケモン",
+    "dex_no": 401
+  },
+  "kricketune": {
+    "en": "Cricket Pokémon",
+    "ja": "こおろぎポケモン",
+    "dex_no": 402
+  },
+  "shinx": {
+    "en": "Flash Pokémon",
+    "ja": "せんこうポケモン",
+    "dex_no": 403
+  },
+  "luxio": {
+    "en": "Spark Pokémon",
+    "ja": "でんこうポケモン",
+    "dex_no": 404
+  },
+  "luxray": {
+    "en": "Gleam Eyes Pokémon",
+    "ja": "がんこうポケモン",
+    "dex_no": 405
+  },
+  "budew": {
+    "en": "Bud Pokémon",
+    "ja": "つぼみポケモン",
+    "dex_no": 406
+  },
+  "roserade": {
+    "en": "Bouquet Pokémon",
+    "ja": "ブーケポケモン",
+    "dex_no": 407
+  },
+  "cranidos": {
+    "en": "Head Butt Pokémon",
+    "ja": "ずつきポケモン",
+    "dex_no": 408
+  },
+  "rampardos": {
+    "en": "Head Butt Pokémon",
+    "ja": "ずつきポケモン",
+    "dex_no": 409
+  },
+  "shieldon": {
+    "en": "Shield Pokémon",
+    "ja": "シールドポケモン",
+    "dex_no": 410
+  },
+  "bastiodon": {
+    "en": "Shield Pokémon",
+    "ja": "シールドポケモン",
+    "dex_no": 411
+  },
+  "burmy": {
+    "en": "Bagworm Pokémon",
+    "ja": "みのむしポケモン",
+    "dex_no": 412
+  },
+  "wormadam": {
+    "en": "Bagworm Pokémon",
+    "ja": "みのむしポケモン",
+    "dex_no": 413
+  },
+  "mothim": {
+    "en": "Moth Pokémon",
+    "ja": "ミノガポケモン",
+    "dex_no": 414
+  },
+  "combee": {
+    "en": "Tiny Bee Pokémon",
+    "ja": "はちのこポケモン",
+    "dex_no": 415
+  },
+  "vespiquen": {
+    "en": "Beehive Pokémon",
+    "ja": "はちのすポケモン",
+    "dex_no": 416
+  },
+  "pachirisu": {
+    "en": "EleSquirrel Pokémon",
+    "ja": "でんきりすポケモン",
+    "dex_no": 417
+  },
+  "buizel": {
+    "en": "Sea Weasel Pokémon",
+    "ja": "うみイタチポケモン",
+    "dex_no": 418
+  },
+  "floatzel": {
+    "en": "Sea Weasel Pokémon",
+    "ja": "うみイタチポケモン",
+    "dex_no": 419
+  },
+  "cherubi": {
+    "en": "Cherry Pokémon",
+    "ja": "さくらんぼポケモン",
+    "dex_no": 420
+  },
+  "cherrim": {
+    "en": "Blossom Pokémon",
+    "ja": "サクラポケモン",
+    "dex_no": 421
+  },
+  "shellos": {
+    "en": "Sea Slug Pokémon",
+    "ja": "ウミウシポケモン",
+    "dex_no": 422
+  },
+  "gastrodon": {
+    "en": "Sea Slug Pokémon",
+    "ja": "ウミウシポケモン",
+    "dex_no": 423
+  },
+  "ambipom": {
+    "en": "Long Tail Pokémon",
+    "ja": "おながポケモン",
+    "dex_no": 424
+  },
+  "drifloon": {
+    "en": "Balloon Pokémon",
+    "ja": "ふうせんポケモン",
+    "dex_no": 425
+  },
+  "drifblim": {
+    "en": "Blimp Pokémon",
+    "ja": "ききゅうポケモン",
+    "dex_no": 426
+  },
+  "buneary": {
+    "en": "Rabbit Pokémon",
+    "ja": "うさぎポケモン",
+    "dex_no": 427
+  },
+  "lopunny": {
+    "en": "Rabbit Pokémon",
+    "ja": "うさぎポケモン",
+    "dex_no": 428
+  },
+  "mismagius": {
+    "en": "Magical Pokémon",
+    "ja": "マジカルポケモン",
+    "dex_no": 429
+  },
+  "honchkrow": {
+    "en": "Big Boss Pokémon",
+    "ja": "おおボスポケモン",
+    "dex_no": 430
+  },
+  "glameow": {
+    "en": "Catty Pokémon",
+    "ja": "ねこかぶりポケモン",
+    "dex_no": 431
+  },
+  "purugly": {
+    "en": "Tiger Cat Pokémon",
+    "ja": "とらねこポケモン",
+    "dex_no": 432
+  },
+  "chingling": {
+    "en": "Bell Pokémon",
+    "ja": "すずポケモン",
+    "dex_no": 433
+  },
+  "stunky": {
+    "en": "Skunk Pokémon",
+    "ja": "スカンクポケモン",
+    "dex_no": 434
+  },
+  "skuntank": {
+    "en": "Skunk Pokémon",
+    "ja": "スカンクポケモン",
+    "dex_no": 435
+  },
+  "bronzor": {
+    "en": "Bronze Pokémon",
+    "ja": "せいどうポケモン",
+    "dex_no": 436
+  },
+  "bronzong": {
+    "en": "Bronze Bell Pokémon",
+    "ja": "どうたくポケモン",
+    "dex_no": 437
+  },
+  "bonsly": {
+    "en": "Bonsai Pokémon",
+    "ja": "ぼんさいポケモン",
+    "dex_no": 438
+  },
+  "mime-jr": {
+    "en": "Mime Pokémon",
+    "ja": "マイムポケモン",
+    "dex_no": 439
+  },
+  "happiny": {
+    "en": "Playhouse Pokémon",
+    "ja": "ままごとポケモン",
+    "dex_no": 440
+  },
+  "chatot": {
+    "en": "Music Note Pokémon",
+    "ja": "おんぷポケモン",
+    "dex_no": 441
+  },
+  "spiritomb": {
+    "en": "Forbidden Pokémon",
+    "ja": "ふういんポケモン",
+    "dex_no": 442
+  },
+  "gible": {
+    "en": "Land Shark Pokémon",
+    "ja": "りくザメポケモン",
+    "dex_no": 443
+  },
+  "gabite": {
+    "en": "Cave Pokémon",
+    "ja": "ほらあなポケモン",
+    "dex_no": 444
+  },
+  "garchomp": {
+    "en": "Mach Pokémon",
+    "ja": "マッハポケモン",
+    "dex_no": 445
+  },
+  "munchlax": {
+    "en": "Big Eater Pokémon",
+    "ja": "おおぐいポケモン",
+    "dex_no": 446
+  },
+  "riolu": {
+    "en": "Emanation Pokémon",
+    "ja": "はもんポケモン",
+    "dex_no": 447
+  },
+  "lucario": {
+    "en": "Aura Pokémon",
+    "ja": "はどうポケモン",
+    "dex_no": 448
+  },
+  "hippopotas": {
+    "en": "Hippo Pokémon",
+    "ja": "カバポケモン",
+    "dex_no": 449
+  },
+  "hippowdon": {
+    "en": "Heavyweight Pokémon",
+    "ja": "じゅうりょうポケモン",
+    "dex_no": 450
+  },
+  "skorupi": {
+    "en": "Scorpion Pokémon",
+    "ja": "さそりポケモン",
+    "dex_no": 451
+  },
+  "drapion": {
+    "en": "Ogre Scorpion Pokémon",
+    "ja": "ばけさそりポケモン",
+    "dex_no": 452
+  },
+  "croagunk": {
+    "en": "Toxic Mouth Pokémon",
+    "ja": "どくづきポケモン",
+    "dex_no": 453
+  },
+  "toxicroak": {
+    "en": "Toxic Mouth Pokémon",
+    "ja": "どくづきポケモン",
+    "dex_no": 454
+  },
+  "carnivine": {
+    "en": "Bug Catcher Pokémon",
+    "ja": "むしとりポケモン",
+    "dex_no": 455
+  },
+  "finneon": {
+    "en": "Wing Fish Pokémon",
+    "ja": "はねうおポケモン",
+    "dex_no": 456
+  },
+  "lumineon": {
+    "en": "Neon Pokémon",
+    "ja": "ネオンポケモン",
+    "dex_no": 457
+  },
+  "mantyke": {
+    "en": "Kite Pokémon",
+    "ja": "カイトポケモン",
+    "dex_no": 458
+  },
+  "snover": {
+    "en": "Frost Tree Pokémon",
+    "ja": "じゅひょうポケモン",
+    "dex_no": 459
+  },
+  "abomasnow": {
+    "en": "Frost Tree Pokémon",
+    "ja": "じゅひょうポケモン",
+    "dex_no": 460
+  },
+  "weavile": {
+    "en": "Sharp Claw Pokémon",
+    "ja": "かぎづめポケモン",
+    "dex_no": 461
+  },
+  "magnezone": {
+    "en": "Magnet Area Pokémon",
+    "ja": "じばポケモン",
+    "dex_no": 462
+  },
+  "lickilicky": {
+    "en": "Licking Pokémon",
+    "ja": "なめまわしポケモン",
+    "dex_no": 463
+  },
+  "rhyperior": {
+    "en": "Drill Pokémon",
+    "ja": "ドリルポケモン",
+    "dex_no": 464
+  },
+  "tangrowth": {
+    "en": "Vine Pokémon",
+    "ja": "ツルじょうポケモン",
+    "dex_no": 465
+  },
+  "electivire": {
+    "en": "Thunderbolt Pokémon",
+    "ja": "らいでんポケモン",
+    "dex_no": 466
+  },
+  "magmortar": {
+    "en": "Blast Pokémon",
+    "ja": "ばくえんポケモン",
+    "dex_no": 467
+  },
+  "togekiss": {
+    "en": "Jubilee Pokémon",
+    "ja": "しゅくふくポケモン",
+    "dex_no": 468
+  },
+  "yanmega": {
+    "en": "Ogre Darner Pokémon",
+    "ja": "オニトンボポケモン",
+    "dex_no": 469
+  },
+  "leafeon": {
+    "en": "Verdant Pokémon",
+    "ja": "しんりょくポケモン",
+    "dex_no": 470
+  },
+  "glaceon": {
+    "en": "Fresh Snow Pokémon",
+    "ja": "しんせつポケモン",
+    "dex_no": 471
+  },
+  "gliscor": {
+    "en": "Fang Scorpion Pokémon",
+    "ja": "キバさそりポケモン",
+    "dex_no": 472
+  },
+  "mamoswine": {
+    "en": "Twin Tusk Pokémon",
+    "ja": "２ほんキバポケモン",
+    "dex_no": 473
+  },
+  "porygon-z": {
+    "en": "Virtual Pokémon",
+    "ja": "バーチャルポケモン",
+    "dex_no": 474
+  },
+  "gallade": {
+    "en": "Blade Pokémon",
+    "ja": "やいばポケモン",
+    "dex_no": 475
+  },
+  "probopass": {
+    "en": "Compass Pokémon",
+    "ja": "コンパスポケモン",
+    "dex_no": 476
+  },
+  "dusknoir": {
+    "en": "Gripper Pokémon",
+    "ja": "てづかみポケモン",
+    "dex_no": 477
+  },
+  "froslass": {
+    "en": "Snow Land Pokémon",
+    "ja": "ゆきぐにポケモン",
+    "dex_no": 478
+  },
+  "rotom": {
+    "en": "Plasma Pokémon",
+    "ja": "プラズマポケモン",
+    "dex_no": 479
+  },
+  "uxie": {
+    "en": "Knowledge Pokémon",
+    "ja": "ちしきポケモン",
+    "dex_no": 480
+  },
+  "mesprit": {
+    "en": "Emotion Pokémon",
+    "ja": "かんじょうポケモン",
+    "dex_no": 481
+  },
+  "azelf": {
+    "en": "Willpower Pokémon",
+    "ja": "いしポケモン",
+    "dex_no": 482
+  },
+  "dialga": {
+    "en": "Temporal Pokémon",
+    "ja": "じかんポケモン",
+    "dex_no": 483
+  },
+  "palkia": {
+    "en": "Spatial Pokémon",
+    "ja": "くうかんポケモン",
+    "dex_no": 484
+  },
+  "heatran": {
+    "en": "Lava Dome Pokémon",
+    "ja": "かこうポケモン",
+    "dex_no": 485
+  },
+  "regigigas": {
+    "en": "Colossal Pokémon",
+    "ja": "きょだいポケモン",
+    "dex_no": 486
+  },
+  "giratina": {
+    "en": "Renegade Pokémon",
+    "ja": "はんこつポケモン",
+    "dex_no": 487
+  },
+  "cresselia": {
+    "en": "Lunar Pokémon",
+    "ja": "みかづきポケモン",
+    "dex_no": 488
+  },
+  "phione": {
+    "en": "Sea Drifter Pokémon",
+    "ja": "かいようポケモン",
+    "dex_no": 489
+  },
+  "manaphy": {
+    "en": "Seafaring Pokémon",
+    "ja": "かいゆうポケモン",
+    "dex_no": 490
+  },
+  "darkrai": {
+    "en": "Pitch-Black Pokémon",
+    "ja": "あんこくポケモン",
+    "dex_no": 491
+  },
+  "shaymin": {
+    "en": "Gratitude Pokémon",
+    "ja": "かんしゃポケモン",
+    "dex_no": 492
+  },
+  "arceus": {
+    "en": "Alpha Pokémon",
+    "ja": "そうぞうポケモン",
+    "dex_no": 493
+  },
+  "victini": {
+    "en": "Victory Pokémon",
+    "ja": "しょうりポケモン",
+    "dex_no": 494
+  },
+  "snivy": {
+    "en": "Grass Snake Pokémon",
+    "ja": "くさへびポケモン",
+    "dex_no": 495
+  },
+  "servine": {
+    "en": "Grass Snake Pokémon",
+    "ja": "くさへびポケモン",
+    "dex_no": 496
+  },
+  "serperior": {
+    "en": "Regal Pokémon",
+    "ja": "ロイヤルポケモン",
+    "dex_no": 497
+  },
+  "tepig": {
+    "en": "Fire Pig Pokémon",
+    "ja": "ひぶたポケモン",
+    "dex_no": 498
+  },
+  "pignite": {
+    "en": "Fire Pig Pokémon",
+    "ja": "ひぶたポケモン",
+    "dex_no": 499
+  },
+  "emboar": {
+    "en": "Mega Fire Pig Pokémon",
+    "ja": "おおひぶたポケモン",
+    "dex_no": 500
+  },
+  "oshawott": {
+    "en": "Sea Otter Pokémon",
+    "ja": "ラッコポケモン",
+    "dex_no": 501
+  },
+  "dewott": {
+    "en": "Discipline Pokémon",
+    "ja": "しゅぎょうポケモン",
+    "dex_no": 502
+  },
+  "samurott": {
+    "en": "Formidable Pokémon",
+    "ja": "かんろくポケモン",
+    "dex_no": 503
+  },
+  "patrat": {
+    "en": "Scout Pokémon",
+    "ja": "みはりポケモン",
+    "dex_no": 504
+  },
+  "watchog": {
+    "en": "Lookout Pokémon",
+    "ja": "けいかいポケモン",
+    "dex_no": 505
+  },
+  "lillipup": {
+    "en": "Puppy Pokémon",
+    "ja": "こいぬポケモン",
+    "dex_no": 506
+  },
+  "herdier": {
+    "en": "Loyal Dog Pokémon",
+    "ja": "ちゅうけんポケモン",
+    "dex_no": 507
+  },
+  "stoutland": {
+    "en": "Big-Hearted Pokémon",
+    "ja": "かんだいポケモン",
+    "dex_no": 508
+  },
+  "purrloin": {
+    "en": "Devious Pokémon",
+    "ja": "しょうわるポケモン",
+    "dex_no": 509
+  },
+  "liepard": {
+    "en": "Cruel Pokémon",
+    "ja": "れいこくポケモン",
+    "dex_no": 510
+  },
+  "pansage": {
+    "en": "Grass Monkey Pokémon",
+    "ja": "くさざるポケモン",
+    "dex_no": 511
+  },
+  "simisage": {
+    "en": "Thorn Monkey Pokémon",
+    "ja": "とげざるポケモン",
+    "dex_no": 512
+  },
+  "pansear": {
+    "en": "High Temp Pokémon",
+    "ja": "こうおんポケモン",
+    "dex_no": 513
+  },
+  "simisear": {
+    "en": "Ember Pokémon",
+    "ja": "ひのこポケモン",
+    "dex_no": 514
+  },
+  "panpour": {
+    "en": "Spray Pokémon",
+    "ja": "みずかけポケモン",
+    "dex_no": 515
+  },
+  "simipour": {
+    "en": "Geyser Pokémon",
+    "ja": "ほうすいポケモン",
+    "dex_no": 516
+  },
+  "munna": {
+    "en": "Dream Eater Pokémon",
+    "ja": "ゆめくいポケモン",
+    "dex_no": 517
+  },
+  "musharna": {
+    "en": "Drowsing Pokémon",
+    "ja": "ゆめうつつポケモン",
+    "dex_no": 518
+  },
+  "pidove": {
+    "en": "Tiny Pigeon Pokémon",
+    "ja": "こばとポケモン",
+    "dex_no": 519
+  },
+  "tranquill": {
+    "en": "Wild Pigeon Pokémon",
+    "ja": "のばとポケモン",
+    "dex_no": 520
+  },
+  "unfezant": {
+    "en": "Proud Pokémon",
+    "ja": "プライドポケモン",
+    "dex_no": 521
+  },
+  "blitzle": {
+    "en": "Electrified Pokémon",
+    "ja": "たいでんポケモン",
+    "dex_no": 522
+  },
+  "zebstrika": {
+    "en": "Thunderbolt Pokémon",
+    "ja": "らいでんポケモン",
+    "dex_no": 523
+  },
+  "roggenrola": {
+    "en": "Mantle Pokémon",
+    "ja": "マントルポケモン",
+    "dex_no": 524
+  },
+  "boldore": {
+    "en": "Ore Pokémon",
+    "ja": "こうせきポケモン",
+    "dex_no": 525
+  },
+  "gigalith": {
+    "en": "Compressed Pokémon",
+    "ja": "こうあつポケモン",
+    "dex_no": 526
+  },
+  "woobat": {
+    "en": "Bat Pokémon",
+    "ja": "こうもりポケモン",
+    "dex_no": 527
+  },
+  "swoobat": {
+    "en": "Courting Pokémon",
+    "ja": "きゅうあいポケモン",
+    "dex_no": 528
+  },
+  "drilbur": {
+    "en": "Mole Pokémon",
+    "ja": "もぐらポケモン",
+    "dex_no": 529
+  },
+  "excadrill": {
+    "en": "Subterrene Pokémon",
+    "ja": "ちていポケモン",
+    "dex_no": 530
+  },
+  "audino": {
+    "en": "Hearing Pokémon",
+    "ja": "ヒヤリングポケモン",
+    "dex_no": 531
+  },
+  "timburr": {
+    "en": "Muscular Pokémon",
+    "ja": "きんこつポケモン",
+    "dex_no": 532
+  },
+  "gurdurr": {
+    "en": "Muscular Pokémon",
+    "ja": "きんこつポケモン",
+    "dex_no": 533
+  },
+  "conkeldurr": {
+    "en": "Muscular Pokémon",
+    "ja": "きんこつポケモン",
+    "dex_no": 534
+  },
+  "tympole": {
+    "en": "Tadpole Pokémon",
+    "ja": "おたまポケモン",
+    "dex_no": 535
+  },
+  "palpitoad": {
+    "en": "Vibration Pokémon",
+    "ja": "しんどうポケモン",
+    "dex_no": 536
+  },
+  "seismitoad": {
+    "en": "Vibration Pokémon",
+    "ja": "しんどうポケモン",
+    "dex_no": 537
+  },
+  "throh": {
+    "en": "Judo Pokémon",
+    "ja": "じゅうどうポケモン",
+    "dex_no": 538
+  },
+  "sawk": {
+    "en": "Karate Pokémon",
+    "ja": "からてポケモン",
+    "dex_no": 539
+  },
+  "sewaddle": {
+    "en": "Sewing Pokémon",
+    "ja": "さいほうポケモン",
+    "dex_no": 540
+  },
+  "swadloon": {
+    "en": "Leaf-Wrapped Pokémon",
+    "ja": "はごもりポケモン",
+    "dex_no": 541
+  },
+  "leavanny": {
+    "en": "Nurturing Pokémon",
+    "ja": "こそだてポケモン",
+    "dex_no": 542
+  },
+  "venipede": {
+    "en": "Centipede Pokémon",
+    "ja": "ムカデポケモン",
+    "dex_no": 543
+  },
+  "whirlipede": {
+    "en": "Curlipede Pokémon",
+    "ja": "まゆムカデポケモン",
+    "dex_no": 544
+  },
+  "scolipede": {
+    "en": "Megapede Pokémon",
+    "ja": "メガムカデポケモン",
+    "dex_no": 545
+  },
+  "cottonee": {
+    "en": "Cotton Puff Pokémon",
+    "ja": "わたたまポケモン",
+    "dex_no": 546
+  },
+  "whimsicott": {
+    "en": "Windveiled Pokémon",
+    "ja": "かぜかくれポケモン",
+    "dex_no": 547
+  },
+  "petilil": {
+    "en": "Bulb Pokémon",
+    "ja": "ねっこポケモン",
+    "dex_no": 548
+  },
+  "lilligant": {
+    "en": "Flowering Pokémon",
+    "ja": "はなかざりポケモン",
+    "dex_no": 549
+  },
+  "basculin": {
+    "en": "Hostile Pokémon",
+    "ja": "らんぼうポケモン",
+    "dex_no": 550
+  },
+  "sandile": {
+    "en": "Desert Croc Pokémon",
+    "ja": "さばくワニポケモン",
+    "dex_no": 551
+  },
+  "krokorok": {
+    "en": "Desert Croc Pokémon",
+    "ja": "さばくワニポケモン",
+    "dex_no": 552
+  },
+  "krookodile": {
+    "en": "Intimidation Pokémon",
+    "ja": "いかくポケモン",
+    "dex_no": 553
+  },
+  "darumaka": {
+    "en": "Zen Charm Pokémon",
+    "ja": "だるまポケモン",
+    "dex_no": 554
+  },
+  "darmanitan": {
+    "en": "Blazing Pokémon",
+    "ja": "えんじょうポケモン",
+    "dex_no": 555
+  },
+  "maractus": {
+    "en": "Cactus Pokémon",
+    "ja": "サボテンポケモン",
+    "dex_no": 556
+  },
+  "dwebble": {
+    "en": "Rock Inn Pokémon",
+    "ja": "いしやどポケモン",
+    "dex_no": 557
+  },
+  "crustle": {
+    "en": "Stone Home Pokémon",
+    "ja": "いわやどポケモン",
+    "dex_no": 558
+  },
+  "scraggy": {
+    "en": "Shedding Pokémon",
+    "ja": "だっぴポケモン",
+    "dex_no": 559
+  },
+  "scrafty": {
+    "en": "Hoodlum Pokémon",
+    "ja": "あくとうポケモン",
+    "dex_no": 560
+  },
+  "sigilyph": {
+    "en": "Avianoid Pokémon",
+    "ja": "とりもどきポケモン",
+    "dex_no": 561
+  },
+  "yamask": {
+    "en": "Spirit Pokémon",
+    "ja": "たましいポケモン",
+    "dex_no": 562
+  },
+  "cofagrigus": {
+    "en": "Coffin Pokémon",
+    "ja": "かんおけポケモン",
+    "dex_no": 563
+  },
+  "tirtouga": {
+    "en": "Prototurtle Pokémon",
+    "ja": "こだいがめポケモン",
+    "dex_no": 564
+  },
+  "carracosta": {
+    "en": "Prototurtle Pokémon",
+    "ja": "こだいがめポケモン",
+    "dex_no": 565
+  },
+  "archen": {
+    "en": "First Bird Pokémon",
+    "ja": "さいこどりポケモン",
+    "dex_no": 566
+  },
+  "archeops": {
+    "en": "First Bird Pokémon",
+    "ja": "さいこどりポケモン",
+    "dex_no": 567
+  },
+  "trubbish": {
+    "en": "Trash Bag Pokémon",
+    "ja": "ゴミぶくろポケモン",
+    "dex_no": 568
+  },
+  "garbodor": {
+    "en": "Trash Heap Pokémon",
+    "ja": "ゴミすてばポケモン",
+    "dex_no": 569
+  },
+  "zorua": {
+    "en": "Tricky Fox Pokémon",
+    "ja": "わるぎつねポケモン",
+    "dex_no": 570
+  },
+  "zoroark": {
+    "en": "Illusion Fox Pokémon",
+    "ja": "ばけぎつねポケモン",
+    "dex_no": 571
+  },
+  "minccino": {
+    "en": "Chinchilla Pokémon",
+    "ja": "チンチラポケモン",
+    "dex_no": 572
+  },
+  "cinccino": {
+    "en": "Scarf Pokémon",
+    "ja": "スカーフポケモン",
+    "dex_no": 573
+  },
+  "gothita": {
+    "en": "Fixation Pokémon",
+    "ja": "ぎょうしポケモン",
+    "dex_no": 574
+  },
+  "gothorita": {
+    "en": "Manipulate Pokémon",
+    "ja": "あやつりポケモン",
+    "dex_no": 575
+  },
+  "gothitelle": {
+    "en": "Astral Body Pokémon",
+    "ja": "てんたいポケモン",
+    "dex_no": 576
+  },
+  "solosis": {
+    "en": "Cell Pokémon",
+    "ja": "さいぼうポケモン",
+    "dex_no": 577
+  },
+  "duosion": {
+    "en": "Mitosis Pokémon",
+    "ja": "ぶんかつポケモン",
+    "dex_no": 578
+  },
+  "reuniclus": {
+    "en": "Multiplying Pokémon",
+    "ja": "ぞうふくポケモン",
+    "dex_no": 579
+  },
+  "ducklett": {
+    "en": "Water Bird Pokémon",
+    "ja": "みずどりポケモン",
+    "dex_no": 580
+  },
+  "swanna": {
+    "en": "White Bird Pokémon",
+    "ja": "しらとりポケモン",
+    "dex_no": 581
+  },
+  "vanillite": {
+    "en": "Fresh Snow Pokémon",
+    "ja": "しんせつポケモン",
+    "dex_no": 582
+  },
+  "vanillish": {
+    "en": "Icy Snow Pokémon",
+    "ja": "ひょうせつポケモン",
+    "dex_no": 583
+  },
+  "vanilluxe": {
+    "en": "Snowstorm Pokémon",
+    "ja": "ブリザードポケモン",
+    "dex_no": 584
+  },
+  "deerling": {
+    "en": "Season Pokémon",
+    "ja": "きせつポケモン",
+    "dex_no": 585
+  },
+  "sawsbuck": {
+    "en": "Season Pokémon",
+    "ja": "きせつポケモン",
+    "dex_no": 586
+  },
+  "emolga": {
+    "en": "Sky Squirrel Pokémon",
+    "ja": "モモンガポケモン",
+    "dex_no": 587
+  },
+  "karrablast": {
+    "en": "Clamping Pokémon",
+    "ja": "かぶりつきポケモン",
+    "dex_no": 588
+  },
+  "escavalier": {
+    "en": "Cavalry Pokémon",
+    "ja": "きへいポケモン",
+    "dex_no": 589
+  },
+  "foongus": {
+    "en": "Mushroom Pokémon",
+    "ja": "きのこポケモン",
+    "dex_no": 590
+  },
+  "amoonguss": {
+    "en": "Mushroom Pokémon",
+    "ja": "きのこポケモン",
+    "dex_no": 591
+  },
+  "frillish": {
+    "en": "Floating Pokémon",
+    "ja": "ふゆうポケモン",
+    "dex_no": 592
+  },
+  "jellicent": {
+    "en": "Floating Pokémon",
+    "ja": "ふゆうポケモン",
+    "dex_no": 593
+  },
+  "alomomola": {
+    "en": "Caring Pokémon",
+    "ja": "かいほうポケモン",
+    "dex_no": 594
+  },
+  "joltik": {
+    "en": "Attaching Pokémon",
+    "ja": "くっつきポケモン",
+    "dex_no": 595
+  },
+  "galvantula": {
+    "en": "EleSpider Pokémon",
+    "ja": "でんきグモポケモン",
+    "dex_no": 596
+  },
+  "ferroseed": {
+    "en": "Thorn Seed Pokémon",
+    "ja": "とげのみポケモン",
+    "dex_no": 597
+  },
+  "ferrothorn": {
+    "en": "Thorn Pod Pokémon",
+    "ja": "とげだまポケモン",
+    "dex_no": 598
+  },
+  "klink": {
+    "en": "Gear Pokémon",
+    "ja": "はぐるまポケモン",
+    "dex_no": 599
+  },
+  "klang": {
+    "en": "Gear Pokémon",
+    "ja": "はぐるまポケモン",
+    "dex_no": 600
+  },
+  "klinklang": {
+    "en": "Gear Pokémon",
+    "ja": "はぐるまポケモン",
+    "dex_no": 601
+  },
+  "tynamo": {
+    "en": "EleFish Pokémon",
+    "ja": "でんきうおポケモン",
+    "dex_no": 602
+  },
+  "eelektrik": {
+    "en": "EleFish Pokémon",
+    "ja": "でんきうおポケモン",
+    "dex_no": 603
+  },
+  "eelektross": {
+    "en": "EleFish Pokémon",
+    "ja": "でんきうおポケモン",
+    "dex_no": 604
+  },
+  "elgyem": {
+    "en": "Cerebral Pokémon",
+    "ja": "ブレインポケモン",
+    "dex_no": 605
+  },
+  "beheeyem": {
+    "en": "Cerebral Pokémon",
+    "ja": "ブレインポケモン",
+    "dex_no": 606
+  },
+  "litwick": {
+    "en": "Candle Pokémon",
+    "ja": "ろうそくポケモン",
+    "dex_no": 607
+  },
+  "lampent": {
+    "en": "Lamp Pokémon",
+    "ja": "ランプポケモン",
+    "dex_no": 608
+  },
+  "chandelure": {
+    "en": "Luring Pokémon",
+    "ja": "いざないポケモン",
+    "dex_no": 609
+  },
+  "axew": {
+    "en": "Tusk Pokémon",
+    "ja": "キバポケモン",
+    "dex_no": 610
+  },
+  "fraxure": {
+    "en": "Axe Jaw Pokémon",
+    "ja": "あごオノポケモン",
+    "dex_no": 611
+  },
+  "haxorus": {
+    "en": "Axe Jaw Pokémon",
+    "ja": "あごオノポケモン",
+    "dex_no": 612
+  },
+  "cubchoo": {
+    "en": "Chill Pokémon",
+    "ja": "ひょうけつポケモン",
+    "dex_no": 613
+  },
+  "beartic": {
+    "en": "Freezing Pokémon",
+    "ja": "とうけつポケモン",
+    "dex_no": 614
+  },
+  "cryogonal": {
+    "en": "Crystallizing Pokémon",
+    "ja": "けっしょうポケモン",
+    "dex_no": 615
+  },
+  "shelmet": {
+    "en": "Snail Pokémon",
+    "ja": "マイマイポケモン",
+    "dex_no": 616
+  },
+  "accelgor": {
+    "en": "Shell Out Pokémon",
+    "ja": "からぬけポケモン",
+    "dex_no": 617
+  },
+  "stunfisk": {
+    "en": "Trap Pokémon",
+    "ja": "トラップポケモン",
+    "dex_no": 618
+  },
+  "mienfoo": {
+    "en": "Martial Arts Pokémon",
+    "ja": "ぶじゅつポケモン",
+    "dex_no": 619
+  },
+  "mienshao": {
+    "en": "Martial Arts Pokémon",
+    "ja": "ぶじゅつポケモン",
+    "dex_no": 620
+  },
+  "druddigon": {
+    "en": "Cave Pokémon",
+    "ja": "ほらあなポケモン",
+    "dex_no": 621
+  },
+  "golett": {
+    "en": "Automaton Pokémon",
+    "ja": "ゴーレムポケモン",
+    "dex_no": 622
+  },
+  "golurk": {
+    "en": "Automaton Pokémon",
+    "ja": "ゴーレムポケモン",
+    "dex_no": 623
+  },
+  "pawniard": {
+    "en": "Sharp Blade Pokémon",
+    "ja": "はものポケモン",
+    "dex_no": 624
+  },
+  "bisharp": {
+    "en": "Sword Blade Pokémon",
+    "ja": "とうじんポケモン",
+    "dex_no": 625
+  },
+  "bouffalant": {
+    "en": "Bash Buffalo Pokémon",
+    "ja": "ずつきうしポケモン",
+    "dex_no": 626
+  },
+  "rufflet": {
+    "en": "Eaglet Pokémon",
+    "ja": "ヒナわしポケモン",
+    "dex_no": 627
+  },
+  "braviary": {
+    "en": "Valiant Pokémon",
+    "ja": "ゆうもうポケモン",
+    "dex_no": 628
+  },
+  "vullaby": {
+    "en": "Diapered Pokémon",
+    "ja": "おむつポケモン",
+    "dex_no": 629
+  },
+  "mandibuzz": {
+    "en": "Bone Vulture Pokémon",
+    "ja": "ほねわしポケモン",
+    "dex_no": 630
+  },
+  "heatmor": {
+    "en": "Anteater Pokémon",
+    "ja": "アリクイポケモン",
+    "dex_no": 631
+  },
+  "durant": {
+    "en": "Iron Ant Pokémon",
+    "ja": "てつアリポケモン",
+    "dex_no": 632
+  },
+  "deino": {
+    "en": "Irate Pokémon",
+    "ja": "そぼうポケモン",
+    "dex_no": 633
+  },
+  "zweilous": {
+    "en": "Hostile Pokémon",
+    "ja": "らんぼうポケモン",
+    "dex_no": 634
+  },
+  "hydreigon": {
+    "en": "Brutal Pokémon",
+    "ja": "きょうぼうポケモン",
+    "dex_no": 635
+  },
+  "larvesta": {
+    "en": "Torch Pokémon",
+    "ja": "たいまつポケモン",
+    "dex_no": 636
+  },
+  "volcarona": {
+    "en": "Sun Pokémon",
+    "ja": "たいようポケモン",
+    "dex_no": 637
+  },
+  "cobalion": {
+    "en": "Iron Will Pokémon",
+    "ja": "てっしんポケモン",
+    "dex_no": 638
+  },
+  "terrakion": {
+    "en": "Cavern Pokémon",
+    "ja": "がんくつポケモン",
+    "dex_no": 639
+  },
+  "virizion": {
+    "en": "Grassland Pokémon",
+    "ja": "そうげんポケモン",
+    "dex_no": 640
+  },
+  "tornadus": {
+    "en": "Cyclone Pokémon",
+    "ja": "せんぷうポケモン",
+    "dex_no": 641
+  },
+  "thundurus": {
+    "en": "Bolt Strike Pokémon",
+    "ja": "らいげきポケモン",
+    "dex_no": 642
+  },
+  "reshiram": {
+    "en": "Vast White Pokémon",
+    "ja": "はくようポケモン",
+    "dex_no": 643
+  },
+  "zekrom": {
+    "en": "Deep Black Pokémon",
+    "ja": "こくいんポケモン",
+    "dex_no": 644
+  },
+  "landorus": {
+    "en": "Abundance Pokémon",
+    "ja": "ほうじょうポケモン",
+    "dex_no": 645
+  },
+  "kyurem": {
+    "en": "Boundary Pokémon",
+    "ja": "きょうかいポケモン",
+    "dex_no": 646
+  },
+  "keldeo": {
+    "en": "Colt Pokémon",
+    "ja": "わかごまポケモン",
+    "dex_no": 647
+  },
+  "meloetta": {
+    "en": "Melody Pokémon",
+    "ja": "せんりつポケモン",
+    "dex_no": 648
+  },
+  "genesect": {
+    "en": "Paleozoic Pokémon",
+    "ja": "こせいだいポケモン",
+    "dex_no": 649
+  },
+  "chespin": {
+    "en": "Spiny Nut Pokémon",
+    "ja": "いがぐりポケモン",
+    "dex_no": 650
+  },
+  "quilladin": {
+    "en": "Spiny Armor Pokémon",
+    "ja": "とげよろいポケモン",
+    "dex_no": 651
+  },
+  "chesnaught": {
+    "en": "Spiny Armor Pokémon",
+    "ja": "とげよろいポケモン",
+    "dex_no": 652
+  },
+  "fennekin": {
+    "en": "Fox Pokémon",
+    "ja": "キツネポケモン",
+    "dex_no": 653
+  },
+  "braixen": {
+    "en": "Fox Pokémon",
+    "ja": "キツネポケモン",
+    "dex_no": 654
+  },
+  "delphox": {
+    "en": "Fox Pokémon",
+    "ja": "キツネポケモン",
+    "dex_no": 655
+  },
+  "froakie": {
+    "en": "Bubble Frog Pokémon",
+    "ja": "あわがえるポケモン",
+    "dex_no": 656
+  },
+  "frogadier": {
+    "en": "Bubble Frog Pokémon",
+    "ja": "あわがえるポケモン",
+    "dex_no": 657
+  },
+  "greninja": {
+    "en": "Ninja Pokémon",
+    "ja": "しのびポケモン",
+    "dex_no": 658
+  },
+  "bunnelby": {
+    "en": "Digging Pokémon",
+    "ja": "あなほりポケモン",
+    "dex_no": 659
+  },
+  "diggersby": {
+    "en": "Digging Pokémon",
+    "ja": "あなほりポケモン",
+    "dex_no": 660
+  },
+  "fletchling": {
+    "en": "Tiny Robin Pokémon",
+    "ja": "コマドリポケモン",
+    "dex_no": 661
+  },
+  "fletchinder": {
+    "en": "Ember Pokémon",
+    "ja": "ひのこポケモン",
+    "dex_no": 662
+  },
+  "talonflame": {
+    "en": "Scorching Pokémon",
+    "ja": "れっかポケモン",
+    "dex_no": 663
+  },
+  "scatterbug": {
+    "en": "Scatterdust Pokémon",
+    "ja": "こなふきポケモン",
+    "dex_no": 664
+  },
+  "spewpa": {
+    "en": "Scatterdust Pokémon",
+    "ja": "こなふきポケモン",
+    "dex_no": 665
+  },
+  "vivillon": {
+    "en": "Scale Pokémon",
+    "ja": "りんぷんポケモン",
+    "dex_no": 666
+  },
+  "litleo": {
+    "en": "Lion Cub Pokémon",
+    "ja": "わかじしポケモン",
+    "dex_no": 667
+  },
+  "pyroar": {
+    "en": "Royal Pokémon",
+    "ja": "おうじゃポケモン",
+    "dex_no": 668
+  },
+  "flabebe": {
+    "en": "Single Bloom Pokémon",
+    "ja": "いちりんポケモン",
+    "dex_no": 669
+  },
+  "floette": {
+    "en": "Single Bloom Pokémon",
+    "ja": "いちりんポケモン",
+    "dex_no": 670
+  },
+  "florges": {
+    "en": "Garden Pokémon",
+    "ja": "ガーデンポケモン",
+    "dex_no": 671
+  },
+  "skiddo": {
+    "en": "Mount Pokémon",
+    "ja": "ライドポケモン",
+    "dex_no": 672
+  },
+  "gogoat": {
+    "en": "Mount Pokémon",
+    "ja": "ライドポケモン",
+    "dex_no": 673
+  },
+  "pancham": {
+    "en": "Playful Pokémon",
+    "ja": "やんちゃポケモン",
+    "dex_no": 674
+  },
+  "pangoro": {
+    "en": "Daunting Pokémon",
+    "ja": "こわもてポケモン",
+    "dex_no": 675
+  },
+  "furfrou": {
+    "en": "Poodle Pokémon",
+    "ja": "プードルポケモン",
+    "dex_no": 676
+  },
+  "espurr": {
+    "en": "Restraint Pokémon",
+    "ja": "じせいポケモン",
+    "dex_no": 677
+  },
+  "meowstic": {
+    "en": "Constraint Pokémon",
+    "ja": "よくせいポケモン",
+    "dex_no": 678
+  },
+  "honedge": {
+    "en": "Sword Pokémon",
+    "ja": "とうけんポケモン",
+    "dex_no": 679
+  },
+  "doublade": {
+    "en": "Sword Pokémon",
+    "ja": "とうけんポケモン",
+    "dex_no": 680
+  },
+  "aegislash": {
+    "en": "Royal Sword Pokémon",
+    "ja": "おうけんポケモン",
+    "dex_no": 681
+  },
+  "spritzee": {
+    "en": "Perfume Pokémon",
+    "ja": "こうすいポケモン",
+    "dex_no": 682
+  },
+  "aromatisse": {
+    "en": "Fragrance Pokémon",
+    "ja": "ほうこうポケモン",
+    "dex_no": 683
+  },
+  "swirlix": {
+    "en": "Cotton Candy Pokémon",
+    "ja": "わたあめポケモン",
+    "dex_no": 684
+  },
+  "slurpuff": {
+    "en": "Meringue Pokémon",
+    "ja": "ホイップポケモン",
+    "dex_no": 685
+  },
+  "inkay": {
+    "en": "Revolving Pokémon",
+    "ja": "かいてんポケモン",
+    "dex_no": 686
+  },
+  "malamar": {
+    "en": "Overturning Pokémon",
+    "ja": "ぎゃくてんポケモン",
+    "dex_no": 687
+  },
+  "binacle": {
+    "en": "Two-Handed Pokémon",
+    "ja": "ふたてポケモン",
+    "dex_no": 688
+  },
+  "barbaracle": {
+    "en": "Collective Pokémon",
+    "ja": "しゅうごうポケモン",
+    "dex_no": 689
+  },
+  "skrelp": {
+    "en": "Mock Kelp Pokémon",
+    "ja": "クサモドキポケモン",
+    "dex_no": 690
+  },
+  "dragalge": {
+    "en": "Mock Kelp Pokémon",
+    "ja": "クサモドキポケモン",
+    "dex_no": 691
+  },
+  "clauncher": {
+    "en": "Water Gun Pokémon",
+    "ja": "みずでっぽうポケモン",
+    "dex_no": 692
+  },
+  "clawitzer": {
+    "en": "Howitzer Pokémon",
+    "ja": "ランチャーポケモン",
+    "dex_no": 693
+  },
+  "helioptile": {
+    "en": "Generator Pokémon",
+    "ja": "はつでんポケモン",
+    "dex_no": 694
+  },
+  "heliolisk": {
+    "en": "Generator Pokémon",
+    "ja": "はつでんポケモン",
+    "dex_no": 695
+  },
+  "tyrunt": {
+    "en": "Royal Heir Pokémon",
+    "ja": "ようくんポケモン",
+    "dex_no": 696
+  },
+  "tyrantrum": {
+    "en": "Despot Pokémon",
+    "ja": "ぼうくんポケモン",
+    "dex_no": 697
+  },
+  "amaura": {
+    "en": "Tundra Pokémon",
+    "ja": "ツンドラポケモン",
+    "dex_no": 698
+  },
+  "aurorus": {
+    "en": "Tundra Pokémon",
+    "ja": "ツンドラポケモン",
+    "dex_no": 699
+  },
+  "sylveon": {
+    "en": "Intertwining Pokémon",
+    "ja": "むすびつきポケモン",
+    "dex_no": 700
+  },
+  "hawlucha": {
+    "en": "Wrestling Pokémon",
+    "ja": "レスリングポケモン",
+    "dex_no": 701
+  },
+  "dedenne": {
+    "en": "Antenna Pokémon",
+    "ja": "アンテナポケモン",
+    "dex_no": 702
+  },
+  "carbink": {
+    "en": "Jewel Pokémon",
+    "ja": "ほうせきポケモン",
+    "dex_no": 703
+  },
+  "goomy": {
+    "en": "Soft Tissue Pokémon",
+    "ja": "なんたいポケモン",
+    "dex_no": 704
+  },
+  "sliggoo": {
+    "en": "Soft Tissue Pokémon",
+    "ja": "なんたいポケモン",
+    "dex_no": 705
+  },
+  "goodra": {
+    "en": "Dragon Pokémon",
+    "ja": "ドラゴンポケモン",
+    "dex_no": 706
+  },
+  "klefki": {
+    "en": "Key Ring Pokémon",
+    "ja": "かぎたばポケモン",
+    "dex_no": 707
+  },
+  "phantump": {
+    "en": "Stump Pokémon",
+    "ja": "きりかぶポケモン",
+    "dex_no": 708
+  },
+  "trevenant": {
+    "en": "Elder Tree Pokémon",
+    "ja": "ろうぼくポケモン",
+    "dex_no": 709
+  },
+  "pumpkaboo": {
+    "en": "Pumpkin Pokémon",
+    "ja": "かぼちゃポケモン",
+    "dex_no": 710
+  },
+  "gourgeist": {
+    "en": "Pumpkin Pokémon",
+    "ja": "かぼちゃポケモン",
+    "dex_no": 711
+  },
+  "bergmite": {
+    "en": "Ice Chunk Pokémon",
+    "ja": "ひょうかいポケモン",
+    "dex_no": 712
+  },
+  "avalugg": {
+    "en": "Iceberg Pokémon",
+    "ja": "ひょうざんポケモン",
+    "dex_no": 713
+  },
+  "noibat": {
+    "en": "Sound Wave Pokémon",
+    "ja": "おんぱポケモン",
+    "dex_no": 714
+  },
+  "noivern": {
+    "en": "Sound Wave Pokémon",
+    "ja": "おんぱポケモン",
+    "dex_no": 715
+  },
+  "xerneas": {
+    "en": "Life Pokémon",
+    "ja": "せいめいポケモン",
+    "dex_no": 716
+  },
+  "yveltal": {
+    "en": "Destruction Pokémon",
+    "ja": "はかいポケモン",
+    "dex_no": 717
+  },
+  "zygarde": {
+    "en": "Order Pokémon",
+    "ja": "ちつじょポケモン",
+    "dex_no": 718
+  },
+  "diancie": {
+    "en": "Jewel Pokémon",
+    "ja": "ほうせきポケモン",
+    "dex_no": 719
+  },
+  "hoopa": {
+    "en": "Mischief Pokémon",
+    "ja": "いたずらポケモン",
+    "dex_no": 720
+  },
+  "volcanion": {
+    "en": "Steam Pokémon",
+    "ja": "スチームポケモン",
+    "dex_no": 721
+  },
+  "rowlet": {
+    "en": "Grass Quill Pokémon",
+    "ja": "くさばねポケモン",
+    "dex_no": 722
+  },
+  "dartrix": {
+    "en": "Blade Quill Pokémon",
+    "ja": "はばねポケモン",
+    "dex_no": 723
+  },
+  "decidueye": {
+    "en": "Arrow Quill Pokémon",
+    "ja": "やばねポケモン",
+    "dex_no": 724
+  },
+  "litten": {
+    "en": "Fire Cat Pokémon",
+    "ja": "ひねこポケモン",
+    "dex_no": 725
+  },
+  "torracat": {
+    "en": "Fire Cat Pokémon",
+    "ja": "ひねこポケモン",
+    "dex_no": 726
+  },
+  "incineroar": {
+    "en": "Heel Pokémon",
+    "ja": "ヒールポケモン",
+    "dex_no": 727
+  },
+  "popplio": {
+    "en": "Sea Lion Pokémon",
+    "ja": "あしかポケモン",
+    "dex_no": 728
+  },
+  "brionne": {
+    "en": "Pop Star Pokémon",
+    "ja": "アイドルポケモン",
+    "dex_no": 729
+  },
+  "primarina": {
+    "en": "Soloist Pokémon",
+    "ja": "ソリストポケモン",
+    "dex_no": 730
+  },
+  "pikipek": {
+    "en": "Woodpecker Pokémon",
+    "ja": "きつつきポケモン",
+    "dex_no": 731
+  },
+  "trumbeak": {
+    "en": "Bugle Beak Pokémon",
+    "ja": "ラッパぐちポケモン",
+    "dex_no": 732
+  },
+  "toucannon": {
+    "en": "Cannon Pokémon",
+    "ja": "おおづつポケモン",
+    "dex_no": 733
+  },
+  "yungoos": {
+    "en": "Loitering Pokémon",
+    "ja": "うろつきポケモン",
+    "dex_no": 734
+  },
+  "gumshoos": {
+    "en": "Stakeout Pokémon",
+    "ja": "はりこみポケモン",
+    "dex_no": 735
+  },
+  "grubbin": {
+    "en": "Larva Pokémon",
+    "ja": "ようちゅうポケモン",
+    "dex_no": 736
+  },
+  "charjabug": {
+    "en": "Battery Pokémon",
+    "ja": "バッテリーポケモン",
+    "dex_no": 737
+  },
+  "vikavolt": {
+    "en": "Stag Beetle Pokémon",
+    "ja": "くわがたポケモン",
+    "dex_no": 738
+  },
+  "crabrawler": {
+    "en": "Boxing Pokémon",
+    "ja": "けんとうポケモン",
+    "dex_no": 739
+  },
+  "crabominable": {
+    "en": "Woolly Crab Pokémon",
+    "ja": "けがにポケモン",
+    "dex_no": 740
+  },
+  "oricorio": {
+    "en": "Dancing Pokémon",
+    "ja": "ダンスポケモン",
+    "dex_no": 741
+  },
+  "cutiefly": {
+    "en": "Bee Fly Pokémon",
+    "ja": "ツリアブポケモン",
+    "dex_no": 742
+  },
+  "ribombee": {
+    "en": "Bee Fly Pokémon",
+    "ja": "ツリアブポケモン",
+    "dex_no": 743
+  },
+  "rockruff": {
+    "en": "Puppy Pokémon",
+    "ja": "こいぬポケモン",
+    "dex_no": 744
+  },
+  "lycanroc": {
+    "en": "Wolf Pokémon",
+    "ja": "オオカミポケモン",
+    "dex_no": 745
+  },
+  "wishiwashi": {
+    "en": "Small Fry Pokémon",
+    "ja": "こざかなポケモン",
+    "dex_no": 746
+  },
+  "mareanie": {
+    "en": "Brutal Star Pokémon",
+    "ja": "ヒトデナシポケモン",
+    "dex_no": 747
+  },
+  "toxapex": {
+    "en": "Brutal Star Pokémon",
+    "ja": "ヒトデナシポケモン",
+    "dex_no": 748
+  },
+  "mudbray": {
+    "en": "Donkey Pokémon",
+    "ja": "うさぎうまポケモン",
+    "dex_no": 749
+  },
+  "mudsdale": {
+    "en": "Draft Horse Pokémon",
+    "ja": "ばんばポケモン",
+    "dex_no": 750
+  },
+  "dewpider": {
+    "en": "Water Bubble Pokémon",
+    "ja": "すいほうポケモン",
+    "dex_no": 751
+  },
+  "araquanid": {
+    "en": "Water Bubble Pokémon",
+    "ja": "すいほうポケモン",
+    "dex_no": 752
+  },
+  "fomantis": {
+    "en": "Sickle Grass Pokémon",
+    "ja": "かまくさポケモン",
+    "dex_no": 753
+  },
+  "lurantis": {
+    "en": "Bloom Sickle Pokémon",
+    "ja": "はなかまポケモン",
+    "dex_no": 754
+  },
+  "morelull": {
+    "en": "Illuminating Pokémon",
+    "ja": "はっこうポケモン",
+    "dex_no": 755
+  },
+  "shiinotic": {
+    "en": "Illuminating Pokémon",
+    "ja": "はっこうポケモン",
+    "dex_no": 756
+  },
+  "salandit": {
+    "en": "Toxic Lizard Pokémon",
+    "ja": "どくトカゲポケモン",
+    "dex_no": 757
+  },
+  "salazzle": {
+    "en": "Toxic Lizard Pokémon",
+    "ja": "どくトカゲポケモン",
+    "dex_no": 758
+  },
+  "stufful": {
+    "en": "Flailing Pokémon",
+    "ja": "じたばたポケモン",
+    "dex_no": 759
+  },
+  "bewear": {
+    "en": "Strong Arm Pokémon",
+    "ja": "ごうわんポケモン",
+    "dex_no": 760
+  },
+  "bounsweet": {
+    "en": "Fruit Pokémon",
+    "ja": "フルーツポケモン",
+    "dex_no": 761
+  },
+  "steenee": {
+    "en": "Fruit Pokémon",
+    "ja": "フルーツポケモン",
+    "dex_no": 762
+  },
+  "tsareena": {
+    "en": "Fruit Pokémon",
+    "ja": "フルーツポケモン",
+    "dex_no": 763
+  },
+  "comfey": {
+    "en": "Posy Picker Pokémon",
+    "ja": "はなつみポケモン",
+    "dex_no": 764
+  },
+  "oranguru": {
+    "en": "Sage Pokémon",
+    "ja": "けんじゃポケモン",
+    "dex_no": 765
+  },
+  "passimian": {
+    "en": "Teamwork Pokémon",
+    "ja": "れんけいポケモン",
+    "dex_no": 766
+  },
+  "wimpod": {
+    "en": "Turn Tail Pokémon",
+    "ja": "そうこうポケモン",
+    "dex_no": 767
+  },
+  "golisopod": {
+    "en": "Hard Scale Pokémon",
+    "ja": "そうこうポケモン",
+    "dex_no": 768
+  },
+  "sandygast": {
+    "en": "Sand Heap Pokémon",
+    "ja": "すなやまポケモン",
+    "dex_no": 769
+  },
+  "palossand": {
+    "en": "Sand Castle Pokémon",
+    "ja": "すなのしろポケモン",
+    "dex_no": 770
+  },
+  "pyukumuku": {
+    "en": "Sea Cucumber Pokémon",
+    "ja": "なまこポケモン",
+    "dex_no": 771
+  },
+  "type-null": {
+    "en": "Synthetic Pokémon",
+    "ja": "じんこうポケモン",
+    "dex_no": 772
+  },
+  "silvally": {
+    "en": "Synthetic Pokémon",
+    "ja": "じんこうポケモン",
+    "dex_no": 773
+  },
+  "minior": {
+    "en": "Meteor Pokémon",
+    "ja": "ながれぼしポケモン",
+    "dex_no": 774
+  },
+  "komala": {
+    "en": "Drowsing Pokémon",
+    "ja": "ゆめうつつポケモン",
+    "dex_no": 775
+  },
+  "turtonator": {
+    "en": "Blast Turtle Pokémon",
+    "ja": "ばくはつがめポケモン",
+    "dex_no": 776
+  },
+  "togedemaru": {
+    "en": "Roly-Poly Pokémon",
+    "ja": "まるまりポケモン",
+    "dex_no": 777
+  },
+  "mimikyu": {
+    "en": "Disguise Pokémon",
+    "ja": "ばけのかわポケモン",
+    "dex_no": 778
+  },
+  "bruxish": {
+    "en": "Gnash Teeth Pokémon",
+    "ja": "はぎしりポケモン",
+    "dex_no": 779
+  },
+  "drampa": {
+    "en": "Placid Pokémon",
+    "ja": "ゆうゆうポケモン",
+    "dex_no": 780
+  },
+  "dhelmise": {
+    "en": "Sea Creeper Pokémon",
+    "ja": "もくずポケモン",
+    "dex_no": 781
+  },
+  "jangmo-o": {
+    "en": "Scaly Pokémon",
+    "ja": "うろこポケモン",
+    "dex_no": 782
+  },
+  "hakamo-o": {
+    "en": "Scaly Pokémon",
+    "ja": "うろこポケモン",
+    "dex_no": 783
+  },
+  "kommo-o": {
+    "en": "Scaly Pokémon",
+    "ja": "うろこポケモン",
+    "dex_no": 784
+  },
+  "tapu-koko": {
+    "en": "Land Spirit Pokémon",
+    "ja": "とちがみポケモン",
+    "dex_no": 785
+  },
+  "tapu-lele": {
+    "en": "Land Spirit Pokémon",
+    "ja": "とちがみポケモン",
+    "dex_no": 786
+  },
+  "tapu-bulu": {
+    "en": "Land Spirit Pokémon",
+    "ja": "とちがみポケモン",
+    "dex_no": 787
+  },
+  "tapu-fini": {
+    "en": "Land Spirit Pokémon",
+    "ja": "とちがみポケモン",
+    "dex_no": 788
+  },
+  "cosmog": {
+    "en": "Nebula Pokémon",
+    "ja": "せいうんポケモン",
+    "dex_no": 789
+  },
+  "cosmoem": {
+    "en": "Protostar Pokémon",
+    "ja": "げんしせいポケモン",
+    "dex_no": 790
+  },
+  "solgaleo": {
+    "en": "Sunne Pokémon",
+    "ja": "にちりんポケモン",
+    "dex_no": 791
+  },
+  "lunala": {
+    "en": "Moone Pokémon",
+    "ja": "がちりんポケモン",
+    "dex_no": 792
+  },
+  "nihilego": {
+    "en": "Parasite Pokémon",
+    "ja": "きせいポケモン",
+    "dex_no": 793
+  },
+  "buzzwole": {
+    "en": "Swollen Pokémon",
+    "ja": "ぼうちょうポケモン",
+    "dex_no": 794
+  },
+  "pheromosa": {
+    "en": "Lissome Pokémon",
+    "ja": "えんびポケモン",
+    "dex_no": 795
+  },
+  "xurkitree": {
+    "en": "Glowing Pokémon",
+    "ja": "でんしょくポケモン",
+    "dex_no": 796
+  },
+  "celesteela": {
+    "en": "Launch Pokémon",
+    "ja": "うちあげポケモン",
+    "dex_no": 797
+  },
+  "kartana": {
+    "en": "Drawn Sword Pokémon",
+    "ja": "ばっとうポケモン",
+    "dex_no": 798
+  },
+  "guzzlord": {
+    "en": "Junkivore Pokémon",
+    "ja": "あくじきポケモン",
+    "dex_no": 799
+  },
+  "necrozma": {
+    "en": "Prism Pokémon",
+    "ja": "プリズムポケモン",
+    "dex_no": 800
+  },
+  "magearna": {
+    "en": "Artificial Pokémon",
+    "ja": "じんぞうポケモン",
+    "dex_no": 801
+  },
+  "marshadow": {
+    "en": "Gloomdweller Pokémon",
+    "ja": "かげすみポケモン",
+    "dex_no": 802
+  },
+  "poipole": {
+    "en": "Poison Pin Pokémon",
+    "ja": "どくばりポケモン",
+    "dex_no": 803
+  },
+  "naganadel": {
+    "en": "Poison Pin Pokémon",
+    "ja": "どくばりポケモン",
+    "dex_no": 804
+  },
+  "stakataka": {
+    "en": "Rampart Pokémon",
+    "ja": "いしがきポケモン",
+    "dex_no": 805
+  },
+  "blacephalon": {
+    "en": "Fireworks Pokémon",
+    "ja": "はなびポケモン",
+    "dex_no": 806
+  },
+  "zeraora": {
+    "en": "Thunderclap Pokémon",
+    "ja": "じんらいポケモン",
+    "dex_no": 807
+  },
+  "meltan": {
+    "en": "Hex Nut Pokémon",
+    "ja": "ナットポケモン",
+    "dex_no": 808
+  },
+  "melmetal": {
+    "en": "Hex Nut Pokémon",
+    "ja": "ナットポケモン",
+    "dex_no": 809
+  },
+  "grookey": {
+    "en": "Chimp Pokémon",
+    "ja": "こざるポケモン",
+    "dex_no": 810
+  },
+  "thwackey": {
+    "en": "Beat Pokémon",
+    "ja": "ビートポケモン",
+    "dex_no": 811
+  },
+  "rillaboom": {
+    "en": "Drummer Pokémon",
+    "ja": "ドラマーポケモン",
+    "dex_no": 812
+  },
+  "scorbunny": {
+    "en": "Rabbit Pokémon",
+    "ja": "うさぎポケモン",
+    "dex_no": 813
+  },
+  "raboot": {
+    "en": "Rabbit Pokémon",
+    "ja": "うさぎポケモン",
+    "dex_no": 814
+  },
+  "cinderace": {
+    "en": "Striker Pokémon",
+    "ja": "ストライカーポケモン",
+    "dex_no": 815
+  },
+  "sobble": {
+    "en": "Water Lizard Pokémon",
+    "ja": "みずとかげポケモン",
+    "dex_no": 816
+  },
+  "drizzile": {
+    "en": "Water Lizard Pokémon",
+    "ja": "みずとかげポケモン",
+    "dex_no": 817
+  },
+  "inteleon": {
+    "en": "Secret Agent Pokémon",
+    "ja": "エージェントポケモン",
+    "dex_no": 818
+  },
+  "skwovet": {
+    "en": "Cheeky Pokémon",
+    "ja": "ほおばりポケモン",
+    "dex_no": 819
+  },
+  "greedent": {
+    "en": "Greedy Pokémon",
+    "ja": "よくばりポケモン",
+    "dex_no": 820
+  },
+  "rookidee": {
+    "en": "Tiny Bird Pokémon",
+    "ja": "ことりポケモン",
+    "dex_no": 821
+  },
+  "corvisquire": {
+    "en": "Raven Pokémon",
+    "ja": "カラスポケモン",
+    "dex_no": 822
+  },
+  "corviknight": {
+    "en": "Raven Pokémon",
+    "ja": "カラスポケモン",
+    "dex_no": 823
+  },
+  "blipbug": {
+    "en": "Larva Pokémon",
+    "ja": "ようちゅうポケモン",
+    "dex_no": 824
+  },
+  "dottler": {
+    "en": "Radome Pokémon",
+    "ja": "レドームポケモン",
+    "dex_no": 825
+  },
+  "orbeetle": {
+    "en": "Seven Spot Pokémon",
+    "ja": "ななほしポケモン",
+    "dex_no": 826
+  },
+  "nickit": {
+    "en": "Fox Pokémon",
+    "ja": "きつねポケモン",
+    "dex_no": 827
+  },
+  "thievul": {
+    "en": "Fox Pokémon",
+    "ja": "きつねポケモン",
+    "dex_no": 828
+  },
+  "gossifleur": {
+    "en": "Flowering Pokémon",
+    "ja": "はなかざりポケモン",
+    "dex_no": 829
+  },
+  "eldegoss": {
+    "en": "Cotton Bloom Pokémon",
+    "ja": "わたかざりポケモン",
+    "dex_no": 830
+  },
+  "wooloo": {
+    "en": "Sheep Pokémon",
+    "ja": "ひつじポケモン",
+    "dex_no": 831
+  },
+  "dubwool": {
+    "en": "Sheep Pokémon",
+    "ja": "ひつじポケモン",
+    "dex_no": 832
+  },
+  "chewtle": {
+    "en": "Snapping Pokémon",
+    "ja": "くいつきポケモン",
+    "dex_no": 833
+  },
+  "drednaw": {
+    "en": "Bite Pokémon",
+    "ja": "かみつきポケモン",
+    "dex_no": 834
+  },
+  "yamper": {
+    "en": "Puppy Pokémon",
+    "ja": "こいぬポケモン",
+    "dex_no": 835
+  },
+  "boltund": {
+    "en": "Dog Pokémon",
+    "ja": "いぬポケモン",
+    "dex_no": 836
+  },
+  "rolycoly": {
+    "en": "Coal Pokémon",
+    "ja": "せきたんポケモン",
+    "dex_no": 837
+  },
+  "carkol": {
+    "en": "Coal Pokémon",
+    "ja": "せきたんポケモン",
+    "dex_no": 838
+  },
+  "coalossal": {
+    "en": "Coal Pokémon",
+    "ja": "せきたんポケモン",
+    "dex_no": 839
+  },
+  "applin": {
+    "en": "Apple Core Pokémon",
+    "ja": "りんごぐらしポケモン",
+    "dex_no": 840
+  },
+  "flapple": {
+    "en": "Apple Wing Pokémon",
+    "ja": "りんごはねポケモン",
+    "dex_no": 841
+  },
+  "appletun": {
+    "en": "Apple Nectar Pokémon",
+    "ja": "りんごじるポケモン",
+    "dex_no": 842
+  },
+  "silicobra": {
+    "en": "Sand Snake Pokémon",
+    "ja": "すなへびポケモン",
+    "dex_no": 843
+  },
+  "sandaconda": {
+    "en": "Sand Snake Pokémon",
+    "ja": "すなへびポケモン",
+    "dex_no": 844
+  },
+  "cramorant": {
+    "en": "Gulp Pokémon",
+    "ja": "うのみポケモン",
+    "dex_no": 845
+  },
+  "arrokuda": {
+    "en": "Rush Pokémon",
+    "ja": "とつげきポケモン",
+    "dex_no": 846
+  },
+  "barraskewda": {
+    "en": "Skewer Pokémon",
+    "ja": "くしざしポケモン",
+    "dex_no": 847
+  },
+  "toxel": {
+    "en": "Baby Pokémon",
+    "ja": "あかごポケモン",
+    "dex_no": 848
+  },
+  "toxtricity": {
+    "en": "Punk Pokémon",
+    "ja": "パンクポケモン",
+    "dex_no": 849
+  },
+  "sizzlipede": {
+    "en": "Radiator Pokémon",
+    "ja": "はつねつポケモン",
+    "dex_no": 850
+  },
+  "centiskorch": {
+    "en": "Radiator Pokémon",
+    "ja": "はつねつポケモン",
+    "dex_no": 851
+  },
+  "clobbopus": {
+    "en": "Tantrum Pokémon",
+    "ja": "だだっこポケモン",
+    "dex_no": 852
+  },
+  "grapploct": {
+    "en": "Jujitsu Pokémon",
+    "ja": "じゅうじゅつポケモン",
+    "dex_no": 853
+  },
+  "sinistea": {
+    "en": "Black Tea Pokémon",
+    "ja": "こうちゃポケモン",
+    "dex_no": 854
+  },
+  "polteageist": {
+    "en": "Black Tea Pokémon",
+    "ja": "こうちゃポケモン",
+    "dex_no": 855
+  },
+  "hatenna": {
+    "en": "Calm Pokémon",
+    "ja": "おだやかポケモン",
+    "dex_no": 856
+  },
+  "hattrem": {
+    "en": "Serene Pokémon",
+    "ja": "せいしゅくポケモン",
+    "dex_no": 857
+  },
+  "hatterene": {
+    "en": "Silent Pokémon",
+    "ja": "せいじゃくポケモン",
+    "dex_no": 858
+  },
+  "impidimp": {
+    "en": "Wily Pokémon",
+    "ja": "いじわるポケモン",
+    "dex_no": 859
+  },
+  "morgrem": {
+    "en": "Devious Pokémon",
+    "ja": "しょうわるポケモン",
+    "dex_no": 860
+  },
+  "grimmsnarl": {
+    "en": "Bulk Up Pokémon",
+    "ja": "ビルドアップポケモン",
+    "dex_no": 861
+  },
+  "obstagoon": {
+    "en": "Blocking Pokémon",
+    "ja": "ていしポケモン",
+    "dex_no": 862
+  },
+  "perrserker": {
+    "en": "Viking Pokémon",
+    "ja": "バイキングポケモン",
+    "dex_no": 863
+  },
+  "cursola": {
+    "en": "Coral Pokémon",
+    "ja": "さんごポケモン",
+    "dex_no": 864
+  },
+  "sirfetchd": {
+    "en": "Wild Duck Pokémon",
+    "ja": "かるがもポケモン",
+    "dex_no": 865
+  },
+  "mr-rime": {
+    "en": "Comedian Pokémon",
+    "ja": "コメディアンポケモン",
+    "dex_no": 866
+  },
+  "runerigus": {
+    "en": "Grudge Pokémon",
+    "ja": "おんねんポケモン",
+    "dex_no": 867
+  },
+  "milcery": {
+    "en": "Cream Pokémon",
+    "ja": "クリームポケモン",
+    "dex_no": 868
+  },
+  "alcremie": {
+    "en": "Cream Pokémon",
+    "ja": "クリームポケモン",
+    "dex_no": 869
+  },
+  "falinks": {
+    "en": "Formation Pokémon",
+    "ja": "じんけいポケモン",
+    "dex_no": 870
+  },
+  "pincurchin": {
+    "en": "Sea Urchin Pokémon",
+    "ja": "うにポケモン",
+    "dex_no": 871
+  },
+  "snom": {
+    "en": "Worm Pokémon",
+    "ja": "いもむしポケモン",
+    "dex_no": 872
+  },
+  "frosmoth": {
+    "en": "Frost Moth Pokémon",
+    "ja": "こおりがポケモン",
+    "dex_no": 873
+  },
+  "stonjourner": {
+    "en": "Big Rock Pokémon",
+    "ja": "きょせきポケモン",
+    "dex_no": 874
+  },
+  "eiscue": {
+    "en": "Penguin Pokémon",
+    "ja": "ペンギンポケモン",
+    "dex_no": 875
+  },
+  "indeedee": {
+    "en": "Emotion Pokémon",
+    "ja": "かんじょうポケモン",
+    "dex_no": 876
+  },
+  "morpeko": {
+    "en": "Two-Sided Pokémon",
+    "ja": "にめんポケモン",
+    "dex_no": 877
+  },
+  "cufant": {
+    "en": "Copperderm Pokémon",
+    "ja": "どうぞうポケモン",
+    "dex_no": 878
+  },
+  "copperajah": {
+    "en": "Copperderm Pokémon",
+    "ja": "どうぞうポケモン",
+    "dex_no": 879
+  },
+  "dracozolt": {
+    "en": "Fossil Pokémon",
+    "ja": "かせきポケモン",
+    "dex_no": 880
+  },
+  "arctozolt": {
+    "en": "Fossil Pokémon",
+    "ja": "かせきポケモン",
+    "dex_no": 881
+  },
+  "dracovish": {
+    "en": "Fossil Pokémon",
+    "ja": "かせきポケモン",
+    "dex_no": 882
+  },
+  "arctovish": {
+    "en": "Fossil Pokémon",
+    "ja": "かせきポケモン",
+    "dex_no": 883
+  },
+  "duraludon": {
+    "en": "Alloy Pokémon",
+    "ja": "ごうきんポケモン",
+    "dex_no": 884
+  },
+  "dreepy": {
+    "en": "Lingering Pokémon",
+    "ja": "うらめしポケモン",
+    "dex_no": 885
+  },
+  "drakloak": {
+    "en": "Caretaker Pokémon",
+    "ja": "せわやくポケモン",
+    "dex_no": 886
+  },
+  "dragapult": {
+    "en": "Stealth Pokémon",
+    "ja": "ステルスポケモン",
+    "dex_no": 887
+  },
+  "zacian": {
+    "en": "Warrior Pokémon",
+    "ja": "つわものポケモン",
+    "dex_no": 888
+  },
+  "zamazenta": {
+    "en": "Warrior Pokémon",
+    "ja": "つわものポケモン",
+    "dex_no": 889
+  },
+  "eternatus": {
+    "en": "Gigantic Pokémon",
+    "ja": "キョダイポケモン",
+    "dex_no": 890
+  },
+  "kubfu": {
+    "en": "Wushu Pokémon",
+    "ja": "けんぽうポケモン",
+    "dex_no": 891
+  },
+  "urshifu": {
+    "en": "Wushu Pokémon",
+    "ja": "けんぽうポケモン",
+    "dex_no": 892
+  },
+  "zarude": {
+    "en": "Rogue Monkey Pokémon",
+    "ja": "わるざるポケモン",
+    "dex_no": 893
+  },
+  "regieleki": {
+    "en": "Electron Pokémon",
+    "ja": "エレクトロンポケモン",
+    "dex_no": 894
+  },
+  "regidrago": {
+    "en": "Dragon Orb Pokémon",
+    "ja": "りゅうぎょくポケモン",
+    "dex_no": 895
+  },
+  "glastrier": {
+    "en": "Wild Horse Pokémon",
+    "ja": "あばれうまポケモン",
+    "dex_no": 896
+  },
+  "spectrier": {
+    "en": "Swift Horse Pokémon",
+    "ja": "しゅんばポケモン",
+    "dex_no": 897
+  },
+  "calyrex": {
+    "en": "King Pokémon",
+    "ja": "キングポケモン",
+    "dex_no": 898
+  },
+  "wyrdeer": {
+    "en": "Big Horn Pokémon",
+    "ja": "おおツノポケモン",
+    "dex_no": 899
+  },
+  "kleavor": {
+    "en": "Axe Pokémon",
+    "ja": "まさかりポケモン",
+    "dex_no": 900
+  },
+  "ursaluna": {
+    "en": "Peat Pokémon",
+    "ja": "でいたんポケモン",
+    "dex_no": 901
+  },
+  "basculegion": {
+    "en": "Big Fish Pokémon",
+    "ja": "おおうおポケモン",
+    "dex_no": 902
+  },
+  "sneasler": {
+    "en": "Free Climb Pokémon",
+    "ja": "クライミングポケモン",
+    "dex_no": 903
+  },
+  "overqwil": {
+    "en": "Pin Cluster Pokémon",
+    "ja": "けんざんポケモン",
+    "dex_no": 904
+  },
+  "enamorus": {
+    "en": "Love-Hate Pokémon",
+    "ja": "あいぞうポケモン",
+    "dex_no": 905
+  },
+  "sprigatito": {
+    "en": "Grass Cat Pokémon",
+    "ja": "くさねこポケモン",
+    "dex_no": 906
+  },
+  "floragato": {
+    "en": "Grass Cat Pokémon",
+    "ja": "くさねこポケモン",
+    "dex_no": 907
+  },
+  "meowscarada": {
+    "en": "Magician Pokémon",
+    "ja": "マジシャンポケモン",
+    "dex_no": 908
+  },
+  "fuecoco": {
+    "en": "Fire Croc Pokémon",
+    "ja": "ほのおワニポケモン",
+    "dex_no": 909
+  },
+  "crocalor": {
+    "en": "Fire Croc Pokémon",
+    "ja": "ほのおワニポケモン",
+    "dex_no": 910
+  },
+  "skeledirge": {
+    "en": "Singer Pokémon",
+    "ja": "シンガーポケモン",
+    "dex_no": 911
+  },
+  "quaxly": {
+    "en": "Duckling Pokémon",
+    "ja": "こがもポケモン",
+    "dex_no": 912
+  },
+  "quaxwell": {
+    "en": "Practicing Pokémon",
+    "ja": "レッスンポケモン",
+    "dex_no": 913
+  },
+  "quaquaval": {
+    "en": "Dancer Pokémon",
+    "ja": "ダンサーポケモン",
+    "dex_no": 914
+  },
+  "lechonk": {
+    "en": "Hog Pokémon",
+    "ja": "ぶたポケモン",
+    "dex_no": 915
+  },
+  "oinkologne": {
+    "en": "Hog Pokémon",
+    "ja": "ぶたポケモン",
+    "dex_no": 916
+  },
+  "tarountula": {
+    "en": "String Ball Pokémon",
+    "ja": "いとだまポケモン",
+    "dex_no": 917
+  },
+  "spidops": {
+    "en": "Trap Pokémon",
+    "ja": "トラップポケモン",
+    "dex_no": 918
+  },
+  "nymble": {
+    "en": "Grasshopper Pokémon",
+    "ja": "バッタポケモン",
+    "dex_no": 919
+  },
+  "lokix": {
+    "en": "Grasshopper Pokémon",
+    "ja": "バッタポケモン",
+    "dex_no": 920
+  },
+  "pawmi": {
+    "en": "Mouse Pokémon",
+    "ja": "ねずみポケモン",
+    "dex_no": 921
+  },
+  "pawmo": {
+    "en": "Mouse Pokémon",
+    "ja": "ねずみポケモン",
+    "dex_no": 922
+  },
+  "pawmot": {
+    "en": "Hands-On Pokémon",
+    "ja": "てあてポケモン",
+    "dex_no": 923
+  },
+  "tandemaus": {
+    "en": "Couple Pokémon",
+    "ja": "カップルポケモン",
+    "dex_no": 924
+  },
+  "maushold": {
+    "en": "Family Pokémon",
+    "ja": "ファミリーポケモン",
+    "dex_no": 925
+  },
+  "fidough": {
+    "en": "Puppy Pokémon",
+    "ja": "こいぬポケモン",
+    "dex_no": 926
+  },
+  "dachsbun": {
+    "en": "Dog Pokémon",
+    "ja": "いぬポケモン",
+    "dex_no": 927
+  },
+  "smoliv": {
+    "en": "Olive Pokémon",
+    "ja": "オリーブポケモン",
+    "dex_no": 928
+  },
+  "dolliv": {
+    "en": "Olive Pokémon",
+    "ja": "オリーブポケモン",
+    "dex_no": 929
+  },
+  "arboliva": {
+    "en": "Olive Pokémon",
+    "ja": "オリーブポケモン",
+    "dex_no": 930
+  },
+  "squawkabilly": {
+    "en": "Parrot Pokémon",
+    "ja": "インコポケモン",
+    "dex_no": 931
+  },
+  "nacli": {
+    "en": "Rock Salt Pokémon",
+    "ja": "がんえんポケモン",
+    "dex_no": 932
+  },
+  "naclstack": {
+    "en": "Rock Salt Pokémon",
+    "ja": "がんえんポケモン",
+    "dex_no": 933
+  },
+  "garganacl": {
+    "en": "Rock Salt Pokémon",
+    "ja": "がんえんポケモン",
+    "dex_no": 934
+  },
+  "charcadet": {
+    "en": "Fire Child Pokémon",
+    "ja": "ひのこポケモン",
+    "dex_no": 935
+  },
+  "armarouge": {
+    "en": "Fire Warrior Pokémon",
+    "ja": "ひのせんしポケモン",
+    "dex_no": 936
+  },
+  "ceruledge": {
+    "en": "Fire Blades Pokémon",
+    "ja": "ひのけんしポケモン",
+    "dex_no": 937
+  },
+  "tadbulb": {
+    "en": "EleTadpole Pokémon",
+    "ja": "でんきおたまポケモン",
+    "dex_no": 938
+  },
+  "bellibolt": {
+    "en": "EleFrog Pokémon",
+    "ja": "でんきがえるポケモン",
+    "dex_no": 939
+  },
+  "wattrel": {
+    "en": "Storm Petrel Pokémon",
+    "ja": "うみつばめポケモン",
+    "dex_no": 940
+  },
+  "kilowattrel": {
+    "en": "Frigatebird Pokémon",
+    "ja": "ぐんかんどりポケモン",
+    "dex_no": 941
+  },
+  "maschiff": {
+    "en": "Rascal Pokémon",
+    "ja": "わかぞうポケモン",
+    "dex_no": 942
+  },
+  "mabosstiff": {
+    "en": "Boss Pokémon",
+    "ja": "おやぶんポケモン",
+    "dex_no": 943
+  },
+  "shroodle": {
+    "en": "Toxic Mouse Pokémon",
+    "ja": "どくねずみポケモン",
+    "dex_no": 944
+  },
+  "grafaiai": {
+    "en": "Toxic Monkey Pokémon",
+    "ja": "どくざるポケモン",
+    "dex_no": 945
+  },
+  "bramblin": {
+    "en": "Tumbleweed Pokémon",
+    "ja": "ころがりぐさポケモン",
+    "dex_no": 946
+  },
+  "brambleghast": {
+    "en": "Tumbleweed Pokémon",
+    "ja": "ころがりぐさポケモン",
+    "dex_no": 947
+  },
+  "toedscool": {
+    "en": "Woodear Pokémon",
+    "ja": "きくらげポケモン",
+    "dex_no": 948
+  },
+  "toedscruel": {
+    "en": "Woodear Pokémon",
+    "ja": "きくらげポケモン",
+    "dex_no": 949
+  },
+  "klawf": {
+    "en": "Ambush Pokémon",
+    "ja": "まちぶせポケモン",
+    "dex_no": 950
+  },
+  "capsakid": {
+    "en": "Spicy Pepper Pokémon",
+    "ja": "ハバネロポケモン",
+    "dex_no": 951
+  },
+  "scovillain": {
+    "en": "Spicy Pepper Pokémon",
+    "ja": "ハバネロポケモン",
+    "dex_no": 952
+  },
+  "rellor": {
+    "en": "Rolling Pokémon",
+    "ja": "ころがしポケモン",
+    "dex_no": 953
+  },
+  "rabsca": {
+    "en": "Rolling Pokémon",
+    "ja": "ころがしポケモン",
+    "dex_no": 954
+  },
+  "flittle": {
+    "en": "Frill Pokémon",
+    "ja": "フリルポケモン",
+    "dex_no": 955
+  },
+  "espathra": {
+    "en": "Ostrich Pokémon",
+    "ja": "ダチョウポケモン",
+    "dex_no": 956
+  },
+  "tinkatink": {
+    "en": "Metalsmith Pokémon",
+    "ja": "かなうちポケモン",
+    "dex_no": 957
+  },
+  "tinkatuff": {
+    "en": "Hammer Pokémon",
+    "ja": "ハンマーポケモン",
+    "dex_no": 958
+  },
+  "tinkaton": {
+    "en": "Hammer Pokémon",
+    "ja": "ハンマーポケモン",
+    "dex_no": 959
+  },
+  "wiglett": {
+    "en": "Garden Eel Pokémon",
+    "ja": "あなごポケモン",
+    "dex_no": 960
+  },
+  "wugtrio": {
+    "en": "Garden Eel Pokémon",
+    "ja": "あなごポケモン",
+    "dex_no": 961
+  },
+  "bombirdier": {
+    "en": "Item Drop Pokémon",
+    "ja": "おとしものポケモン",
+    "dex_no": 962
+  },
+  "finizen": {
+    "en": "Dolphin Pokémon",
+    "ja": "イルカポケモン",
+    "dex_no": 963
+  },
+  "palafin": {
+    "en": "Dolphin Pokémon",
+    "ja": "イルカポケモン",
+    "dex_no": 964
+  },
+  "varoom": {
+    "en": "Single-Cyl Pokémon",
+    "ja": "たんきとうポケモン",
+    "dex_no": 965
+  },
+  "revavroom": {
+    "en": "Multi-Cyl Pokémon",
+    "ja": "たきとうポケモン",
+    "dex_no": 966
+  },
+  "cyclizar": {
+    "en": "Mount Pokémon",
+    "ja": "ライドポケモン",
+    "dex_no": 967
+  },
+  "orthworm": {
+    "en": "Earthworm Pokémon",
+    "ja": "ミミズポケモン",
+    "dex_no": 968
+  },
+  "glimmet": {
+    "en": "Ore Pokémon",
+    "ja": "こうせきポケモン",
+    "dex_no": 969
+  },
+  "glimmora": {
+    "en": "Ore Pokémon",
+    "ja": "こうせきポケモン",
+    "dex_no": 970
+  },
+  "greavard": {
+    "en": "Ghost Dog Pokémon",
+    "ja": "おばけいぬポケモン",
+    "dex_no": 971
+  },
+  "houndstone": {
+    "en": "Ghost Dog Pokémon",
+    "ja": "おばけいぬポケモン",
+    "dex_no": 972
+  },
+  "flamigo": {
+    "en": "Synchronize Pokémon",
+    "ja": "シンクロポケモン",
+    "dex_no": 973
+  },
+  "cetoddle": {
+    "en": "Terra Whale Pokémon",
+    "ja": "りくくじらポケモン",
+    "dex_no": 974
+  },
+  "cetitan": {
+    "en": "Terra Whale Pokémon",
+    "ja": "りくくじらポケモン",
+    "dex_no": 975
+  },
+  "veluza": {
+    "en": "Jettison Pokémon",
+    "ja": "きりはなしポケモン",
+    "dex_no": 976
+  },
+  "dondozo": {
+    "en": "Big Catfish Pokémon",
+    "ja": "おおなまずポケモン",
+    "dex_no": 977
+  },
+  "tatsugiri": {
+    "en": "Mimicry Pokémon",
+    "ja": "ぎたいポケモン",
+    "dex_no": 978
+  },
+  "annihilape": {
+    "en": "Rage Monkey Pokémon",
+    "ja": "ふんどざるポケモン",
+    "dex_no": 979
+  },
+  "clodsire": {
+    "en": "Spiny Fish Pokémon",
+    "ja": "とげうおポケモン",
+    "dex_no": 980
+  },
+  "farigiraf": {
+    "en": "Long Neck Pokémon",
+    "ja": "くびながポケモン",
+    "dex_no": 981
+  },
+  "dudunsparce": {
+    "en": "Land Snake Pokémon",
+    "ja": "つちへびポケモン",
+    "dex_no": 982
+  },
+  "kingambit": {
+    "en": "Big Blade Pokémon",
+    "ja": "だいとうポケモン",
+    "dex_no": 983
+  },
+  "great-tusk": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 984
+  },
+  "scream-tail": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 985
+  },
+  "brute-bonnet": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 986
+  },
+  "flutter-mane": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 987
+  },
+  "slither-wing": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 988
+  },
+  "sandy-shocks": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 989
+  },
+  "iron-treads": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 990
+  },
+  "iron-bundle": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 991
+  },
+  "iron-hands": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 992
+  },
+  "iron-jugulis": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 993
+  },
+  "iron-moth": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 994
+  },
+  "iron-thorns": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 995
+  },
+  "frigibax": {
+    "en": "Ice Fin Pokémon",
+    "ja": "こおりビレポケモン",
+    "dex_no": 996
+  },
+  "arctibax": {
+    "en": "Ice Fin Pokémon",
+    "ja": "こおりビレポケモン",
+    "dex_no": 997
+  },
+  "baxcalibur": {
+    "en": "Ice Dragon Pokémon",
+    "ja": "ひょうりゅうポケモン",
+    "dex_no": 998
+  },
+  "gimmighoul": {
+    "en": "Coin Chest Pokémon",
+    "ja": "たからばこポケモン",
+    "dex_no": 999
+  },
+  "gholdengo": {
+    "en": "Coin Entity Pokémon",
+    "ja": "たからものポケモン",
+    "dex_no": 1000
+  },
+  "wo-chien": {
+    "en": "Ruinous Pokémon",
+    "ja": "さいやくポケモン",
+    "dex_no": 1001
+  },
+  "chien-pao": {
+    "en": "Ruinous Pokémon",
+    "ja": "さいやくポケモン",
+    "dex_no": 1002
+  },
+  "ting-lu": {
+    "en": "Ruinous Pokémon",
+    "ja": "さいやくポケモン",
+    "dex_no": 1003
+  },
+  "chi-yu": {
+    "en": "Ruinous Pokémon",
+    "ja": "さいやくポケモン",
+    "dex_no": 1004
+  },
+  "roaring-moon": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 1005
+  },
+  "iron-valiant": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 1006
+  },
+  "koraidon": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 1007
+  },
+  "miraidon": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 1008
+  },
+  "walking-wake": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 1009
+  },
+  "iron-leaves": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 1010
+  },
+  "dipplin": {
+    "en": "Candy Apple Pokémon",
+    "ja": "りんごあめポケモン",
+    "dex_no": 1011
+  },
+  "poltchageist": {
+    "en": "Matcha Pokémon",
+    "ja": "まっちゃポケモン",
+    "dex_no": 1012
+  },
+  "sinistcha": {
+    "en": "Matcha Pokémon",
+    "ja": "まっちゃポケモン",
+    "dex_no": 1013
+  },
+  "okidogi": {
+    "en": "Retainer Pokémon",
+    "ja": "けらいポケモン",
+    "dex_no": 1014
+  },
+  "munkidori": {
+    "en": "Retainer Pokémon",
+    "ja": "けらいポケモン",
+    "dex_no": 1015
+  },
+  "fezandipiti": {
+    "en": "Retainer Pokémon",
+    "ja": "けらいポケモン",
+    "dex_no": 1016
+  },
+  "ogerpon": {
+    "en": "Mask Pokémon",
+    "ja": "おめんポケモン",
+    "dex_no": 1017
+  },
+  "archaludon": {
+    "en": "Alloy Pokémon",
+    "ja": "ごうきんポケモン",
+    "dex_no": 1018
+  },
+  "hydrapple": {
+    "en": "Apple Hydra Pokémon",
+    "ja": "りんごオロチポケモン",
+    "dex_no": 1019
+  },
+  "gouging-fire": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 1020
+  },
+  "raging-bolt": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 1021
+  },
+  "iron-boulder": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 1022
+  },
+  "iron-crown": {
+    "en": "Paradox Pokémon",
+    "ja": "パラドックスポケモン",
+    "dex_no": 1023
+  },
+  "terapagos": {
+    "en": "Tera Pokémon",
+    "ja": "テラスタルポケモン",
+    "dex_no": 1024
+  },
+  "pecharunt": {
+    "en": "Subjugation Pokémon",
+    "ja": "しはいポケモン",
+    "dex_no": 1025
+  }
+}

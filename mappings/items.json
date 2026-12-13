@@ -1,6 +1,631 @@
 {
-  "_description": "もちものの英日対比表。収録範囲は trainers データ（四天王・ジムリーダー）で実際に使われている持ち物に限る。日本語名は PokeAPI のゲームデータ由来の公式名を正とし、PokeAPI に日本語名が無い ZA の新メガストーン4件のみ trainers データ側の表記を採用した。",
-  "_source": "PokeAPI data v2 CSV（items.csv / item_names.csv）と trainers/elite-four.json・gym-leaders.json の (item, item_ja) ペア111種の突き合わせ（2026-11-15）",
+  "_description": "もちものの英日対比表。PokeAPI の items.csv のうち英日両方の名前がそろう項目を収録する。ZA の新メガストーン4件は trainers データ側の既存の日本語表記を維持する。",
+  "_source": "PokeAPI data v2 CSV（commit 8ad646541e6b13fd4a51734ea7444bfd4da224be の items.csv / item_names.csv、日本語 local_language_id=1、英語 local_language_id=9）。メガストーン4件の日本語名は trainers/elite-four.json・gym-leaders.json。",
+  "master-ball": {
+    "en": "Master Ball",
+    "ja": "マスターボール",
+    "id": 1
+  },
+  "ultra-ball": {
+    "en": "Ultra Ball",
+    "ja": "ハイパーボール",
+    "id": 2
+  },
+  "great-ball": {
+    "en": "Great Ball",
+    "ja": "スーパーボール",
+    "id": 3
+  },
+  "poke-ball": {
+    "en": "Poké Ball",
+    "ja": "モンスターボール",
+    "id": 4
+  },
+  "safari-ball": {
+    "en": "Safari Ball",
+    "ja": "サファリボール",
+    "id": 5
+  },
+  "net-ball": {
+    "en": "Net Ball",
+    "ja": "ネットボール",
+    "id": 6
+  },
+  "dive-ball": {
+    "en": "Dive Ball",
+    "ja": "ダイブボール",
+    "id": 7
+  },
+  "nest-ball": {
+    "en": "Nest Ball",
+    "ja": "ネストボール",
+    "id": 8
+  },
+  "repeat-ball": {
+    "en": "Repeat Ball",
+    "ja": "リピートボール",
+    "id": 9
+  },
+  "timer-ball": {
+    "en": "Timer Ball",
+    "ja": "タイマーボール",
+    "id": 10
+  },
+  "luxury-ball": {
+    "en": "Luxury Ball",
+    "ja": "ゴージャスボール",
+    "id": 11
+  },
+  "premier-ball": {
+    "en": "Premier Ball",
+    "ja": "プレミアボール",
+    "id": 12
+  },
+  "dusk-ball": {
+    "en": "Dusk Ball",
+    "ja": "ダークボール",
+    "id": 13
+  },
+  "heal-ball": {
+    "en": "Heal Ball",
+    "ja": "ヒールボール",
+    "id": 14
+  },
+  "quick-ball": {
+    "en": "Quick Ball",
+    "ja": "クイックボール",
+    "id": 15
+  },
+  "cherish-ball": {
+    "en": "Cherish Ball",
+    "ja": "プレシャスボール",
+    "id": 16
+  },
+  "potion": {
+    "en": "Potion",
+    "ja": "キズぐすり",
+    "id": 17
+  },
+  "antidote": {
+    "en": "Antidote",
+    "ja": "どくけし",
+    "id": 18
+  },
+  "burn-heal": {
+    "en": "Burn Heal",
+    "ja": "やけどなおし",
+    "id": 19
+  },
+  "ice-heal": {
+    "en": "Ice Heal",
+    "ja": "こおりなおし",
+    "id": 20
+  },
+  "awakening": {
+    "en": "Awakening",
+    "ja": "ねむけざまし",
+    "id": 21
+  },
+  "paralyze-heal": {
+    "en": "Paralyze Heal",
+    "ja": "まひなおし",
+    "id": 22
+  },
+  "full-restore": {
+    "en": "Full Restore",
+    "ja": "かいふくのくすり",
+    "id": 23
+  },
+  "max-potion": {
+    "en": "Max Potion",
+    "ja": "まんたんのくすり",
+    "id": 24
+  },
+  "hyper-potion": {
+    "en": "Hyper Potion",
+    "ja": "すごいキズぐすり",
+    "id": 25
+  },
+  "super-potion": {
+    "en": "Super Potion",
+    "ja": "いいキズぐすり",
+    "id": 26
+  },
+  "full-heal": {
+    "en": "Full Heal",
+    "ja": "なんでもなおし",
+    "id": 27
+  },
+  "revive": {
+    "en": "Revive",
+    "ja": "げんきのかけら",
+    "id": 28
+  },
+  "max-revive": {
+    "en": "Max Revive",
+    "ja": "げんきのかたまり",
+    "id": 29
+  },
+  "fresh-water": {
+    "en": "Fresh Water",
+    "ja": "おいしいみず",
+    "id": 30
+  },
+  "soda-pop": {
+    "en": "Soda Pop",
+    "ja": "サイコソーダ",
+    "id": 31
+  },
+  "lemonade": {
+    "en": "Lemonade",
+    "ja": "ミックスオレ",
+    "id": 32
+  },
+  "moomoo-milk": {
+    "en": "Moomoo Milk",
+    "ja": "モーモーミルク",
+    "id": 33
+  },
+  "energy-powder": {
+    "en": "Energy Powder",
+    "ja": "ちからのこな",
+    "id": 34
+  },
+  "energy-root": {
+    "en": "Energy Root",
+    "ja": "ちからのねっこ",
+    "id": 35
+  },
+  "heal-powder": {
+    "en": "Heal Powder",
+    "ja": "ばんのうごな",
+    "id": 36
+  },
+  "revival-herb": {
+    "en": "Revival Herb",
+    "ja": "ふっかつそう",
+    "id": 37
+  },
+  "ether": {
+    "en": "Ether",
+    "ja": "ピーピーエイド",
+    "id": 38
+  },
+  "max-ether": {
+    "en": "Max Ether",
+    "ja": "ピーピーリカバー",
+    "id": 39
+  },
+  "elixir": {
+    "en": "Elixir",
+    "ja": "ピーピーエイダー",
+    "id": 40
+  },
+  "max-elixir": {
+    "en": "Max Elixir",
+    "ja": "ピーピーマックス",
+    "id": 41
+  },
+  "lava-cookie": {
+    "en": "Lava Cookie",
+    "ja": "フエンせんべい",
+    "id": 42
+  },
+  "berry-juice": {
+    "en": "Berry Juice",
+    "ja": "きのみジュース",
+    "id": 43
+  },
+  "sacred-ash": {
+    "en": "Sacred Ash",
+    "ja": "せいなるはい",
+    "id": 44
+  },
+  "hp-up": {
+    "en": "HP Up",
+    "ja": "マックスアップ",
+    "id": 45
+  },
+  "protein": {
+    "en": "Protein",
+    "ja": "タウリン",
+    "id": 46
+  },
+  "iron": {
+    "en": "Iron",
+    "ja": "ブロムヘキシン",
+    "id": 47
+  },
+  "carbos": {
+    "en": "Carbos",
+    "ja": "インドメタシン",
+    "id": 48
+  },
+  "calcium": {
+    "en": "Calcium",
+    "ja": "リゾチウム",
+    "id": 49
+  },
+  "rare-candy": {
+    "en": "Rare Candy",
+    "ja": "ふしぎなアメ",
+    "id": 50
+  },
+  "pp-up": {
+    "en": "PP Up",
+    "ja": "ポイントアップ",
+    "id": 51
+  },
+  "zinc": {
+    "en": "Zinc",
+    "ja": "キトサン",
+    "id": 52
+  },
+  "pp-max": {
+    "en": "PP Max",
+    "ja": "ポイントマックス",
+    "id": 53
+  },
+  "old-gateau": {
+    "en": "Old Gateau",
+    "ja": "もりのヨウカン",
+    "id": 54
+  },
+  "guard-spec": {
+    "en": "Guard Spec.",
+    "ja": "エフェクトガード",
+    "id": 55
+  },
+  "dire-hit": {
+    "en": "Dire Hit",
+    "ja": "クリティカット",
+    "id": 56
+  },
+  "x-attack": {
+    "en": "X Attack",
+    "ja": "プラスパワー",
+    "id": 57
+  },
+  "x-defense": {
+    "en": "X Defense",
+    "ja": "ディフェンダー",
+    "id": 58
+  },
+  "x-speed": {
+    "en": "X Speed",
+    "ja": "スピーダー",
+    "id": 59
+  },
+  "x-accuracy": {
+    "en": "X Accuracy",
+    "ja": "ヨクアタール",
+    "id": 60
+  },
+  "x-sp-atk": {
+    "en": "X Sp. Atk",
+    "ja": "スペシャルアップ",
+    "id": 61
+  },
+  "x-sp-def": {
+    "en": "X Sp. Def",
+    "ja": "スペシャルガード",
+    "id": 62
+  },
+  "poke-doll": {
+    "en": "Poké Doll",
+    "ja": "ピッピにんぎょう",
+    "id": 63
+  },
+  "fluffy-tail": {
+    "en": "Fluffy Tail",
+    "ja": "エネコのシッポ",
+    "id": 64
+  },
+  "blue-flute": {
+    "en": "Blue Flute",
+    "ja": "あおいビードロ",
+    "id": 65
+  },
+  "yellow-flute": {
+    "en": "Yellow Flute",
+    "ja": "きいろビードロ",
+    "id": 66
+  },
+  "red-flute": {
+    "en": "Red Flute",
+    "ja": "あかいビードロ",
+    "id": 67
+  },
+  "black-flute": {
+    "en": "Black Flute",
+    "ja": "くろいビードロ",
+    "id": 68
+  },
+  "white-flute": {
+    "en": "White Flute",
+    "ja": "しろいビードロ",
+    "id": 69
+  },
+  "shoal-salt": {
+    "en": "Shoal Salt",
+    "ja": "あさせのしお",
+    "id": 70
+  },
+  "shoal-shell": {
+    "en": "Shoal Shell",
+    "ja": "あさせのかいがら",
+    "id": 71
+  },
+  "red-shard": {
+    "en": "Red Shard",
+    "ja": "あかいかけら",
+    "id": 72
+  },
+  "blue-shard": {
+    "en": "Blue Shard",
+    "ja": "あおいかけら",
+    "id": 73
+  },
+  "yellow-shard": {
+    "en": "Yellow Shard",
+    "ja": "きいろいかけら",
+    "id": 74
+  },
+  "green-shard": {
+    "en": "Green Shard",
+    "ja": "みどりのかけら",
+    "id": 75
+  },
+  "super-repel": {
+    "en": "Super Repel",
+    "ja": "シルバースプレー",
+    "id": 76
+  },
+  "max-repel": {
+    "en": "Max Repel",
+    "ja": "ゴールドスプレー",
+    "id": 77
+  },
+  "escape-rope": {
+    "en": "Escape Rope",
+    "ja": "あなぬけのヒモ",
+    "id": 78
+  },
+  "repel": {
+    "en": "Repel",
+    "ja": "むしよけスプレー",
+    "id": 79
+  },
+  "sun-stone": {
+    "en": "Sun Stone",
+    "ja": "たいようのいし",
+    "id": 80
+  },
+  "moon-stone": {
+    "en": "Moon Stone",
+    "ja": "つきのいし",
+    "id": 81
+  },
+  "fire-stone": {
+    "en": "Fire Stone",
+    "ja": "ほのおのいし",
+    "id": 82
+  },
+  "thunder-stone": {
+    "en": "Thunder Stone",
+    "ja": "かみなりのいし",
+    "id": 83
+  },
+  "water-stone": {
+    "en": "Water Stone",
+    "ja": "みずのいし",
+    "id": 84
+  },
+  "leaf-stone": {
+    "en": "Leaf Stone",
+    "ja": "リーフのいし",
+    "id": 85
+  },
+  "tiny-mushroom": {
+    "en": "Tiny Mushroom",
+    "ja": "ちいさなキノコ",
+    "id": 86
+  },
+  "big-mushroom": {
+    "en": "Big Mushroom",
+    "ja": "おおきなキノコ",
+    "id": 87
+  },
+  "pearl": {
+    "en": "Pearl",
+    "ja": "しんじゅ",
+    "id": 88
+  },
+  "big-pearl": {
+    "en": "Big Pearl",
+    "ja": "おおきなしんじゅ",
+    "id": 89
+  },
+  "stardust": {
+    "en": "Stardust",
+    "ja": "ほしのすな",
+    "id": 90
+  },
+  "star-piece": {
+    "en": "Star Piece",
+    "ja": "ほしのかけら",
+    "id": 91
+  },
+  "nugget": {
+    "en": "Nugget",
+    "ja": "きんのたま",
+    "id": 92
+  },
+  "heart-scale": {
+    "en": "Heart Scale",
+    "ja": "ハートのウロコ",
+    "id": 93
+  },
+  "honey": {
+    "en": "Honey",
+    "ja": "あまいミツ",
+    "id": 94
+  },
+  "growth-mulch": {
+    "en": "Growth Mulch",
+    "ja": "すくすくこやし",
+    "id": 95
+  },
+  "damp-mulch": {
+    "en": "Damp Mulch",
+    "ja": "じめじめこやし",
+    "id": 96
+  },
+  "stable-mulch": {
+    "en": "Stable Mulch",
+    "ja": "ながながこやし",
+    "id": 97
+  },
+  "gooey-mulch": {
+    "en": "Gooey Mulch",
+    "ja": "ねばねばこやし",
+    "id": 98
+  },
+  "root-fossil": {
+    "en": "Root Fossil",
+    "ja": "ねっこのカセキ",
+    "id": 99
+  },
+  "claw-fossil": {
+    "en": "Claw Fossil",
+    "ja": "ツメのカセキ",
+    "id": 100
+  },
+  "helix-fossil": {
+    "en": "Helix Fossil",
+    "ja": "かいのカセキ",
+    "id": 101
+  },
+  "dome-fossil": {
+    "en": "Dome Fossil",
+    "ja": "こうらのカセキ",
+    "id": 102
+  },
+  "old-amber": {
+    "en": "Old Amber",
+    "ja": "ひみつのコハク",
+    "id": 103
+  },
+  "armor-fossil": {
+    "en": "Armor Fossil",
+    "ja": "たてのカセキ",
+    "id": 104
+  },
+  "skull-fossil": {
+    "en": "Skull Fossil",
+    "ja": "ずがいのカセキ",
+    "id": 105
+  },
+  "rare-bone": {
+    "en": "Rare Bone",
+    "ja": "きちょうなホネ",
+    "id": 106
+  },
+  "shiny-stone": {
+    "en": "Shiny Stone",
+    "ja": "ひかりのいし",
+    "id": 107
+  },
+  "dusk-stone": {
+    "en": "Dusk Stone",
+    "ja": "やみのいし",
+    "id": 108
+  },
+  "dawn-stone": {
+    "en": "Dawn Stone",
+    "ja": "めざめいし",
+    "id": 109
+  },
+  "oval-stone": {
+    "en": "Oval Stone",
+    "ja": "まんまるいし",
+    "id": 110
+  },
+  "odd-keystone": {
+    "en": "Odd Keystone",
+    "ja": "かなめいし",
+    "id": 111
+  },
+  "adamant-orb": {
+    "en": "Adamant Orb",
+    "ja": "こんごうだま",
+    "id": 112
+  },
+  "lustrous-orb": {
+    "en": "Lustrous Orb",
+    "ja": "しらたま",
+    "id": 113
+  },
+  "grass-mail": {
+    "en": "Grass Mail",
+    "ja": "グラスメール",
+    "id": 114
+  },
+  "flame-mail": {
+    "en": "Flame Mail",
+    "ja": "フレイムメール",
+    "id": 115
+  },
+  "bubble-mail": {
+    "en": "Bubble Mail",
+    "ja": "ブルーメール",
+    "id": 116
+  },
+  "bloom-mail": {
+    "en": "Bloom Mail",
+    "ja": "ブルームメール",
+    "id": 117
+  },
+  "tunnel-mail": {
+    "en": "Tunnel Mail",
+    "ja": "トンネルメール",
+    "id": 118
+  },
+  "steel-mail": {
+    "en": "Steel Mail",
+    "ja": "スチールメール",
+    "id": 119
+  },
+  "heart-mail": {
+    "en": "Heart Mail",
+    "ja": "ラブラブメール",
+    "id": 120
+  },
+  "snow-mail": {
+    "en": "Snow Mail",
+    "ja": "ブリザードメール",
+    "id": 121
+  },
+  "space-mail": {
+    "en": "Space Mail",
+    "ja": "スペースメール",
+    "id": 122
+  },
+  "air-mail": {
+    "en": "Air Mail",
+    "ja": "エアメール",
+    "id": 123
+  },
+  "mosaic-mail": {
+    "en": "Mosaic Mail",
+    "ja": "モザイクメール",
+    "id": 124
+  },
+  "brick-mail": {
+    "en": "Brick Mail",
+    "ja": "ブリックメール",
+    "id": 125
+  },
   "cheri-berry": {
     "en": "Cheri Berry",
     "ja": "クラボのみ",
@@ -11,10 +636,25 @@
     "ja": "カゴのみ",
     "id": 127
   },
+  "pecha-berry": {
+    "en": "Pecha Berry",
+    "ja": "モモンのみ",
+    "id": 128
+  },
   "rawst-berry": {
     "en": "Rawst Berry",
     "ja": "チーゴのみ",
     "id": 129
+  },
+  "aspear-berry": {
+    "en": "Aspear Berry",
+    "ja": "ナナシのみ",
+    "id": 130
+  },
+  "leppa-berry": {
+    "en": "Leppa Berry",
+    "ja": "ヒメリのみ",
+    "id": 131
   },
   "oran-berry": {
     "en": "Oran Berry",
@@ -36,15 +676,130 @@
     "ja": "オボンのみ",
     "id": 135
   },
+  "figy-berry": {
+    "en": "Figy Berry",
+    "ja": "フィラのみ",
+    "id": 136
+  },
+  "wiki-berry": {
+    "en": "Wiki Berry",
+    "ja": "ウイのみ",
+    "id": 137
+  },
+  "mago-berry": {
+    "en": "Mago Berry",
+    "ja": "マゴのみ",
+    "id": 138
+  },
+  "aguav-berry": {
+    "en": "Aguav Berry",
+    "ja": "バンジのみ",
+    "id": 139
+  },
+  "iapapa-berry": {
+    "en": "Iapapa Berry",
+    "ja": "イアのみ",
+    "id": 140
+  },
+  "razz-berry": {
+    "en": "Razz Berry",
+    "ja": "ズリのみ",
+    "id": 141
+  },
+  "bluk-berry": {
+    "en": "Bluk Berry",
+    "ja": "ブリーのみ",
+    "id": 142
+  },
+  "nanab-berry": {
+    "en": "Nanab Berry",
+    "ja": "ナナのみ",
+    "id": 143
+  },
+  "wepear-berry": {
+    "en": "Wepear Berry",
+    "ja": "セシナのみ",
+    "id": 144
+  },
   "pinap-berry": {
     "en": "Pinap Berry",
     "ja": "パイルのみ",
     "id": 145
   },
+  "pomeg-berry": {
+    "en": "Pomeg Berry",
+    "ja": "ザロクのみ",
+    "id": 146
+  },
   "kelpsy-berry": {
     "en": "Kelpsy Berry",
     "ja": "ネコブのみ",
     "id": 147
+  },
+  "qualot-berry": {
+    "en": "Qualot Berry",
+    "ja": "タポルのみ",
+    "id": 148
+  },
+  "hondew-berry": {
+    "en": "Hondew Berry",
+    "ja": "ロメのみ",
+    "id": 149
+  },
+  "grepa-berry": {
+    "en": "Grepa Berry",
+    "ja": "ウブのみ",
+    "id": 150
+  },
+  "tamato-berry": {
+    "en": "Tamato Berry",
+    "ja": "マトマのみ",
+    "id": 151
+  },
+  "cornn-berry": {
+    "en": "Cornn Berry",
+    "ja": "モコシのみ",
+    "id": 152
+  },
+  "magost-berry": {
+    "en": "Magost Berry",
+    "ja": "ゴスのみ",
+    "id": 153
+  },
+  "rabuta-berry": {
+    "en": "Rabuta Berry",
+    "ja": "ラブタのみ",
+    "id": 154
+  },
+  "nomel-berry": {
+    "en": "Nomel Berry",
+    "ja": "ノメルのみ",
+    "id": 155
+  },
+  "spelon-berry": {
+    "en": "Spelon Berry",
+    "ja": "ノワキのみ",
+    "id": 156
+  },
+  "pamtre-berry": {
+    "en": "Pamtre Berry",
+    "ja": "シーヤのみ",
+    "id": 157
+  },
+  "watmel-berry": {
+    "en": "Watmel Berry",
+    "ja": "カイスのみ",
+    "id": 158
+  },
+  "durin-berry": {
+    "en": "Durin Berry",
+    "ja": "ドリのみ",
+    "id": 159
+  },
+  "belue-berry": {
+    "en": "Belue Berry",
+    "ja": "ベリブのみ",
+    "id": 160
   },
   "occa-berry": {
     "en": "Occa Berry",
@@ -86,10 +841,30 @@
     "ja": "シュカのみ",
     "id": 168
   },
+  "coba-berry": {
+    "en": "Coba Berry",
+    "ja": "バコウのみ",
+    "id": 169
+  },
+  "payapa-berry": {
+    "en": "Payapa Berry",
+    "ja": "ウタンのみ",
+    "id": 170
+  },
+  "tanga-berry": {
+    "en": "Tanga Berry",
+    "ja": "タンガのみ",
+    "id": 171
+  },
   "charti-berry": {
     "en": "Charti Berry",
     "ja": "ヨロギのみ",
     "id": 172
+  },
+  "kasib-berry": {
+    "en": "Kasib Berry",
+    "ja": "カシブのみ",
+    "id": 173
   },
   "haban-berry": {
     "en": "Haban Berry",
@@ -101,6 +876,26 @@
     "ja": "ナモのみ",
     "id": 175
   },
+  "babiri-berry": {
+    "en": "Babiri Berry",
+    "ja": "リリバのみ",
+    "id": 176
+  },
+  "chilan-berry": {
+    "en": "Chilan Berry",
+    "ja": "ホズのみ",
+    "id": 177
+  },
+  "liechi-berry": {
+    "en": "Liechi Berry",
+    "ja": "チイラのみ",
+    "id": 178
+  },
+  "ganlon-berry": {
+    "en": "Ganlon Berry",
+    "ja": "リュガのみ",
+    "id": 179
+  },
   "salac-berry": {
     "en": "Salac Berry",
     "ja": "カムラのみ",
@@ -111,10 +906,45 @@
     "ja": "ヤタピのみ",
     "id": 181
   },
+  "apicot-berry": {
+    "en": "Apicot Berry",
+    "ja": "ズアのみ",
+    "id": 182
+  },
+  "lansat-berry": {
+    "en": "Lansat Berry",
+    "ja": "サンのみ",
+    "id": 183
+  },
+  "starf-berry": {
+    "en": "Starf Berry",
+    "ja": "スターのみ",
+    "id": 184
+  },
+  "enigma-berry": {
+    "en": "Enigma Berry",
+    "ja": "ナゾのみ",
+    "id": 185
+  },
+  "micle-berry": {
+    "en": "Micle Berry",
+    "ja": "ミクルのみ",
+    "id": 186
+  },
   "custap-berry": {
     "en": "Custap Berry",
     "ja": "イバンのみ",
     "id": 187
+  },
+  "jaboca-berry": {
+    "en": "Jaboca Berry",
+    "ja": "ジャポのみ",
+    "id": 188
+  },
+  "rowap-berry": {
+    "en": "Rowap Berry",
+    "ja": "レンブのみ",
+    "id": 189
   },
   "bright-powder": {
     "en": "Bright Powder",
@@ -126,10 +956,25 @@
     "ja": "しろいハーブ",
     "id": 191
   },
+  "macho-brace": {
+    "en": "Macho Brace",
+    "ja": "きょうせいギプス",
+    "id": 192
+  },
+  "exp-share": {
+    "en": "Exp. Share",
+    "ja": "がくしゅうそうち",
+    "id": 193
+  },
   "quick-claw": {
     "en": "Quick Claw",
     "ja": "せんせいのツメ",
     "id": 194
+  },
+  "soothe-bell": {
+    "en": "Soothe Bell",
+    "ja": "やすらぎのすず",
+    "id": 195
   },
   "mental-herb": {
     "en": "Mental Herb",
@@ -146,20 +991,75 @@
     "ja": "おうじゃのしるし",
     "id": 198
   },
+  "silver-powder": {
+    "en": "Silver Powder",
+    "ja": "ぎんのこな",
+    "id": 199
+  },
+  "amulet-coin": {
+    "en": "Amulet Coin",
+    "ja": "おまもりこばん",
+    "id": 200
+  },
+  "cleanse-tag": {
+    "en": "Cleanse Tag",
+    "ja": "きよめのおふだ",
+    "id": 201
+  },
+  "soul-dew": {
+    "en": "Soul Dew",
+    "ja": "こころのしずく",
+    "id": 202
+  },
+  "deep-sea-tooth": {
+    "en": "Deep Sea Tooth",
+    "ja": "しんかいのキバ",
+    "id": 203
+  },
+  "deep-sea-scale": {
+    "en": "Deep Sea Scale",
+    "ja": "しんかいのウロコ",
+    "id": 204
+  },
+  "smoke-ball": {
+    "en": "Smoke Ball",
+    "ja": "けむりだま",
+    "id": 205
+  },
+  "everstone": {
+    "en": "Everstone",
+    "ja": "かわらずのいし",
+    "id": 206
+  },
   "focus-band": {
     "en": "Focus Band",
     "ja": "きあいのハチマキ",
     "id": 207
+  },
+  "lucky-egg": {
+    "en": "Lucky Egg",
+    "ja": "しあわせタマゴ",
+    "id": 208
   },
   "scope-lens": {
     "en": "Scope Lens",
     "ja": "ピントレンズ",
     "id": 209
   },
+  "metal-coat": {
+    "en": "Metal Coat",
+    "ja": "メタルコート",
+    "id": 210
+  },
   "leftovers": {
     "en": "Leftovers",
     "ja": "たべのこし",
     "id": 211
+  },
+  "dragon-scale": {
+    "en": "Dragon Scale",
+    "ja": "りゅうのウロコ",
+    "id": 212
   },
   "light-ball": {
     "en": "Light Ball",
@@ -181,20 +1081,130 @@
     "ja": "きせきのタネ",
     "id": 216
   },
+  "black-glasses": {
+    "en": "Black Glasses",
+    "ja": "くろいメガネ",
+    "id": 217
+  },
+  "black-belt": {
+    "en": "Black Belt",
+    "ja": "くろおび",
+    "id": 218
+  },
+  "magnet": {
+    "en": "Magnet",
+    "ja": "じしゃく",
+    "id": 219
+  },
   "mystic-water": {
     "en": "Mystic Water",
     "ja": "しんぴのしずく",
     "id": 220
+  },
+  "sharp-beak": {
+    "en": "Sharp Beak",
+    "ja": "するどいくちばし",
+    "id": 221
+  },
+  "poison-barb": {
+    "en": "Poison Barb",
+    "ja": "どくバリ",
+    "id": 222
   },
   "never-melt-ice": {
     "en": "Never-Melt Ice",
     "ja": "とけないこおり",
     "id": 223
   },
+  "spell-tag": {
+    "en": "Spell Tag",
+    "ja": "のろいのおふだ",
+    "id": 224
+  },
   "twisted-spoon": {
     "en": "Twisted Spoon",
     "ja": "まがったスプーン",
     "id": 225
+  },
+  "charcoal": {
+    "en": "Charcoal",
+    "ja": "もくたん",
+    "id": 226
+  },
+  "dragon-fang": {
+    "en": "Dragon Fang",
+    "ja": "りゅうのキバ",
+    "id": 227
+  },
+  "silk-scarf": {
+    "en": "Silk Scarf",
+    "ja": "シルクのスカーフ",
+    "id": 228
+  },
+  "up-grade": {
+    "en": "Upgrade",
+    "ja": "アップグレード",
+    "id": 229
+  },
+  "shell-bell": {
+    "en": "Shell Bell",
+    "ja": "かいがらのすず",
+    "id": 230
+  },
+  "sea-incense": {
+    "en": "Sea Incense",
+    "ja": "うしおのおこう",
+    "id": 231
+  },
+  "lax-incense": {
+    "en": "Lax Incense",
+    "ja": "のんきのおこう",
+    "id": 232
+  },
+  "lucky-punch": {
+    "en": "Lucky Punch",
+    "ja": "ラッキーパンチ",
+    "id": 233
+  },
+  "metal-powder": {
+    "en": "Metal Powder",
+    "ja": "メタルパウダー",
+    "id": 234
+  },
+  "thick-club": {
+    "en": "Thick Club",
+    "ja": "ふといホネ",
+    "id": 235
+  },
+  "stick": {
+    "en": "Leek",
+    "ja": "ながねぎ",
+    "id": 236
+  },
+  "red-scarf": {
+    "en": "Red Scarf",
+    "ja": "あかいバンダナ",
+    "id": 237
+  },
+  "blue-scarf": {
+    "en": "Blue Scarf",
+    "ja": "あおいバンダナ",
+    "id": 238
+  },
+  "pink-scarf": {
+    "en": "Pink Scarf",
+    "ja": "ピンクのバンダナ",
+    "id": 239
+  },
+  "green-scarf": {
+    "en": "Green Scarf",
+    "ja": "みどりのバンダナ",
+    "id": 240
+  },
+  "yellow-scarf": {
+    "en": "Yellow Scarf",
+    "ja": "きいろのバンダナ",
+    "id": 241
   },
   "wide-lens": {
     "en": "Wide Lens",
@@ -241,6 +1251,11 @@
     "ja": "かえんだま",
     "id": 250
   },
+  "quick-powder": {
+    "en": "Quick Powder",
+    "ja": "スピードパウダー",
+    "id": 251
+  },
   "focus-sash": {
     "en": "Focus Sash",
     "ja": "きあいのタスキ",
@@ -251,10 +1266,25 @@
     "ja": "フォーカスレンズ",
     "id": 253
   },
+  "metronome": {
+    "en": "Metronome",
+    "ja": "メトロノーム",
+    "id": 254
+  },
   "iron-ball": {
     "en": "Iron Ball",
     "ja": "くろいてっきゅう",
     "id": 255
+  },
+  "lagging-tail": {
+    "en": "Lagging Tail",
+    "ja": "こうこうのしっぽ",
+    "id": 256
+  },
+  "destiny-knot": {
+    "en": "Destiny Knot",
+    "ja": "あかいいと",
+    "id": 257
   },
   "black-sludge": {
     "en": "Black Sludge",
@@ -281,10 +1311,55 @@
     "ja": "しめったいわ",
     "id": 262
   },
+  "grip-claw": {
+    "en": "Grip Claw",
+    "ja": "ねばりのかぎづめ",
+    "id": 263
+  },
   "choice-scarf": {
     "en": "Choice Scarf",
     "ja": "こだわりスカーフ",
     "id": 264
+  },
+  "sticky-barb": {
+    "en": "Sticky Barb",
+    "ja": "くっつきバリ",
+    "id": 265
+  },
+  "power-bracer": {
+    "en": "Power Bracer",
+    "ja": "パワーリスト",
+    "id": 266
+  },
+  "power-belt": {
+    "en": "Power Belt",
+    "ja": "パワーベルト",
+    "id": 267
+  },
+  "power-lens": {
+    "en": "Power Lens",
+    "ja": "パワーレンズ",
+    "id": 268
+  },
+  "power-band": {
+    "en": "Power Band",
+    "ja": "パワーバンド",
+    "id": 269
+  },
+  "power-anklet": {
+    "en": "Power Anklet",
+    "ja": "パワーアンクル",
+    "id": 270
+  },
+  "power-weight": {
+    "en": "Power Weight",
+    "ja": "パワーウエイト",
+    "id": 271
+  },
+  "shed-shell": {
+    "en": "Shed Shell",
+    "ja": "きれいなぬけがら",
+    "id": 272
   },
   "big-root": {
     "en": "Big Root",
@@ -296,10 +1371,1545 @@
     "ja": "こだわりメガネ",
     "id": 274
   },
+  "flame-plate": {
+    "en": "Flame Plate",
+    "ja": "ひのたまプレート",
+    "id": 275
+  },
+  "splash-plate": {
+    "en": "Splash Plate",
+    "ja": "しずくプレート",
+    "id": 276
+  },
+  "zap-plate": {
+    "en": "Zap Plate",
+    "ja": "いかずちプレート",
+    "id": 277
+  },
+  "meadow-plate": {
+    "en": "Meadow Plate",
+    "ja": "みどりのプレート",
+    "id": 278
+  },
+  "icicle-plate": {
+    "en": "Icicle Plate",
+    "ja": "つららのプレート",
+    "id": 279
+  },
+  "fist-plate": {
+    "en": "Fist Plate",
+    "ja": "こぶしのプレート",
+    "id": 280
+  },
+  "toxic-plate": {
+    "en": "Toxic Plate",
+    "ja": "もうどくプレート",
+    "id": 281
+  },
+  "earth-plate": {
+    "en": "Earth Plate",
+    "ja": "だいちのプレート",
+    "id": 282
+  },
+  "sky-plate": {
+    "en": "Sky Plate",
+    "ja": "あおぞらプレート",
+    "id": 283
+  },
+  "mind-plate": {
+    "en": "Mind Plate",
+    "ja": "ふしぎのプレート",
+    "id": 284
+  },
+  "insect-plate": {
+    "en": "Insect Plate",
+    "ja": "たまむしプレート",
+    "id": 285
+  },
+  "stone-plate": {
+    "en": "Stone Plate",
+    "ja": "がんせきプレート",
+    "id": 286
+  },
+  "spooky-plate": {
+    "en": "Spooky Plate",
+    "ja": "もののけプレート",
+    "id": 287
+  },
+  "draco-plate": {
+    "en": "Draco Plate",
+    "ja": "りゅうのプレート",
+    "id": 288
+  },
+  "dread-plate": {
+    "en": "Dread Plate",
+    "ja": "こわもてプレート",
+    "id": 289
+  },
+  "iron-plate": {
+    "en": "Iron Plate",
+    "ja": "こうてつプレート",
+    "id": 290
+  },
+  "odd-incense": {
+    "en": "Odd Incense",
+    "ja": "あやしいおこう",
+    "id": 291
+  },
+  "rock-incense": {
+    "en": "Rock Incense",
+    "ja": "がんせきおこう",
+    "id": 292
+  },
+  "full-incense": {
+    "en": "Full Incense",
+    "ja": "まんぷくおこう",
+    "id": 293
+  },
+  "wave-incense": {
+    "en": "Wave Incense",
+    "ja": "さざなみのおこう",
+    "id": 294
+  },
+  "rose-incense": {
+    "en": "Rose Incense",
+    "ja": "おはなのおこう",
+    "id": 295
+  },
+  "luck-incense": {
+    "en": "Luck Incense",
+    "ja": "こううんのおこう",
+    "id": 296
+  },
+  "pure-incense": {
+    "en": "Pure Incense",
+    "ja": "きよめのおこう",
+    "id": 297
+  },
+  "protector": {
+    "en": "Protector",
+    "ja": "プロテクター",
+    "id": 298
+  },
+  "electirizer": {
+    "en": "Electirizer",
+    "ja": "エレキブースター",
+    "id": 299
+  },
+  "magmarizer": {
+    "en": "Magmarizer",
+    "ja": "マグマブースター",
+    "id": 300
+  },
+  "dubious-disc": {
+    "en": "Dubious Disc",
+    "ja": "あやしいパッチ",
+    "id": 301
+  },
+  "reaper-cloth": {
+    "en": "Reaper Cloth",
+    "ja": "れいかいのぬの",
+    "id": 302
+  },
   "razor-claw": {
     "en": "Razor Claw",
     "ja": "するどいツメ",
     "id": 303
+  },
+  "razor-fang": {
+    "en": "Razor Fang",
+    "ja": "するどいキバ",
+    "id": 304
+  },
+  "tm01": {
+    "en": "TM01",
+    "ja": "わざマシン０１",
+    "id": 305
+  },
+  "tm02": {
+    "en": "TM02",
+    "ja": "わざマシン０２",
+    "id": 306
+  },
+  "tm03": {
+    "en": "TM03",
+    "ja": "わざマシン０３",
+    "id": 307
+  },
+  "tm04": {
+    "en": "TM04",
+    "ja": "わざマシン０４",
+    "id": 308
+  },
+  "tm05": {
+    "en": "TM05",
+    "ja": "わざマシン０５",
+    "id": 309
+  },
+  "tm06": {
+    "en": "TM06",
+    "ja": "わざマシン０６",
+    "id": 310
+  },
+  "tm07": {
+    "en": "TM07",
+    "ja": "わざマシン０７",
+    "id": 311
+  },
+  "tm08": {
+    "en": "TM08",
+    "ja": "わざマシン０８",
+    "id": 312
+  },
+  "tm09": {
+    "en": "TM09",
+    "ja": "わざマシン０９",
+    "id": 313
+  },
+  "tm10": {
+    "en": "TM10",
+    "ja": "わざマシン１０",
+    "id": 314
+  },
+  "tm11": {
+    "en": "TM11",
+    "ja": "わざマシン１１",
+    "id": 315
+  },
+  "tm12": {
+    "en": "TM12",
+    "ja": "わざマシン１２",
+    "id": 316
+  },
+  "tm13": {
+    "en": "TM13",
+    "ja": "わざマシン１３",
+    "id": 317
+  },
+  "tm14": {
+    "en": "TM14",
+    "ja": "わざマシン１４",
+    "id": 318
+  },
+  "tm15": {
+    "en": "TM15",
+    "ja": "わざマシン１５",
+    "id": 319
+  },
+  "tm16": {
+    "en": "TM16",
+    "ja": "わざマシン１６",
+    "id": 320
+  },
+  "tm17": {
+    "en": "TM17",
+    "ja": "わざマシン１７",
+    "id": 321
+  },
+  "tm18": {
+    "en": "TM18",
+    "ja": "わざマシン１８",
+    "id": 322
+  },
+  "tm19": {
+    "en": "TM19",
+    "ja": "わざマシン１９",
+    "id": 323
+  },
+  "tm20": {
+    "en": "TM20",
+    "ja": "わざマシン２０",
+    "id": 324
+  },
+  "tm21": {
+    "en": "TM21",
+    "ja": "わざマシン２１",
+    "id": 325
+  },
+  "tm22": {
+    "en": "TM22",
+    "ja": "わざマシン２２",
+    "id": 326
+  },
+  "tm23": {
+    "en": "TM23",
+    "ja": "わざマシン２３",
+    "id": 327
+  },
+  "tm24": {
+    "en": "TM24",
+    "ja": "わざマシン２４",
+    "id": 328
+  },
+  "tm25": {
+    "en": "TM25",
+    "ja": "わざマシン２５",
+    "id": 329
+  },
+  "tm26": {
+    "en": "TM26",
+    "ja": "わざマシン２６",
+    "id": 330
+  },
+  "tm27": {
+    "en": "TM27",
+    "ja": "わざマシン２７",
+    "id": 331
+  },
+  "tm28": {
+    "en": "TM28",
+    "ja": "わざマシン２８",
+    "id": 332
+  },
+  "tm29": {
+    "en": "TM29",
+    "ja": "わざマシン２９",
+    "id": 333
+  },
+  "tm30": {
+    "en": "TM30",
+    "ja": "わざマシン３０",
+    "id": 334
+  },
+  "tm31": {
+    "en": "TM31",
+    "ja": "わざマシン３１",
+    "id": 335
+  },
+  "tm32": {
+    "en": "TM32",
+    "ja": "わざマシン３２",
+    "id": 336
+  },
+  "tm33": {
+    "en": "TM33",
+    "ja": "わざマシン３３",
+    "id": 337
+  },
+  "tm34": {
+    "en": "TM34",
+    "ja": "わざマシン３４",
+    "id": 338
+  },
+  "tm35": {
+    "en": "TM35",
+    "ja": "わざマシン３５",
+    "id": 339
+  },
+  "tm36": {
+    "en": "TM36",
+    "ja": "わざマシン３６",
+    "id": 340
+  },
+  "tm37": {
+    "en": "TM37",
+    "ja": "わざマシン３７",
+    "id": 341
+  },
+  "tm38": {
+    "en": "TM38",
+    "ja": "わざマシン３８",
+    "id": 342
+  },
+  "tm39": {
+    "en": "TM39",
+    "ja": "わざマシン３９",
+    "id": 343
+  },
+  "tm40": {
+    "en": "TM40",
+    "ja": "わざマシン４０",
+    "id": 344
+  },
+  "tm41": {
+    "en": "TM41",
+    "ja": "わざマシン４１",
+    "id": 345
+  },
+  "tm42": {
+    "en": "TM42",
+    "ja": "わざマシン４２",
+    "id": 346
+  },
+  "tm43": {
+    "en": "TM43",
+    "ja": "わざマシン４３",
+    "id": 347
+  },
+  "tm44": {
+    "en": "TM44",
+    "ja": "わざマシン４４",
+    "id": 348
+  },
+  "tm45": {
+    "en": "TM45",
+    "ja": "わざマシン４５",
+    "id": 349
+  },
+  "tm46": {
+    "en": "TM46",
+    "ja": "わざマシン４６",
+    "id": 350
+  },
+  "tm47": {
+    "en": "TM47",
+    "ja": "わざマシン４７",
+    "id": 351
+  },
+  "tm48": {
+    "en": "TM48",
+    "ja": "わざマシン４８",
+    "id": 352
+  },
+  "tm49": {
+    "en": "TM49",
+    "ja": "わざマシン４９",
+    "id": 353
+  },
+  "tm50": {
+    "en": "TM50",
+    "ja": "わざマシン５０",
+    "id": 354
+  },
+  "tm51": {
+    "en": "TM51",
+    "ja": "わざマシン５１",
+    "id": 355
+  },
+  "tm52": {
+    "en": "TM52",
+    "ja": "わざマシン５２",
+    "id": 356
+  },
+  "tm53": {
+    "en": "TM53",
+    "ja": "わざマシン５３",
+    "id": 357
+  },
+  "tm54": {
+    "en": "TM54",
+    "ja": "わざマシン５４",
+    "id": 358
+  },
+  "tm55": {
+    "en": "TM55",
+    "ja": "わざマシン５５",
+    "id": 359
+  },
+  "tm56": {
+    "en": "TM56",
+    "ja": "わざマシン５６",
+    "id": 360
+  },
+  "tm57": {
+    "en": "TM57",
+    "ja": "わざマシン５７",
+    "id": 361
+  },
+  "tm58": {
+    "en": "TM58",
+    "ja": "わざマシン５８",
+    "id": 362
+  },
+  "tm59": {
+    "en": "TM59",
+    "ja": "わざマシン５９",
+    "id": 363
+  },
+  "tm60": {
+    "en": "TM60",
+    "ja": "わざマシン６０",
+    "id": 364
+  },
+  "tm61": {
+    "en": "TM61",
+    "ja": "わざマシン６１",
+    "id": 365
+  },
+  "tm62": {
+    "en": "TM62",
+    "ja": "わざマシン６２",
+    "id": 366
+  },
+  "tm63": {
+    "en": "TM63",
+    "ja": "わざマシン６３",
+    "id": 367
+  },
+  "tm64": {
+    "en": "TM64",
+    "ja": "わざマシン６４",
+    "id": 368
+  },
+  "tm65": {
+    "en": "TM65",
+    "ja": "わざマシン６５",
+    "id": 369
+  },
+  "tm66": {
+    "en": "TM66",
+    "ja": "わざマシン６６",
+    "id": 370
+  },
+  "tm67": {
+    "en": "TM67",
+    "ja": "わざマシン６７",
+    "id": 371
+  },
+  "tm68": {
+    "en": "TM68",
+    "ja": "わざマシン６８",
+    "id": 372
+  },
+  "tm69": {
+    "en": "TM69",
+    "ja": "わざマシン６９",
+    "id": 373
+  },
+  "tm70": {
+    "en": "TM70",
+    "ja": "わざマシン７０",
+    "id": 374
+  },
+  "tm71": {
+    "en": "TM71",
+    "ja": "わざマシン７１",
+    "id": 375
+  },
+  "tm72": {
+    "en": "TM72",
+    "ja": "わざマシン７２",
+    "id": 376
+  },
+  "tm73": {
+    "en": "TM73",
+    "ja": "わざマシン７３",
+    "id": 377
+  },
+  "tm74": {
+    "en": "TM74",
+    "ja": "わざマシン７４",
+    "id": 378
+  },
+  "tm75": {
+    "en": "TM75",
+    "ja": "わざマシン７５",
+    "id": 379
+  },
+  "tm76": {
+    "en": "TM76",
+    "ja": "わざマシン７６",
+    "id": 380
+  },
+  "tm77": {
+    "en": "TM77",
+    "ja": "わざマシン７７",
+    "id": 381
+  },
+  "tm78": {
+    "en": "TM78",
+    "ja": "わざマシン７８",
+    "id": 382
+  },
+  "tm79": {
+    "en": "TM79",
+    "ja": "わざマシン７９",
+    "id": 383
+  },
+  "tm80": {
+    "en": "TM80",
+    "ja": "わざマシン８０",
+    "id": 384
+  },
+  "tm81": {
+    "en": "TM81",
+    "ja": "わざマシン８１",
+    "id": 385
+  },
+  "tm82": {
+    "en": "TM82",
+    "ja": "わざマシン８２",
+    "id": 386
+  },
+  "tm83": {
+    "en": "TM83",
+    "ja": "わざマシン８３",
+    "id": 387
+  },
+  "tm84": {
+    "en": "TM84",
+    "ja": "わざマシン８４",
+    "id": 388
+  },
+  "tm85": {
+    "en": "TM85",
+    "ja": "わざマシン８５",
+    "id": 389
+  },
+  "tm86": {
+    "en": "TM86",
+    "ja": "わざマシン８６",
+    "id": 390
+  },
+  "tm87": {
+    "en": "TM87",
+    "ja": "わざマシン８７",
+    "id": 391
+  },
+  "tm88": {
+    "en": "TM88",
+    "ja": "わざマシン８８",
+    "id": 392
+  },
+  "tm89": {
+    "en": "TM89",
+    "ja": "わざマシン８９",
+    "id": 393
+  },
+  "tm90": {
+    "en": "TM90",
+    "ja": "わざマシン９０",
+    "id": 394
+  },
+  "tm91": {
+    "en": "TM91",
+    "ja": "わざマシン９１",
+    "id": 395
+  },
+  "tm92": {
+    "en": "TM92",
+    "ja": "わざマシン９２",
+    "id": 396
+  },
+  "hm01": {
+    "en": "HM01",
+    "ja": "ひでんマシン０１",
+    "id": 397
+  },
+  "hm02": {
+    "en": "HM02",
+    "ja": "ひでんマシン０２",
+    "id": 398
+  },
+  "hm03": {
+    "en": "HM03",
+    "ja": "ひでんマシン０３",
+    "id": 399
+  },
+  "hm04": {
+    "en": "HM04",
+    "ja": "ひでんマシン０４",
+    "id": 400
+  },
+  "hm05": {
+    "en": "HM05",
+    "ja": "ひでんマシン０５",
+    "id": 401
+  },
+  "hm06": {
+    "en": "HM06",
+    "ja": "ひでんマシン０６",
+    "id": 402
+  },
+  "hm07": {
+    "en": "HM07",
+    "ja": "ひでんマシン０７",
+    "id": 403
+  },
+  "hm08": {
+    "en": "HM08",
+    "ja": "ひでんマシン０８",
+    "id": 404
+  },
+  "explorer-kit": {
+    "en": "Explorer Kit",
+    "ja": "たんけんセット",
+    "id": 405
+  },
+  "loot-sack": {
+    "en": "Loot Sack",
+    "ja": "たからぶくろ",
+    "id": 406
+  },
+  "rule-book": {
+    "en": "Rule Book",
+    "ja": "ルールブック",
+    "id": 407
+  },
+  "poke-radar": {
+    "en": "Poké Radar",
+    "ja": "ポケトレ",
+    "id": 408
+  },
+  "point-card": {
+    "en": "Point Card",
+    "ja": "ポイントカード",
+    "id": 409
+  },
+  "journal": {
+    "en": "Journal",
+    "ja": "ぼうけんノート",
+    "id": 410
+  },
+  "seal-case": {
+    "en": "Seal Case",
+    "ja": "シールいれ",
+    "id": 411
+  },
+  "fashion-case": {
+    "en": "Fashion Case",
+    "ja": "アクセサリーいれ",
+    "id": 412
+  },
+  "seal-bag": {
+    "en": "Seal Bag",
+    "ja": "シールぶくろ",
+    "id": 413
+  },
+  "pal-pad": {
+    "en": "Pal Pad",
+    "ja": "ともだちてちょう",
+    "id": 414
+  },
+  "works-key": {
+    "en": "Works Key",
+    "ja": "はつでんしょキー",
+    "id": 415
+  },
+  "old-charm": {
+    "en": "Old Charm",
+    "ja": "こだいのおまもり",
+    "id": 416
+  },
+  "galactic-key": {
+    "en": "Galactic Key",
+    "ja": "ギンガだんのカギ",
+    "id": 417
+  },
+  "red-chain": {
+    "en": "Red Chain",
+    "ja": "あかいくさり",
+    "id": 418
+  },
+  "town-map": {
+    "en": "Town Map",
+    "ja": "タウンマップ",
+    "id": 419
+  },
+  "vs-seeker": {
+    "en": "Vs. Seeker",
+    "ja": "バトルサーチャー",
+    "id": 420
+  },
+  "coin-case": {
+    "en": "Coin Case",
+    "ja": "コインケース",
+    "id": 421
+  },
+  "old-rod": {
+    "en": "Old Rod",
+    "ja": "ボロのつりざお",
+    "id": 422
+  },
+  "good-rod": {
+    "en": "Good Rod",
+    "ja": "いいつりざお",
+    "id": 423
+  },
+  "super-rod": {
+    "en": "Super Rod",
+    "ja": "すごいつりざお",
+    "id": 424
+  },
+  "sprayduck": {
+    "en": "Sprayduck",
+    "ja": "コダックじょうろ",
+    "id": 425
+  },
+  "poffin-case": {
+    "en": "Poffin Case",
+    "ja": "ポフィンケース",
+    "id": 426
+  },
+  "bicycle": {
+    "en": "Bicycle",
+    "ja": "じてんしゃ",
+    "id": 427
+  },
+  "suite-key": {
+    "en": "Suite Key",
+    "ja": "ルームキー",
+    "id": 428
+  },
+  "oaks-letter": {
+    "en": "Oak’s Letter",
+    "ja": "オーキドのてがみ",
+    "id": 429
+  },
+  "lunar-wing": {
+    "en": "Lunar Wing",
+    "ja": "みかづきのはね",
+    "id": 430
+  },
+  "member-card": {
+    "en": "Member Card",
+    "ja": "メンバーズカード",
+    "id": 431
+  },
+  "azure-flute": {
+    "en": "Azure Flute",
+    "ja": "てんかいのふえ",
+    "id": 432
+  },
+  "ss-ticket": {
+    "en": "S.S. Ticket",
+    "ja": "ふねのチケット",
+    "id": 433
+  },
+  "contest-pass": {
+    "en": "Contest Pass",
+    "ja": "コンテストパス",
+    "id": 434
+  },
+  "magma-stone": {
+    "en": "Magma Stone",
+    "ja": "かざんのおきいし",
+    "id": 435
+  },
+  "parcel": {
+    "en": "Parcel",
+    "ja": "おとどけもの",
+    "id": 436
+  },
+  "coupon-1": {
+    "en": "Coupon 1",
+    "ja": "ひきかえけん１",
+    "id": 437
+  },
+  "coupon-2": {
+    "en": "Coupon 2",
+    "ja": "ひきかえけん２",
+    "id": 438
+  },
+  "coupon-3": {
+    "en": "Coupon 3",
+    "ja": "ひきかえけん３",
+    "id": 439
+  },
+  "storage-key": {
+    "en": "Storage Key",
+    "ja": "そうこのカギ",
+    "id": 440
+  },
+  "secret-potion": {
+    "en": "Secret Potion",
+    "ja": "ひでんのくすり",
+    "id": 441
+  },
+  "griseous-orb": {
+    "en": "Griseous Orb",
+    "ja": "はっきんだま",
+    "id": 442
+  },
+  "vs-recorder": {
+    "en": "Vs. Recorder",
+    "ja": "バトルレコーダー",
+    "id": 443
+  },
+  "gracidea": {
+    "en": "Gracidea",
+    "ja": "グラシデアのはな",
+    "id": 444
+  },
+  "secret-key": {
+    "en": "Secret Key",
+    "ja": "ひみつのカギ",
+    "id": 445
+  },
+  "apricorn-box": {
+    "en": "Apricorn Box",
+    "ja": "ぼんぐりケース",
+    "id": 446
+  },
+  "berry-pots": {
+    "en": "Berry Pots",
+    "ja": "きのみプランター",
+    "id": 447
+  },
+  "squirt-bottle": {
+    "en": "Squirt Bottle",
+    "ja": "ゼニガメじょうろ",
+    "id": 448
+  },
+  "lure-ball": {
+    "en": "Lure Ball",
+    "ja": "ルアーボール",
+    "id": 449
+  },
+  "level-ball": {
+    "en": "Level Ball",
+    "ja": "レベルボール",
+    "id": 450
+  },
+  "moon-ball": {
+    "en": "Moon Ball",
+    "ja": "ムーンボール",
+    "id": 451
+  },
+  "heavy-ball": {
+    "en": "Heavy Ball",
+    "ja": "ヘビーボール",
+    "id": 452
+  },
+  "fast-ball": {
+    "en": "Fast Ball",
+    "ja": "スピードボール",
+    "id": 453
+  },
+  "friend-ball": {
+    "en": "Friend Ball",
+    "ja": "フレンドボール",
+    "id": 454
+  },
+  "love-ball": {
+    "en": "Love Ball",
+    "ja": "ラブラブボール",
+    "id": 455
+  },
+  "park-ball": {
+    "en": "Park Ball",
+    "ja": "パークボール",
+    "id": 456
+  },
+  "sport-ball": {
+    "en": "Sport Ball",
+    "ja": "コンペボール",
+    "id": 457
+  },
+  "red-apricorn": {
+    "en": "Red Apricorn",
+    "ja": "あかぼんぐり",
+    "id": 458
+  },
+  "blue-apricorn": {
+    "en": "Blue Apricorn",
+    "ja": "あおぼんぐり",
+    "id": 459
+  },
+  "yellow-apricorn": {
+    "en": "Yellow Apricorn",
+    "ja": "きぼんぐり",
+    "id": 460
+  },
+  "green-apricorn": {
+    "en": "Green Apricorn",
+    "ja": "みどぼんぐり",
+    "id": 461
+  },
+  "pink-apricorn": {
+    "en": "Pink Apricorn",
+    "ja": "ももぼんぐり",
+    "id": 462
+  },
+  "white-apricorn": {
+    "en": "White Apricorn",
+    "ja": "しろぼんぐり",
+    "id": 463
+  },
+  "black-apricorn": {
+    "en": "Black Apricorn",
+    "ja": "くろぼんぐり",
+    "id": 464
+  },
+  "dowsing-machine": {
+    "en": "Dowsing Machine",
+    "ja": "ダウジングマシン",
+    "id": 465
+  },
+  "rage-candy-bar": {
+    "en": "Rage Candy Bar",
+    "ja": "いかりまんじゅう",
+    "id": 466
+  },
+  "red-orb": {
+    "en": "Red Orb",
+    "ja": "べにいろのたま",
+    "id": 467
+  },
+  "blue-orb": {
+    "en": "Blue Orb",
+    "ja": "あいいろのたま",
+    "id": 468
+  },
+  "jade-orb": {
+    "en": "Jade Orb",
+    "ja": "もえぎいろのたま",
+    "id": 469
+  },
+  "enigma-stone": {
+    "en": "Enigma Stone",
+    "ja": "なぞのすいしょう",
+    "id": 470
+  },
+  "unown-report": {
+    "en": "Unown Report",
+    "ja": "アンノーンノート",
+    "id": 471
+  },
+  "blue-card": {
+    "en": "Blue Card",
+    "ja": "ブルーカード",
+    "id": 472
+  },
+  "slowpoke-tail": {
+    "en": "Slowpoke Tail",
+    "ja": "おいしいシッポ",
+    "id": 473
+  },
+  "clear-bell": {
+    "en": "Clear Bell",
+    "ja": "とうめいなスズ",
+    "id": 474
+  },
+  "card-key": {
+    "en": "Card Key",
+    "ja": "カードキー",
+    "id": 475
+  },
+  "basement-key": {
+    "en": "Basement Key",
+    "ja": "ちかのかぎ",
+    "id": 476
+  },
+  "red-scale": {
+    "en": "Red Scale",
+    "ja": "あかいウロコ",
+    "id": 477
+  },
+  "lost-item": {
+    "en": "Lost Item",
+    "ja": "おとしもの",
+    "id": 478
+  },
+  "pass": {
+    "en": "Pass",
+    "ja": "リニアパス",
+    "id": 479
+  },
+  "machine-part": {
+    "en": "Machine Part",
+    "ja": "きかいのぶひん",
+    "id": 480
+  },
+  "silver-wing": {
+    "en": "Silver Wing",
+    "ja": "ぎんいろのはね",
+    "id": 481
+  },
+  "rainbow-wing": {
+    "en": "Rainbow Wing",
+    "ja": "にじいろのはね",
+    "id": 482
+  },
+  "mystery-egg": {
+    "en": "Mystery Egg",
+    "ja": "ふしぎなタマゴ",
+    "id": 483
+  },
+  "gb-sounds": {
+    "en": "GB Sounds",
+    "ja": "ＧＢプレイヤー",
+    "id": 484
+  },
+  "tidal-bell": {
+    "en": "Tidal Bell",
+    "ja": "うみなりのスズ",
+    "id": 485
+  },
+  "data-card-01": {
+    "en": "Data Card 01",
+    "ja": "データカード０１",
+    "id": 486
+  },
+  "data-card-02": {
+    "en": "Data Card 02",
+    "ja": "データカード０２",
+    "id": 487
+  },
+  "data-card-03": {
+    "en": "Data Card 03",
+    "ja": "データカード０３",
+    "id": 488
+  },
+  "data-card-04": {
+    "en": "Data Card 04",
+    "ja": "データカード０４",
+    "id": 489
+  },
+  "data-card-05": {
+    "en": "Data Card 05",
+    "ja": "データカード０５",
+    "id": 490
+  },
+  "data-card-06": {
+    "en": "Data Card 06",
+    "ja": "データカード０６",
+    "id": 491
+  },
+  "data-card-07": {
+    "en": "Data Card 07",
+    "ja": "データカード０７",
+    "id": 492
+  },
+  "data-card-08": {
+    "en": "Data Card 08",
+    "ja": "データカード０８",
+    "id": 493
+  },
+  "data-card-09": {
+    "en": "Data Card 09",
+    "ja": "データカード０９",
+    "id": 494
+  },
+  "data-card-10": {
+    "en": "Data Card 10",
+    "ja": "データカード１０",
+    "id": 495
+  },
+  "data-card-11": {
+    "en": "Data Card 11",
+    "ja": "データカード１１",
+    "id": 496
+  },
+  "data-card-12": {
+    "en": "Data Card 12",
+    "ja": "データカード１２",
+    "id": 497
+  },
+  "data-card-13": {
+    "en": "Data Card 13",
+    "ja": "データカード１３",
+    "id": 498
+  },
+  "data-card-14": {
+    "en": "Data Card 14",
+    "ja": "データカード１４",
+    "id": 499
+  },
+  "data-card-15": {
+    "en": "Data Card 15",
+    "ja": "データカード１５",
+    "id": 500
+  },
+  "data-card-16": {
+    "en": "Data Card 16",
+    "ja": "データカード１６",
+    "id": 501
+  },
+  "data-card-17": {
+    "en": "Data Card 17",
+    "ja": "データカード１７",
+    "id": 502
+  },
+  "data-card-18": {
+    "en": "Data Card 18",
+    "ja": "データカード１８",
+    "id": 503
+  },
+  "data-card-19": {
+    "en": "Data Card 19",
+    "ja": "データカード１９",
+    "id": 504
+  },
+  "data-card-20": {
+    "en": "Data Card 20",
+    "ja": "データカード２０",
+    "id": 505
+  },
+  "data-card-21": {
+    "en": "Data Card 21",
+    "ja": "データカード２１",
+    "id": 506
+  },
+  "data-card-22": {
+    "en": "Data Card 22",
+    "ja": "データカード２２",
+    "id": 507
+  },
+  "data-card-23": {
+    "en": "Data Card 23",
+    "ja": "データカード２３",
+    "id": 508
+  },
+  "data-card-24": {
+    "en": "Data Card 24",
+    "ja": "データカード２４",
+    "id": 509
+  },
+  "data-card-25": {
+    "en": "Data Card 25",
+    "ja": "データカード２５",
+    "id": 510
+  },
+  "data-card-26": {
+    "en": "Data Card 26",
+    "ja": "データカード２６",
+    "id": 511
+  },
+  "data-card-27": {
+    "en": "Data Card 27",
+    "ja": "データカード２７",
+    "id": 512
+  },
+  "lock-capsule": {
+    "en": "Lock Capsule",
+    "ja": "ロックカプセル",
+    "id": 513
+  },
+  "photo-album": {
+    "en": "Photo Album",
+    "ja": "フォトアルバム",
+    "id": 514
+  },
+  "orange-mail": {
+    "en": "Orange Mail",
+    "ja": "オレンジメール",
+    "id": 515
+  },
+  "harbor-mail": {
+    "en": "Harbor Mail",
+    "ja": "ハーバーメール",
+    "id": 516
+  },
+  "glitter-mail": {
+    "en": "Glitter Mail",
+    "ja": "キラキラメール",
+    "id": 517
+  },
+  "mech-mail": {
+    "en": "Mech Mail",
+    "ja": "メカニカルメール",
+    "id": 518
+  },
+  "wood-mail": {
+    "en": "Wood Mail",
+    "ja": "ウッディメール",
+    "id": 519
+  },
+  "wave-mail": {
+    "en": "Wave Mail",
+    "ja": "クロスメール",
+    "id": 520
+  },
+  "bead-mail": {
+    "en": "Bead Mail",
+    "ja": "トレジャーメール",
+    "id": 521
+  },
+  "shadow-mail": {
+    "en": "Shadow Mail",
+    "ja": "シャドーメール",
+    "id": 522
+  },
+  "tropic-mail": {
+    "en": "Tropic Mail",
+    "ja": "トロピカルメール",
+    "id": 523
+  },
+  "dream-mail": {
+    "en": "Dream Mail",
+    "ja": "ドリームメール",
+    "id": 524
+  },
+  "fab-mail": {
+    "en": "Fab Mail",
+    "ja": "ミラクルメール",
+    "id": 525
+  },
+  "retro-mail": {
+    "en": "Retro Mail",
+    "ja": "レトロメール",
+    "id": 526
+  },
+  "mach-bike": {
+    "en": "Mach Bike",
+    "ja": "マッハじてんしゃ",
+    "id": 527
+  },
+  "acro-bike": {
+    "en": "Acro Bike",
+    "ja": "ダートじてんしゃ",
+    "id": 528
+  },
+  "wailmer-pail": {
+    "en": "Wailmer Pail",
+    "ja": "ホエルコじょうろ",
+    "id": 529
+  },
+  "devon-goods": {
+    "en": "Devon Goods",
+    "ja": "デボンのにもつ",
+    "id": 530
+  },
+  "soot-sack": {
+    "en": "Soot Sack",
+    "ja": "はいぶくろ",
+    "id": 531
+  },
+  "pokeblock-case": {
+    "en": "Pokéblock Case",
+    "ja": "ポロックケース",
+    "id": 532
+  },
+  "letter": {
+    "en": "Letter",
+    "ja": "ダイゴへのてがみ",
+    "id": 533
+  },
+  "eon-ticket": {
+    "en": "Eon Ticket",
+    "ja": "むげんのチケット",
+    "id": 534
+  },
+  "scanner": {
+    "en": "Scanner",
+    "ja": "たんちき",
+    "id": 535
+  },
+  "go-goggles": {
+    "en": "Go-Goggles",
+    "ja": "ゴーゴーゴーグル",
+    "id": 536
+  },
+  "meteorite": {
+    "en": "Meteorite",
+    "ja": "いんせき",
+    "id": 537
+  },
+  "rm-1-key": {
+    "en": "Rm. 1 Key",
+    "ja": "１ごうしつのカギ",
+    "id": 538
+  },
+  "rm-2-key": {
+    "en": "Rm. 2 Key",
+    "ja": "２ごうしつのカギ",
+    "id": 539
+  },
+  "rm-4-key": {
+    "en": "Rm. 4 Key",
+    "ja": "４ごうしつのカギ",
+    "id": 540
+  },
+  "rm-6-key": {
+    "en": "Rm. 6 Key",
+    "ja": "６ごうしつのカギ",
+    "id": 541
+  },
+  "devon-scope": {
+    "en": "Devon Scope",
+    "ja": "デボンスコープ",
+    "id": 542
+  },
+  "oaks-parcel": {
+    "en": "Oak’s Parcel",
+    "ja": "おとどけもの",
+    "id": 543
+  },
+  "poke-flute": {
+    "en": "Poké Flute",
+    "ja": "ポケモンのふえ",
+    "id": 544
+  },
+  "bike-voucher": {
+    "en": "Bike Voucher",
+    "ja": "ひきかえけん",
+    "id": 545
+  },
+  "gold-teeth": {
+    "en": "Gold Teeth",
+    "ja": "きんのいれば",
+    "id": 546
+  },
+  "lift-key": {
+    "en": "Lift Key",
+    "ja": "エレベータのカギ",
+    "id": 547
+  },
+  "silph-scope": {
+    "en": "Silph Scope",
+    "ja": "シルフスコープ",
+    "id": 548
+  },
+  "fame-checker": {
+    "en": "Fame Checker",
+    "ja": "ボイスチェッカー",
+    "id": 549
+  },
+  "tm-case": {
+    "en": "TM Case",
+    "ja": "わざマシンケース",
+    "id": 550
+  },
+  "berry-pouch": {
+    "en": "Berry Pouch",
+    "ja": "きのみぶくろ",
+    "id": 551
+  },
+  "teachy-tv": {
+    "en": "Teachy TV",
+    "ja": "おしえテレビ",
+    "id": 552
+  },
+  "tri-pass": {
+    "en": "Tri-Pass",
+    "ja": "トライパス",
+    "id": 553
+  },
+  "rainbow-pass": {
+    "en": "Rainbow Pass",
+    "ja": "レインボーパス",
+    "id": 554
+  },
+  "tea": {
+    "en": "Tea",
+    "ja": "おちゃ",
+    "id": 555
+  },
+  "mysticticket": {
+    "en": "MysticTicket",
+    "ja": "しんぴのチケット",
+    "id": 556
+  },
+  "auroraticket": {
+    "en": "AuroraTicket",
+    "ja": "オーロラチケット",
+    "id": 557
+  },
+  "powder-jar": {
+    "en": "Powder Jar",
+    "ja": "こないれ",
+    "id": 558
+  },
+  "ruby": {
+    "en": "Ruby",
+    "ja": "ルビー",
+    "id": 559
+  },
+  "sapphire": {
+    "en": "Sapphire",
+    "ja": "サファイア",
+    "id": 560
+  },
+  "magma-emblem": {
+    "en": "Magma Emblem",
+    "ja": "マグマのしるし",
+    "id": 561
+  },
+  "old-sea-map": {
+    "en": "Old Sea Map",
+    "ja": "ふるびたかいず",
+    "id": 562
+  },
+  "douse-drive": {
+    "en": "Douse Drive",
+    "ja": "アクアカセット",
+    "id": 563
+  },
+  "shock-drive": {
+    "en": "Shock Drive",
+    "ja": "イナズマカセット",
+    "id": 564
+  },
+  "burn-drive": {
+    "en": "Burn Drive",
+    "ja": "ブレイズカセット",
+    "id": 565
+  },
+  "chill-drive": {
+    "en": "Chill Drive",
+    "ja": "フリーズカセット",
+    "id": 566
+  },
+  "sweet-heart": {
+    "en": "Sweet Heart",
+    "ja": "ハートスイーツ",
+    "id": 567
+  },
+  "greet-mail": {
+    "en": "Greet Mail",
+    "ja": "はじめてメール",
+    "id": 568
+  },
+  "favored-mail": {
+    "en": "Favored Mail",
+    "ja": "だいすきメール",
+    "id": 569
+  },
+  "rsvp-mail": {
+    "en": "RSVP Mail",
+    "ja": "おさそいメール",
+    "id": 570
+  },
+  "thanks-mail": {
+    "en": "Thanks Mail",
+    "ja": "かんしゃメール",
+    "id": 571
+  },
+  "inquiry-mail": {
+    "en": "Inquiry Mail",
+    "ja": "しつもんメール",
+    "id": 572
+  },
+  "like-mail": {
+    "en": "Like Mail",
+    "ja": "おすすめメール",
+    "id": 573
+  },
+  "reply-mail": {
+    "en": "Reply Mail",
+    "ja": "おかえしメール",
+    "id": 574
+  },
+  "bridge-mail-s": {
+    "en": "Bridge Mail S",
+    "ja": "ブリッジメールＳ",
+    "id": 575
+  },
+  "bridge-mail-d": {
+    "en": "Bridge Mail D",
+    "ja": "ブリッジメールＨ",
+    "id": 576
+  },
+  "bridge-mail-t": {
+    "en": "Bridge Mail T",
+    "ja": "ブリッジメールＣ",
+    "id": 577
+  },
+  "bridge-mail-v": {
+    "en": "Bridge Mail V",
+    "ja": "ブリッジメールＶ",
+    "id": 578
+  },
+  "bridge-mail-m": {
+    "en": "Bridge Mail M",
+    "ja": "ブリッジメールＷ",
+    "id": 579
+  },
+  "prism-scale": {
+    "en": "Prism Scale",
+    "ja": "きれいなウロコ",
+    "id": 580
+  },
+  "eviolite": {
+    "en": "Eviolite",
+    "ja": "しんかのきせき",
+    "id": 581
+  },
+  "float-stone": {
+    "en": "Float Stone",
+    "ja": "かるいし",
+    "id": 582
   },
   "rocky-helmet": {
     "en": "Rocky Helmet",
@@ -316,20 +2926,470 @@
     "ja": "レッドカード",
     "id": 585
   },
+  "ring-target": {
+    "en": "Ring Target",
+    "ja": "ねらいのまと",
+    "id": 586
+  },
+  "binding-band": {
+    "en": "Binding Band",
+    "ja": "しめつけバンド",
+    "id": 587
+  },
+  "absorb-bulb": {
+    "en": "Absorb Bulb",
+    "ja": "きゅうこん",
+    "id": 588
+  },
+  "cell-battery": {
+    "en": "Cell Battery",
+    "ja": "じゅうでんち",
+    "id": 589
+  },
   "eject-button": {
     "en": "Eject Button",
     "ja": "だっしゅつボタン",
     "id": 590
+  },
+  "fire-gem": {
+    "en": "Fire Gem",
+    "ja": "ほのおのジュエル",
+    "id": 591
+  },
+  "water-gem": {
+    "en": "Water Gem",
+    "ja": "みずのジュエル",
+    "id": 592
+  },
+  "electric-gem": {
+    "en": "Electric Gem",
+    "ja": "でんきのジュエル",
+    "id": 593
+  },
+  "grass-gem": {
+    "en": "Grass Gem",
+    "ja": "くさのジュエル",
+    "id": 594
+  },
+  "ice-gem": {
+    "en": "Ice Gem",
+    "ja": "こおりのジュエル",
+    "id": 595
+  },
+  "fighting-gem": {
+    "en": "Fighting Gem",
+    "ja": "かくとうジュエル",
+    "id": 596
+  },
+  "poison-gem": {
+    "en": "Poison Gem",
+    "ja": "どくのジュエル",
+    "id": 597
+  },
+  "ground-gem": {
+    "en": "Ground Gem",
+    "ja": "じめんのジュエル",
+    "id": 598
   },
   "flying-gem": {
     "en": "Flying Gem",
     "ja": "ひこうのジュエル",
     "id": 599
   },
+  "psychic-gem": {
+    "en": "Psychic Gem",
+    "ja": "エスパージュエル",
+    "id": 600
+  },
+  "bug-gem": {
+    "en": "Bug Gem",
+    "ja": "むしのジュエル",
+    "id": 601
+  },
+  "rock-gem": {
+    "en": "Rock Gem",
+    "ja": "いわのジュエル",
+    "id": 602
+  },
+  "ghost-gem": {
+    "en": "Ghost Gem",
+    "ja": "ゴーストジュエル",
+    "id": 603
+  },
+  "dark-gem": {
+    "en": "Dark Gem",
+    "ja": "あくのジュエル",
+    "id": 604
+  },
+  "steel-gem": {
+    "en": "Steel Gem",
+    "ja": "はがねのジュエル",
+    "id": 605
+  },
+  "health-wing": {
+    "en": "Health Feather",
+    "ja": "たいりょくのハネ",
+    "id": 606
+  },
+  "muscle-wing": {
+    "en": "Muscle Feather",
+    "ja": "きんりょくのハネ",
+    "id": 607
+  },
+  "resist-wing": {
+    "en": "Resist Feather",
+    "ja": "ていこうのハネ",
+    "id": 608
+  },
+  "genius-wing": {
+    "en": "Genius Feather",
+    "ja": "ちりょくのハネ",
+    "id": 609
+  },
+  "clever-wing": {
+    "en": "Clever Feather",
+    "ja": "せいしんのハネ",
+    "id": 610
+  },
+  "swift-wing": {
+    "en": "Swift Feather",
+    "ja": "しゅんぱつのハネ",
+    "id": 611
+  },
+  "pretty-wing": {
+    "en": "Pretty Feather",
+    "ja": "きれいなハネ",
+    "id": 612
+  },
+  "cover-fossil": {
+    "en": "Cover Fossil",
+    "ja": "ふたのカセキ",
+    "id": 613
+  },
+  "plume-fossil": {
+    "en": "Plume Fossil",
+    "ja": "はねのカセキ",
+    "id": 614
+  },
+  "liberty-pass": {
+    "en": "Liberty Pass",
+    "ja": "リバティチケット",
+    "id": 615
+  },
+  "pass-orb": {
+    "en": "Pass Orb",
+    "ja": "デルダマ",
+    "id": 616
+  },
+  "dream-ball": {
+    "en": "Dream Ball",
+    "ja": "ドリームボール",
+    "id": 617
+  },
+  "poke-toy": {
+    "en": "Poké Toy",
+    "ja": "ポケじゃらし",
+    "id": 618
+  },
+  "prop-case": {
+    "en": "Prop Case",
+    "ja": "グッズケース",
+    "id": 619
+  },
+  "dragon-skull": {
+    "en": "Dragon Skull",
+    "ja": "ドラゴンのホネ",
+    "id": 620
+  },
+  "balm-mushroom": {
+    "en": "Balm Mushroom",
+    "ja": "かおるキノコ",
+    "id": 621
+  },
+  "big-nugget": {
+    "en": "Big Nugget",
+    "ja": "でかいきんのたま",
+    "id": 622
+  },
+  "pearl-string": {
+    "en": "Pearl String",
+    "ja": "おだんごしんじゅ",
+    "id": 623
+  },
+  "comet-shard": {
+    "en": "Comet Shard",
+    "ja": "すいせいのかけら",
+    "id": 624
+  },
+  "relic-copper": {
+    "en": "Relic Copper",
+    "ja": "こだいのどうか",
+    "id": 625
+  },
+  "relic-silver": {
+    "en": "Relic Silver",
+    "ja": "こだいのぎんか",
+    "id": 626
+  },
+  "relic-gold": {
+    "en": "Relic Gold",
+    "ja": "こだいのきんか",
+    "id": 627
+  },
+  "relic-vase": {
+    "en": "Relic Vase",
+    "ja": "こだいのツボ",
+    "id": 628
+  },
+  "relic-band": {
+    "en": "Relic Band",
+    "ja": "こだいのうでわ",
+    "id": 629
+  },
+  "relic-statue": {
+    "en": "Relic Statue",
+    "ja": "こだいのせきぞう",
+    "id": 630
+  },
+  "relic-crown": {
+    "en": "Relic Crown",
+    "ja": "こだいのおうかん",
+    "id": 631
+  },
+  "casteliacone": {
+    "en": "Casteliacone",
+    "ja": "ヒウンアイス",
+    "id": 632
+  },
+  "dire-hit-2": {
+    "en": "Dire Hit 2",
+    "ja": "クリティカット２",
+    "id": 633
+  },
+  "x-speed-2": {
+    "en": "X Speed 2",
+    "ja": "スピーダー２",
+    "id": 634
+  },
+  "x-sp-atk-2": {
+    "en": "X Sp. Atk 2",
+    "ja": "ＳＰアップ２",
+    "id": 635
+  },
+  "x-sp-def-2": {
+    "en": "X Sp. Def 2",
+    "ja": "ＳＰガード２",
+    "id": 636
+  },
+  "x-defense-2": {
+    "en": "X Defense 2",
+    "ja": "ディフェンダー２",
+    "id": 637
+  },
+  "x-attack-2": {
+    "en": "X Attack 2",
+    "ja": "プラスパワー２",
+    "id": 638
+  },
+  "x-accuracy-2": {
+    "en": "X Accuracy 2",
+    "ja": "ヨクアタール２",
+    "id": 639
+  },
+  "x-speed-3": {
+    "en": "X Speed 3",
+    "ja": "スピーダー３",
+    "id": 640
+  },
+  "x-sp-atk-3": {
+    "en": "X Sp. Atk 3",
+    "ja": "ＳＰアップ３",
+    "id": 641
+  },
+  "x-sp-def-3": {
+    "en": "X Sp. Def 3",
+    "ja": "ＳＰガード３",
+    "id": 642
+  },
+  "x-defense-3": {
+    "en": "X Defense 3",
+    "ja": "ディフェンダー３",
+    "id": 643
+  },
+  "x-attack-3": {
+    "en": "X Attack 3",
+    "ja": "プラスパワー３",
+    "id": 644
+  },
+  "x-accuracy-3": {
+    "en": "X Accuracy 3",
+    "ja": "ヨクアタール３",
+    "id": 645
+  },
+  "x-speed-6": {
+    "en": "X Speed 6",
+    "ja": "スピーダー６",
+    "id": 646
+  },
+  "x-sp-atk-6": {
+    "en": "X Sp. Atk 6",
+    "ja": "ＳＰアップ６",
+    "id": 647
+  },
+  "x-sp-def-6": {
+    "en": "X Sp. Def 6",
+    "ja": "ＳＰガード６",
+    "id": 648
+  },
+  "x-defense-6": {
+    "en": "X Defense 6",
+    "ja": "ディフェンダー６",
+    "id": 649
+  },
+  "x-attack-6": {
+    "en": "X Attack 6",
+    "ja": "プラスパワー６",
+    "id": 650
+  },
+  "x-accuracy-6": {
+    "en": "X Accuracy 6",
+    "ja": "ヨクアタール６",
+    "id": 651
+  },
+  "ability-urge": {
+    "en": "Ability Urge",
+    "ja": "スキルコール",
+    "id": 652
+  },
+  "item-drop": {
+    "en": "Item Drop",
+    "ja": "アイテムドロップ",
+    "id": 653
+  },
+  "item-urge": {
+    "en": "Item Urge",
+    "ja": "アイテムコール",
+    "id": 654
+  },
+  "reset-urge": {
+    "en": "Reset Urge",
+    "ja": "フラットコール",
+    "id": 655
+  },
+  "dire-hit-3": {
+    "en": "Dire Hit 3",
+    "ja": "クリティカット３",
+    "id": 656
+  },
+  "light-stone": {
+    "en": "Light Stone",
+    "ja": "ライトストーン",
+    "id": 657
+  },
+  "dark-stone": {
+    "en": "Dark Stone",
+    "ja": "ダークストーン",
+    "id": 658
+  },
+  "tm93": {
+    "en": "TM93",
+    "ja": "わざマシン９３",
+    "id": 659
+  },
+  "tm94": {
+    "en": "TM94",
+    "ja": "わざマシン９４",
+    "id": 660
+  },
+  "tm95": {
+    "en": "TM95",
+    "ja": "わざマシン９５",
+    "id": 661
+  },
+  "xtransceiver": {
+    "en": "Xtransceiver",
+    "ja": "ライブキャスター",
+    "id": 662
+  },
+  "god-stone": {
+    "en": "god stone",
+    "ja": "ゴッドストーン",
+    "id": 663
+  },
+  "gram-1": {
+    "en": "Gram 1",
+    "ja": "はいたつぶつ１",
+    "id": 664
+  },
+  "gram-2": {
+    "en": "Gram 2",
+    "ja": "はいたつぶつ２",
+    "id": 665
+  },
+  "gram-3": {
+    "en": "Gram 3",
+    "ja": "はいたつぶつ３",
+    "id": 666
+  },
+  "dragon-gem": {
+    "en": "Dragon Gem",
+    "ja": "ドラゴンジュエル",
+    "id": 668
+  },
   "normal-gem": {
     "en": "Normal Gem",
     "ja": "ノーマルジュエル",
     "id": 669
+  },
+  "medal-box": {
+    "en": "Medal Box",
+    "ja": "メダルボックス",
+    "id": 670
+  },
+  "dna-splicers": {
+    "en": "DNA Splicers",
+    "ja": "いでんしのくさび",
+    "id": 671
+  },
+  "permit": {
+    "en": "Permit",
+    "ja": "きょかしょう",
+    "id": 673
+  },
+  "oval-charm": {
+    "en": "Oval Charm",
+    "ja": "まるいおまもり",
+    "id": 674
+  },
+  "shiny-charm": {
+    "en": "Shiny Charm",
+    "ja": "ひかるおまもり",
+    "id": 675
+  },
+  "plasma-card": {
+    "en": "Plasma Card",
+    "ja": "プラズマカード",
+    "id": 676
+  },
+  "grubby-hanky": {
+    "en": "Grubby Hanky",
+    "ja": "よごれたハンカチ",
+    "id": 677
+  },
+  "colress-machine": {
+    "en": "Colress Machine",
+    "ja": "アクロママシーン",
+    "id": 678
+  },
+  "dropped-item": {
+    "en": "Dropped Item",
+    "ja": "わすれもの",
+    "id": 679
+  },
+  "reveal-glass": {
+    "en": "Reveal Glass",
+    "ja": "うつしかがみ",
+    "id": 681
   },
   "weakness-policy": {
     "en": "Weakness Policy",
@@ -341,10 +3401,75 @@
     "ja": "とつげきチョッキ",
     "id": 683
   },
+  "pixie-plate": {
+    "en": "Pixie Plate",
+    "ja": "せいれいプレート",
+    "id": 684
+  },
+  "ability-capsule": {
+    "en": "Ability Capsule",
+    "ja": "とくせいカプセル",
+    "id": 685
+  },
+  "whipped-dream": {
+    "en": "Whipped Dream",
+    "ja": "ホイップポップ",
+    "id": 686
+  },
+  "sachet": {
+    "en": "Sachet",
+    "ja": "においぶくろ",
+    "id": 687
+  },
+  "luminous-moss": {
+    "en": "Luminous Moss",
+    "ja": "ひかりごけ",
+    "id": 688
+  },
+  "snowball": {
+    "en": "Snowball",
+    "ja": "ゆきだま",
+    "id": 689
+  },
+  "safety-goggles": {
+    "en": "Safety Goggles",
+    "ja": "ぼうじんゴーグル",
+    "id": 690
+  },
+  "rich-mulch": {
+    "en": "Rich Mulch",
+    "ja": "たわわこやし",
+    "id": 691
+  },
+  "surprise-mulch": {
+    "en": "Surprise Mulch",
+    "ja": "びっくりこやし",
+    "id": 692
+  },
+  "boost-mulch": {
+    "en": "Boost Mulch",
+    "ja": "ぐんぐんこやし",
+    "id": 693
+  },
+  "amaze-mulch": {
+    "en": "Amaze Mulch",
+    "ja": "とんでもこやし",
+    "id": 694
+  },
+  "gengarite": {
+    "en": "Gengarite",
+    "ja": "ゲンガナイト",
+    "id": 695
+  },
   "gardevoirite": {
     "en": "Gardevoirite",
     "ja": "サーナイトナイト",
     "id": 696
+  },
+  "ampharosite": {
+    "en": "Ampharosite",
+    "ja": "デンリュウナイト",
+    "id": 697
   },
   "venusaurite": {
     "en": "Venusaurite",
@@ -361,6 +3486,21 @@
     "ja": "カメックスナイト",
     "id": 700
   },
+  "mewtwonite-x": {
+    "en": "Mewtwonite X",
+    "ja": "ミュウツナイトＸ",
+    "id": 701
+  },
+  "mewtwonite-y": {
+    "en": "Mewtwonite Y",
+    "ja": "ミュウツナイトＹ",
+    "id": 702
+  },
+  "blazikenite": {
+    "en": "Blazikenite",
+    "ja": "バシャーモナイト",
+    "id": 703
+  },
   "medichamite": {
     "en": "Medichamite",
     "ja": "チャーレムナイト",
@@ -371,10 +3511,30 @@
     "ja": "ヘルガナイト",
     "id": 705
   },
+  "aggronite": {
+    "en": "Aggronite",
+    "ja": "ボスゴドラナイト",
+    "id": 706
+  },
+  "banettite": {
+    "en": "Banettite",
+    "ja": "ジュペッタナイト",
+    "id": 707
+  },
   "tyranitarite": {
     "en": "Tyranitarite",
     "ja": "バンギラスナイト",
     "id": 708
+  },
+  "scizorite": {
+    "en": "Scizorite",
+    "ja": "ハッサムナイト",
+    "id": 709
+  },
+  "pinsirite": {
+    "en": "Pinsirite",
+    "ja": "カイロスナイト",
+    "id": 710
   },
   "aerodactylite": {
     "en": "Aerodactylite",
@@ -385,6 +3545,16 @@
     "en": "Lucarionite",
     "ja": "ルカリオナイト",
     "id": 712
+  },
+  "abomasite": {
+    "en": "Abomasite",
+    "ja": "ユキノオナイト",
+    "id": 713
+  },
+  "kangaskhanite": {
+    "en": "Kangaskhanite",
+    "ja": "ガルーラナイト",
+    "id": 714
   },
   "gyaradosite": {
     "en": "Gyaradosite",
@@ -406,25 +3576,320 @@
     "ja": "フーディナイト",
     "id": 718
   },
+  "heracronite": {
+    "en": "Heracronite",
+    "ja": "ヘラクロスナイト",
+    "id": 719
+  },
+  "mawilite": {
+    "en": "Mawilite",
+    "ja": "クチートナイト",
+    "id": 720
+  },
+  "manectite": {
+    "en": "Manectite",
+    "ja": "ライボルトナイト",
+    "id": 721
+  },
   "garchompite": {
     "en": "Garchompite",
     "ja": "ガブリアスナイト",
     "id": 722
+  },
+  "roseli-berry": {
+    "en": "Roseli Berry",
+    "ja": "ロゼルのみ",
+    "id": 723
   },
   "kee-berry": {
     "en": "Kee Berry",
     "ja": "アッキのみ",
     "id": 724
   },
+  "maranga-berry": {
+    "en": "Maranga Berry",
+    "ja": "タラプのみ",
+    "id": 725
+  },
+  "discount-coupon": {
+    "en": "Discount Coupon",
+    "ja": "バーゲンチケット",
+    "id": 726
+  },
+  "strange-souvenir": {
+    "en": "Strange Souvenir",
+    "ja": "ふしぎなおきもの",
+    "id": 727
+  },
+  "lumiose-galette": {
+    "en": "Lumiose Galette",
+    "ja": "ミアレガレット",
+    "id": 728
+  },
+  "jaw-fossil": {
+    "en": "Jaw Fossil",
+    "ja": "アゴのカセキ",
+    "id": 729
+  },
+  "sail-fossil": {
+    "en": "Sail Fossil",
+    "ja": "ヒレのカセキ",
+    "id": 730
+  },
+  "fairy-gem": {
+    "en": "Fairy Gem",
+    "ja": "ようせいジュエル",
+    "id": 731
+  },
+  "adventure-rules": {
+    "en": "Adventure Guide",
+    "ja": "たんけんこころえ",
+    "id": 732
+  },
+  "elevator-key": {
+    "en": "Elevator Key",
+    "ja": "エレベータのキー",
+    "id": 733
+  },
+  "holo-caster": {
+    "en": "Holo Caster",
+    "ja": "ホロキャスター",
+    "id": 734
+  },
+  "honor-of-kalos": {
+    "en": "Honor of Kalos",
+    "ja": "カロスエンブレム",
+    "id": 735
+  },
+  "intriguing-stone": {
+    "en": "Intriguing Stone",
+    "ja": "すごそうないし",
+    "id": 736
+  },
+  "lens-case": {
+    "en": "Lens Case",
+    "ja": "レンズケース",
+    "id": 737
+  },
+  "looker-ticket": {
+    "en": "Looker Ticket",
+    "ja": "ハンサムチケット",
+    "id": 738
+  },
+  "mega-ring": {
+    "en": "Mega Ring",
+    "ja": "メガリング",
+    "id": 739
+  },
+  "power-plant-pass": {
+    "en": "Power Plant Pass",
+    "ja": "はつでんしょパス",
+    "id": 740
+  },
+  "profs-letter": {
+    "en": "Prof’s Letter",
+    "ja": "はかせのてがみ",
+    "id": 741
+  },
+  "roller-skates": {
+    "en": "Roller Skates",
+    "ja": "ローラースケート",
+    "id": 742
+  },
+  "sprinklotad": {
+    "en": "Sprinklotad",
+    "ja": "ハスボーじょうろ",
+    "id": 743
+  },
+  "tmv-pass": {
+    "en": "TMV Pass",
+    "ja": "ＴＭＶパス",
+    "id": 744
+  },
+  "tm96": {
+    "en": "TM96",
+    "ja": "わざマシン９６",
+    "id": 745
+  },
+  "tm97": {
+    "en": "TM97",
+    "ja": "わざマシン９７",
+    "id": 746
+  },
+  "tm98": {
+    "en": "TM98",
+    "ja": "わざマシン９８",
+    "id": 747
+  },
+  "tm99": {
+    "en": "TM99",
+    "ja": "わざマシン９９",
+    "id": 748
+  },
+  "tm100": {
+    "en": "TM100",
+    "ja": "わざマシン１００",
+    "id": 749
+  },
+  "latiasite": {
+    "en": "Latiasite",
+    "ja": "ラティアスナイト",
+    "id": 760
+  },
+  "latiosite": {
+    "en": "Latiosite",
+    "ja": "ラティオスナイト",
+    "id": 761
+  },
+  "common-stone": {
+    "en": "Common Stone",
+    "ja": "ありふれたいし",
+    "id": 762
+  },
+  "makeup-bag": {
+    "en": "Makeup Bag",
+    "ja": "コスメポーチ",
+    "id": 763
+  },
+  "travel-trunk": {
+    "en": "Travel Trunk",
+    "ja": "いしょうトランク",
+    "id": 764
+  },
+  "shalour-sable": {
+    "en": "Shalour Sable",
+    "ja": "シャラサブレ",
+    "id": 765
+  },
+  "mega-charm": {
+    "en": "Mega Charm",
+    "ja": "メガチャーム",
+    "id": 768
+  },
+  "mega-glove": {
+    "en": "Mega Glove",
+    "ja": "メガグローブ",
+    "id": 769
+  },
+  "devon-parts": {
+    "en": "Devon Parts",
+    "ja": "デボンのにもつ",
+    "id": 770
+  },
+  "pokeblock-kit": {
+    "en": "Pokéblock Kit",
+    "ja": "ポロックキット",
+    "id": 772
+  },
+  "key-to-room-1": {
+    "en": "Key to Room 1",
+    "ja": "１ごうしつのカギ",
+    "id": 773
+  },
+  "key-to-room-2": {
+    "en": "Key to Room 2",
+    "ja": "２ごうしつのカギ",
+    "id": 774
+  },
+  "key-to-room-4": {
+    "en": "Key to Room 4",
+    "ja": "４ごうしつのカギ",
+    "id": 775
+  },
+  "key-to-room-6": {
+    "en": "Key to Room 6",
+    "ja": "６ごうしつのカギ",
+    "id": 776
+  },
+  "devon-scuba-gear": {
+    "en": "Devon Scuba Gear",
+    "ja": "デボンボンベ",
+    "id": 779
+  },
+  "contest-costume--jacket": {
+    "en": "Contest Costume",
+    "ja": "ライブスーツ",
+    "id": 780
+  },
+  "magma-suit": {
+    "en": "Magma Suit",
+    "ja": "マグマスーツ",
+    "id": 782
+  },
+  "aqua-suit": {
+    "en": "Aqua Suit",
+    "ja": "アクアスーツ",
+    "id": 783
+  },
+  "pair-of-tickets": {
+    "en": "Pair of Tickets",
+    "ja": "ペアチケット",
+    "id": 784
+  },
+  "mega-bracelet": {
+    "en": "Mega Bracelet",
+    "ja": "メガバングル",
+    "id": 785
+  },
+  "mega-pendant": {
+    "en": "Mega Pendant",
+    "ja": "メガペンダント",
+    "id": 786
+  },
+  "mega-glasses": {
+    "en": "Mega Glasses",
+    "ja": "メガメガネ",
+    "id": 787
+  },
+  "mega-anchor": {
+    "en": "Mega Anchor",
+    "ja": "メガイカリ",
+    "id": 788
+  },
+  "mega-stickpin": {
+    "en": "Mega Stickpin",
+    "ja": "メガラペルピン",
+    "id": 789
+  },
+  "mega-tiara": {
+    "en": "Mega Tiara",
+    "ja": "メガティアラ",
+    "id": 790
+  },
+  "mega-anklet": {
+    "en": "Mega Anklet",
+    "ja": "メガアンクレット",
+    "id": 791
+  },
+  "swampertite": {
+    "en": "Swampertite",
+    "ja": "ラグラージナイト",
+    "id": 793
+  },
+  "sceptilite": {
+    "en": "Sceptilite",
+    "ja": "ジュカインナイト",
+    "id": 794
+  },
   "sablenite": {
     "en": "Sablenite",
     "ja": "ヤミラミナイト",
     "id": 795
   },
+  "altarianite": {
+    "en": "Altarianite",
+    "ja": "チルタリスナイト",
+    "id": 796
+  },
   "galladite": {
     "en": "Galladite",
     "ja": "エルレイドナイト",
     "id": 797
+  },
+  "audinite": {
+    "en": "Audinite",
+    "ja": "タブンネナイト",
+    "id": 798
   },
   "metagrossite": {
     "en": "Metagrossite",
@@ -436,6 +3901,16 @@
     "ja": "サメハダナイト",
     "id": 800
   },
+  "slowbronite": {
+    "en": "Slowbronite",
+    "ja": "ヤドランナイト",
+    "id": 801
+  },
+  "steelixite": {
+    "en": "Steelixite",
+    "ja": "ハガネールナイト",
+    "id": 802
+  },
   "pidgeotite": {
     "en": "Pidgeotite",
     "ja": "ピジョットナイト",
@@ -446,10 +3921,55 @@
     "ja": "オニゴーリナイト",
     "id": 804
   },
+  "diancite": {
+    "en": "Diancite",
+    "ja": "ディアンシナイト",
+    "id": 805
+  },
+  "prison-bottle": {
+    "en": "Prison Bottle",
+    "ja": "いましめのツボ",
+    "id": 806
+  },
+  "mega-cuff": {
+    "en": "Mega Cuff",
+    "ja": "メガブレス",
+    "id": 807
+  },
+  "cameruptite": {
+    "en": "Cameruptite",
+    "ja": "バクーダナイト",
+    "id": 808
+  },
+  "lopunnite": {
+    "en": "Lopunnite",
+    "ja": "ミミロップナイト",
+    "id": 809
+  },
   "salamencite": {
     "en": "Salamencite",
     "ja": "ボーマンダナイト",
     "id": 810
+  },
+  "beedrillite": {
+    "en": "Beedrillite",
+    "ja": "スピアナイト",
+    "id": 811
+  },
+  "key-stone": {
+    "en": "Key Stone",
+    "ja": "キーストーン",
+    "id": 814
+  },
+  "meteorite-shard": {
+    "en": "Meteorite Shard",
+    "ja": "いんせきのかけら",
+    "id": 815
+  },
+  "eon-flute": {
+    "en": "Eon Flute",
+    "ja": "むげんのふえ",
+    "id": 816
   },
   "normalium-z--held": {
     "en": "Normalium Z",
@@ -466,6 +3986,11 @@
     "ja": "ミズＺ",
     "id": 819
   },
+  "electrium-z--held": {
+    "en": "Electrium Z",
+    "ja": "デンキＺ",
+    "id": 820
+  },
   "grassium-z--held": {
     "en": "Grassium Z",
     "ja": "クサＺ",
@@ -480,6 +4005,11 @@
     "en": "Fightinium Z",
     "ja": "カクトウＺ",
     "id": 823
+  },
+  "poisonium-z--held": {
+    "en": "Poisonium Z",
+    "ja": "ドクＺ",
+    "id": 824
   },
   "groundium-z--held": {
     "en": "Groundium Z",
@@ -496,6 +4026,11 @@
     "ja": "エスパーＺ",
     "id": 827
   },
+  "buginium-z--held": {
+    "en": "Buginium Z",
+    "ja": "ムシＺ",
+    "id": 828
+  },
   "rockium-z--held": {
     "en": "Rockium Z",
     "ja": "イワＺ",
@@ -506,6 +4041,11 @@
     "ja": "ゴーストＺ",
     "id": 830
   },
+  "dragonium-z--held": {
+    "en": "Dragonium Z",
+    "ja": "ドラゴンＺ",
+    "id": 831
+  },
   "darkinium-z--held": {
     "en": "Darkinium Z",
     "ja": "アクＺ",
@@ -515,6 +4055,31 @@
     "en": "Steelium Z",
     "ja": "ハガネＺ",
     "id": 833
+  },
+  "fairium-z--held": {
+    "en": "Fairium Z",
+    "ja": "フェアリーＺ",
+    "id": 834
+  },
+  "pikanium-z--held": {
+    "en": "Pikanium Z",
+    "ja": "ピカチュウＺ",
+    "id": 835
+  },
+  "bottle-cap": {
+    "en": "Bottle Cap",
+    "ja": "ぎんのおうかん",
+    "id": 836
+  },
+  "gold-bottle-cap": {
+    "en": "Gold Bottle Cap",
+    "ja": "きんのおうかん",
+    "id": 837
+  },
+  "z-ring": {
+    "en": "Z-Ring",
+    "ja": "Ｚリング",
+    "id": 838
   },
   "decidium-z--held": {
     "en": "Decidium Z",
@@ -531,10 +4096,6430 @@
     "ja": "アシレーヌＺ",
     "id": 841
   },
+  "tapunium-z--held": {
+    "en": "Tapunium Z",
+    "ja": "カプＺ",
+    "id": 842
+  },
+  "marshadium-z--held": {
+    "en": "Marshadium Z",
+    "ja": "マーシャドーＺ",
+    "id": 843
+  },
+  "aloraichium-z--held": {
+    "en": "Aloraichium Z",
+    "ja": "アロライＺ",
+    "id": 844
+  },
+  "snorlium-z--held": {
+    "en": "Snorlium Z",
+    "ja": "カビゴンＺ",
+    "id": 845
+  },
+  "eevium-z--held": {
+    "en": "Eevium Z",
+    "ja": "イーブイＺ",
+    "id": 846
+  },
+  "mewnium-z--held": {
+    "en": "Mewnium Z",
+    "ja": "ミュウＺ",
+    "id": 847
+  },
+  "pikashunium-z--held": {
+    "en": "Pikashunium Z",
+    "ja": "サトピカＺ",
+    "id": 877
+  },
+  "forage-bag": {
+    "en": "Forage Bag",
+    "ja": "ざいりょうぶくろ",
+    "id": 878
+  },
+  "fishing-rod": {
+    "en": "Fishing Rod",
+    "ja": "つりざお",
+    "id": 879
+  },
+  "professors-mask": {
+    "en": "Professor’s Mask",
+    "ja": "はかせのふくめん",
+    "id": 880
+  },
+  "festival-ticket": {
+    "en": "Festival Ticket",
+    "ja": "フェスチケット",
+    "id": 881
+  },
+  "sparkling-stone": {
+    "en": "Sparkling Stone",
+    "ja": "かがやくいし",
+    "id": 882
+  },
+  "adrenaline-orb": {
+    "en": "Adrenaline Orb",
+    "ja": "ビビリだま",
+    "id": 883
+  },
+  "zygarde-cube": {
+    "en": "Zygarde Cube",
+    "ja": "ジガルデキューブ",
+    "id": 884
+  },
+  "ice-stone": {
+    "en": "Ice Stone",
+    "ja": "こおりのいし",
+    "id": 885
+  },
+  "ride-pager": {
+    "en": "Ride Pager",
+    "ja": "ライドギア",
+    "id": 886
+  },
+  "beast-ball": {
+    "en": "Beast Ball",
+    "ja": "ウルトラボール",
+    "id": 887
+  },
+  "big-malasada": {
+    "en": "Big Malasada",
+    "ja": "おおきいマラサダ",
+    "id": 888
+  },
+  "red-nectar": {
+    "en": "Red Nectar",
+    "ja": "くれないのミツ",
+    "id": 889
+  },
+  "yellow-nectar": {
+    "en": "Yellow Nectar",
+    "ja": "やまぶきのミツ",
+    "id": 890
+  },
+  "pink-nectar": {
+    "en": "Pink Nectar",
+    "ja": "うすもものミツ",
+    "id": 891
+  },
+  "purple-nectar": {
+    "en": "Purple Nectar",
+    "ja": "むらさきのミツ",
+    "id": 892
+  },
+  "sun-flute": {
+    "en": "Sun Flute",
+    "ja": "たいようのふえ",
+    "id": 893
+  },
+  "moon-flute": {
+    "en": "Moon Flute",
+    "ja": "つきのふえ",
+    "id": 894
+  },
+  "enigmatic-card": {
+    "en": "Enigmatic Card",
+    "ja": "あやしいカード",
+    "id": 895
+  },
+  "terrain-extender": {
+    "en": "Terrain Extender",
+    "ja": "グランドコート",
+    "id": 896
+  },
+  "protective-pads": {
+    "en": "Protective Pads",
+    "ja": "ぼうごパット",
+    "id": 897
+  },
+  "electric-seed": {
+    "en": "Electric Seed",
+    "ja": "エレキシード",
+    "id": 898
+  },
+  "psychic-seed": {
+    "en": "Psychic Seed",
+    "ja": "サイコシード",
+    "id": 899
+  },
+  "misty-seed": {
+    "en": "Misty Seed",
+    "ja": "ミストシード",
+    "id": 900
+  },
+  "grassy-seed": {
+    "en": "Grassy Seed",
+    "ja": "グラスシード",
+    "id": 901
+  },
+  "fighting-memory": {
+    "en": "Fighting Memory",
+    "ja": "ファイトメモリ",
+    "id": 902
+  },
+  "flying-memory": {
+    "en": "Flying Memory",
+    "ja": "フライングメモリ",
+    "id": 903
+  },
+  "poison-memory": {
+    "en": "Poison Memory",
+    "ja": "ポイズンメモリ",
+    "id": 904
+  },
+  "ground-memory": {
+    "en": "Ground Memory",
+    "ja": "グラウンドメモリ",
+    "id": 905
+  },
+  "rock-memory": {
+    "en": "Rock Memory",
+    "ja": "ロックメモリ",
+    "id": 906
+  },
+  "bug-memory": {
+    "en": "Bug Memory",
+    "ja": "バグメモリ",
+    "id": 907
+  },
+  "ghost-memory": {
+    "en": "Ghost Memory",
+    "ja": "ゴーストメモリ",
+    "id": 908
+  },
+  "steel-memory": {
+    "en": "Steel Memory",
+    "ja": "スチールメモリ",
+    "id": 909
+  },
+  "fire-memory": {
+    "en": "Fire Memory",
+    "ja": "ファイヤーメモリ",
+    "id": 910
+  },
+  "water-memory": {
+    "en": "Water Memory",
+    "ja": "ウオーターメモリ",
+    "id": 911
+  },
+  "grass-memory": {
+    "en": "Grass Memory",
+    "ja": "グラスメモリ",
+    "id": 912
+  },
+  "electric-memory": {
+    "en": "Electric Memory",
+    "ja": "エレクトロメモリ",
+    "id": 913
+  },
+  "psychic-memory": {
+    "en": "Psychic Memory",
+    "ja": "サイキックメモリ",
+    "id": 914
+  },
+  "ice-memory": {
+    "en": "Ice Memory",
+    "ja": "アイスメモリ",
+    "id": 915
+  },
+  "dragon-memory": {
+    "en": "Dragon Memory",
+    "ja": "ドラゴンメモリ",
+    "id": 916
+  },
+  "dark-memory": {
+    "en": "Dark Memory",
+    "ja": "ダークメモリ",
+    "id": 917
+  },
+  "fairy-memory": {
+    "en": "Fairy Memory",
+    "ja": "フェアリーメモリ",
+    "id": 918
+  },
+  "bike--green": {
+    "en": "Bike",
+    "ja": "じてんしゃ",
+    "id": 919
+  },
+  "storage-key--galactic-warehouse": {
+    "en": "Storage Key",
+    "ja": "そうこのカギ",
+    "id": 920
+  },
+  "basement-key--goldenrod": {
+    "en": "Basement Key",
+    "ja": "ちかのかぎ",
+    "id": 921
+  },
+  "xtransceiver--red": {
+    "en": "Xtransceiver",
+    "ja": "ライブキャスター",
+    "id": 922
+  },
+  "xtransceiver--yellow": {
+    "en": "Xtransceiver",
+    "ja": "ライブキャスター",
+    "id": 923
+  },
+  "dna-splicers--merge": {
+    "en": "DNA Splicers",
+    "ja": "いでんしのくさび",
+    "id": 924
+  },
+  "dna-splicers--split": {
+    "en": "DNA Splicers",
+    "ja": "いでんしのくさび",
+    "id": 925
+  },
+  "dropped-item--red": {
+    "en": "Dropped Item",
+    "ja": "わすれもの",
+    "id": 926
+  },
+  "dropped-item--yellow": {
+    "en": "Dropped Item",
+    "ja": "わすれもの",
+    "id": 927
+  },
+  "holo-caster--green": {
+    "en": "Holo Caster",
+    "ja": "ホロキャスター",
+    "id": 928
+  },
+  "bike--yellow": {
+    "en": "Bike",
+    "ja": "じてんしゃ",
+    "id": 929
+  },
+  "holo-caster--red": {
+    "en": "Holo Caster",
+    "ja": "ホロキャスター",
+    "id": 930
+  },
+  "basement-key--new-mauville": {
+    "en": "Basement Key",
+    "ja": "ちかのカギ",
+    "id": 931
+  },
+  "storage-key--sea-mauville": {
+    "en": "Storage Key",
+    "ja": "そうこのカギ",
+    "id": 932
+  },
+  "ss-ticket--hoenn": {
+    "en": "S.S. Ticket",
+    "ja": "ふねのチケット",
+    "id": 933
+  },
+  "contest-costume--dress": {
+    "en": "Contest Costume",
+    "ja": "ライブドレス",
+    "id": 934
+  },
+  "meteorite--2": {
+    "en": "Meteorite",
+    "ja": "いんせき",
+    "id": 935
+  },
+  "meteorite--3": {
+    "en": "Meteorite",
+    "ja": "いんせき",
+    "id": 936
+  },
+  "meteorite--4": {
+    "en": "Meteorite",
+    "ja": "いんせき",
+    "id": 937
+  },
+  "normalium-z--bag": {
+    "en": "Normalium Z",
+    "ja": "ノーマルＺ",
+    "id": 938
+  },
+  "firium-z--bag": {
+    "en": "Firium Z",
+    "ja": "ホノオＺ",
+    "id": 939
+  },
+  "waterium-z--bag": {
+    "en": "Waterium Z",
+    "ja": "ミズＺ",
+    "id": 940
+  },
+  "electrium-z--bag": {
+    "en": "Electrium Z",
+    "ja": "デンキＺ",
+    "id": 941
+  },
+  "grassium-z--bag": {
+    "en": "Grassium Z",
+    "ja": "クサＺ",
+    "id": 942
+  },
+  "icium-z--bag": {
+    "en": "Icium Z",
+    "ja": "コオリＺ",
+    "id": 943
+  },
+  "fightinium-z--bag": {
+    "en": "Fightinium Z",
+    "ja": "カクトウＺ",
+    "id": 944
+  },
+  "poisonium-z--bag": {
+    "en": "Poisonium Z",
+    "ja": "ドクＺ",
+    "id": 945
+  },
+  "groundium-z--bag": {
+    "en": "Groundium Z",
+    "ja": "ジメンＺ",
+    "id": 946
+  },
+  "flyinium-z--bag": {
+    "en": "Flyinium Z",
+    "ja": "ヒコウＺ",
+    "id": 947
+  },
+  "psychium-z--bag": {
+    "en": "Psychium Z",
+    "ja": "エスパーＺ",
+    "id": 948
+  },
+  "buginium-z--bag": {
+    "en": "Buginium Z",
+    "ja": "ムシＺ",
+    "id": 949
+  },
+  "rockium-z--bag": {
+    "en": "Rockium Z",
+    "ja": "イワＺ",
+    "id": 950
+  },
+  "ghostium-z--bag": {
+    "en": "Ghostium Z",
+    "ja": "ゴーストＺ",
+    "id": 951
+  },
+  "dragonium-z--bag": {
+    "en": "Dragonium Z",
+    "ja": "ドラゴンＺ",
+    "id": 952
+  },
+  "darkinium-z--bag": {
+    "en": "Darkinium Z",
+    "ja": "アクＺ",
+    "id": 953
+  },
+  "steelium-z--bag": {
+    "en": "Steelium Z",
+    "ja": "ハガネＺ",
+    "id": 954
+  },
+  "fairium-z--bag": {
+    "en": "Fairium Z",
+    "ja": "フェアリーＺ",
+    "id": 955
+  },
+  "pikanium-z--bag": {
+    "en": "Pikanium Z",
+    "ja": "ピカチュウＺ",
+    "id": 956
+  },
+  "decidium-z--bag": {
+    "en": "Decidium Z",
+    "ja": "ジュナイパーＺ",
+    "id": 957
+  },
+  "incinium-z--bag": {
+    "en": "Incinium Z",
+    "ja": "ガオガエンＺ",
+    "id": 958
+  },
+  "primarium-z--bag": {
+    "en": "Primarium Z",
+    "ja": "アシレーヌＺ",
+    "id": 959
+  },
+  "tapunium-z--bag": {
+    "en": "Tapunium Z",
+    "ja": "カプＺ",
+    "id": 960
+  },
+  "marshadium-z--bag": {
+    "en": "Marshadium Z",
+    "ja": "マーシャドーＺ",
+    "id": 961
+  },
+  "aloraichium-z--bag": {
+    "en": "Aloraichium Z",
+    "ja": "アロライＺ",
+    "id": 962
+  },
+  "snorlium-z--bag": {
+    "en": "Snorlium Z",
+    "ja": "カビゴンＺ",
+    "id": 963
+  },
+  "eevium-z--bag": {
+    "en": "Eevium Z",
+    "ja": "イーブイＺ",
+    "id": 964
+  },
+  "mewnium-z--bag": {
+    "en": "Mewnium Z",
+    "ja": "ミュウＺ",
+    "id": 965
+  },
+  "pikashunium-z--bag": {
+    "en": "Pikashunium Z",
+    "ja": "サトピカＺ",
+    "id": 966
+  },
+  "solganium-z--held": {
+    "en": "Solganium Z",
+    "ja": "ソルガレオＺ",
+    "id": 967
+  },
+  "lunalium-z--held": {
+    "en": "Lunalium Z",
+    "ja": "ルナアーラＺ",
+    "id": 968
+  },
+  "ultranecrozium-z--held": {
+    "en": "Ultranecrozium Z",
+    "ja": "ウルトラネクロＺ",
+    "id": 969
+  },
+  "mimikium-z--held": {
+    "en": "Mimikium Z",
+    "ja": "ミミッキュＺ",
+    "id": 970
+  },
+  "lycanium-z--held": {
+    "en": "Lycanium Z",
+    "ja": "ルガルガンＺ",
+    "id": 971
+  },
+  "kommonium-z--held": {
+    "en": "Kommonium Z",
+    "ja": "ジャラランガＺ",
+    "id": 972
+  },
+  "solganium-z--bag": {
+    "en": "Solganium Z",
+    "ja": "ソルガレオＺ",
+    "id": 973
+  },
+  "lunalium-z--bag": {
+    "en": "Lunalium Z",
+    "ja": "ルナアーラＺ",
+    "id": 974
+  },
+  "ultranecrozium-z--bag": {
+    "en": "Ultranecrozium Z",
+    "ja": "ウルトラネクロＺ",
+    "id": 975
+  },
+  "mimikium-z--bag": {
+    "en": "Mimikium Z",
+    "ja": "ミミッキュＺ",
+    "id": 976
+  },
+  "lycanium-z--bag": {
+    "en": "Lycanium Z",
+    "ja": "ルガルガンＺ",
+    "id": 977
+  },
+  "kommonium-z--bag": {
+    "en": "Kommonium Z",
+    "ja": "ジャラランガＺ",
+    "id": 978
+  },
+  "z-power-ring": {
+    "en": "Z-Power Ring",
+    "ja": "Ｚパワーリング",
+    "id": 979
+  },
+  "pink-petal": {
+    "en": "Pink Petal",
+    "ja": "ももいろはなびら",
+    "id": 980
+  },
+  "orange-petal": {
+    "en": "Orange Petal",
+    "ja": "だいだいはなびら",
+    "id": 981
+  },
+  "blue-petal": {
+    "en": "Blue Petal",
+    "ja": "あおのはなびら",
+    "id": 982
+  },
+  "red-petal": {
+    "en": "Red Petal",
+    "ja": "あかのはなびら",
+    "id": 983
+  },
+  "green-petal": {
+    "en": "Green Petal",
+    "ja": "みどりのはなびら",
+    "id": 984
+  },
+  "yellow-petal": {
+    "en": "Yellow Petal",
+    "ja": "きいろのはなびら",
+    "id": 985
+  },
+  "purple-petal": {
+    "en": "Purple Petal",
+    "ja": "むらさきはなびら",
+    "id": 986
+  },
+  "rainbow-flower": {
+    "en": "Rainbow Flower",
+    "ja": "にじいろのはな",
+    "id": 987
+  },
+  "surge-badge": {
+    "en": "Surge Badge",
+    "ja": "だいだいバッジ",
+    "id": 988
+  },
+  "n-solarizer--merge": {
+    "en": "N-Solarizer",
+    "ja": "ネクロプラスソル",
+    "id": 989
+  },
+  "n-lunarizer--merge": {
+    "en": "N-Lunarizer",
+    "ja": "ネクロプラスルナ",
+    "id": 990
+  },
+  "n-solarizer--split": {
+    "en": "N-Solarizer",
+    "ja": "ネクロプラスソル",
+    "id": 991
+  },
+  "n-lunarizer--split": {
+    "en": "N-Lunarizer",
+    "ja": "ネクロプラスルナ",
+    "id": 992
+  },
+  "ilimas-normalium-z": {
+    "en": "Ilima Normalium Z",
+    "ja": "イリマノーマルＺ",
+    "id": 993
+  },
+  "left-poke-ball": {
+    "en": "Left Poké Ball",
+    "ja": "のこされたボール",
+    "id": 994
+  },
+  "roto-hatch": {
+    "en": "Roto Hatch",
+    "ja": "タマゴふかポン",
+    "id": 995
+  },
+  "roto-bargain": {
+    "en": "Roto Bargain",
+    "ja": "やすうりポン",
+    "id": 996
+  },
+  "roto-prize-money": {
+    "en": "Roto Prize Money",
+    "ja": "おこづかいポン",
+    "id": 997
+  },
+  "roto-exp-points": {
+    "en": "Roto Exp. Points",
+    "ja": "けいけんポン",
+    "id": 998
+  },
+  "roto-friendship": {
+    "en": "Roto Friendship",
+    "ja": "なつきポン",
+    "id": 999
+  },
+  "roto-encounter": {
+    "en": "Roto Encounter",
+    "ja": "みっけポン",
+    "id": 1000
+  },
+  "roto-stealth": {
+    "en": "Roto Stealth",
+    "ja": "かくれポン",
+    "id": 1001
+  },
+  "roto-hp-restore": {
+    "en": "Roto HP Restore",
+    "ja": "ＨＰかいふくポン",
+    "id": 1002
+  },
+  "roto-pp-restore": {
+    "en": "Roto PP Restore",
+    "ja": "ＰＰかいふくポン",
+    "id": 1003
+  },
+  "roto-boost": {
+    "en": "Roto Boost",
+    "ja": "おうえんポン",
+    "id": 1004
+  },
+  "roto-catch": {
+    "en": "Roto Catch",
+    "ja": "つかまえポン",
+    "id": 1005
+  },
+  "autograph": {
+    "en": "Autograph",
+    "ja": "マチスのサイン",
+    "id": 1006
+  },
+  "pokemon-box": {
+    "en": "Pokémon Box Link",
+    "ja": "ポケモンボックス",
+    "id": 1007
+  },
+  "medicine-pocket": {
+    "en": "Medicine Pocket",
+    "ja": "かいふくポケット",
+    "id": 1008
+  },
+  "candy-jar": {
+    "en": "Candy Jar",
+    "ja": "アメボトル",
+    "id": 1009
+  },
+  "power-up-pocket": {
+    "en": "Power-Up Pocket",
+    "ja": "きょうかポケット",
+    "id": 1010
+  },
+  "clothing-trunk": {
+    "en": "Clothing Trunk",
+    "ja": "おきがえトランク",
+    "id": 1011
+  },
+  "catching-pocket": {
+    "en": "Catching Pocket",
+    "ja": "ほかくポケット",
+    "id": 1012
+  },
+  "battle-pocket": {
+    "en": "Battle Pocket",
+    "ja": "バトルポケット",
+    "id": 1013
+  },
+  "silver-razz-berry": {
+    "en": "Silver Razz Berry",
+    "ja": "ぎんのズリのみ",
+    "id": 1014
+  },
+  "golden-razz-berry": {
+    "en": "Golden Razz Berry",
+    "ja": "きんのズリのみ",
+    "id": 1015
+  },
+  "silver-nanab-berry": {
+    "en": "Silver Nanab Berry",
+    "ja": "ぎんのナナのみ",
+    "id": 1016
+  },
+  "golden-nanab-berry": {
+    "en": "Golden Nanab Berry",
+    "ja": "きんのナナのみ",
+    "id": 1017
+  },
+  "silver-pinap-berry": {
+    "en": "Silver Pinap Berry",
+    "ja": "ぎんのパイルのみ",
+    "id": 1018
+  },
+  "golden-pinap-berry": {
+    "en": "Golden Pinap Berry",
+    "ja": "きんのパイルのみ",
+    "id": 1019
+  },
+  "secret-key--letsgo": {
+    "en": "Secret Key",
+    "ja": "ひみつのカギ",
+    "id": 1020
+  },
+  "ss-ticket--letsgo": {
+    "en": "S.S. Ticket",
+    "ja": "ふねのチケット",
+    "id": 1021
+  },
+  "parcel--letsgo": {
+    "en": "Parcel",
+    "ja": "おとどけもの",
+    "id": 1022
+  },
+  "card-key--letsgo": {
+    "en": "Card Key",
+    "ja": "カードキー",
+    "id": 1023
+  },
+  "stretchy-spring": {
+    "en": "Stretchy Spring",
+    "ja": "のびたバネ",
+    "id": 1024
+  },
+  "chalky-stone": {
+    "en": "Chalky Stone",
+    "ja": "チョークいし",
+    "id": 1025
+  },
+  "marble": {
+    "en": "Marble",
+    "ja": "ビーだま",
+    "id": 1026
+  },
+  "lone-earring": {
+    "en": "Lone Earring",
+    "ja": "かたっぽピアス",
+    "id": 1027
+  },
+  "beach-glass": {
+    "en": "Beach Glass",
+    "ja": "うみべのガラス",
+    "id": 1028
+  },
+  "gold-leaf": {
+    "en": "Gold Leaf",
+    "ja": "きんのはっぱ",
+    "id": 1029
+  },
+  "silver-leaf": {
+    "en": "Silver Leaf",
+    "ja": "ぎんのはっぱ",
+    "id": 1030
+  },
+  "polished-mud-ball": {
+    "en": "Polished Mud Ball",
+    "ja": "ピカピカだんご",
+    "id": 1031
+  },
+  "tropical-shell": {
+    "en": "Tropical Shell",
+    "ja": "なんごくかいがら",
+    "id": 1032
+  },
+  "leaf-letter--pikachu": {
+    "en": "Leaf Letter",
+    "ja": "このはのおてがみ",
+    "id": 1033
+  },
+  "leaf-letter--eevee": {
+    "en": "Leaf Letter",
+    "ja": "このはのおてがみ",
+    "id": 1034
+  },
+  "small-bouquet": {
+    "en": "Small Bouquet",
+    "ja": "ちいさなはなたば",
+    "id": 1035
+  },
+  "lure": {
+    "en": "Lure",
+    "ja": "むしよせコロン",
+    "id": 1036
+  },
+  "super-lure": {
+    "en": "Super Lure",
+    "ja": "シルバーコロン",
+    "id": 1037
+  },
+  "max-lure": {
+    "en": "Max Lure",
+    "ja": "ゴールドコロン",
+    "id": 1038
+  },
+  "pewter-crunchies": {
+    "en": "Pewter Crunchies",
+    "ja": "ニビあられ",
+    "id": 1039
+  },
+  "health-candy": {
+    "en": "Health Candy",
+    "ja": "げんきのアメ",
+    "id": 1040
+  },
+  "mighty-candy": {
+    "en": "Mighty Candy",
+    "ja": "ちからのアメ",
+    "id": 1041
+  },
+  "tough-candy": {
+    "en": "Tough Candy",
+    "ja": "まもりのアメ",
+    "id": 1042
+  },
+  "smart-candy": {
+    "en": "Smart Candy",
+    "ja": "ちしきのアメ",
+    "id": 1043
+  },
+  "courage-candy": {
+    "en": "Courage Candy",
+    "ja": "こころのアメ",
+    "id": 1044
+  },
+  "quick-candy": {
+    "en": "Quick Candy",
+    "ja": "はやさのアメ",
+    "id": 1045
+  },
+  "health-candy-l": {
+    "en": "Health Candy L",
+    "ja": "げんきのアメＬ",
+    "id": 1046
+  },
+  "mighty-candy-l": {
+    "en": "Mighty Candy L",
+    "ja": "ちからのアメＬ",
+    "id": 1047
+  },
+  "tough-candy-l": {
+    "en": "Tough Candy L",
+    "ja": "まもりのアメＬ",
+    "id": 1048
+  },
+  "smart-candy-l": {
+    "en": "Smart Candy L",
+    "ja": "ちしきのアメＬ",
+    "id": 1049
+  },
+  "courage-candy-l": {
+    "en": "Courage Candy L",
+    "ja": "こころのアメＬ",
+    "id": 1050
+  },
+  "quick-candy-l": {
+    "en": "Quick Candy L",
+    "ja": "はやさのアメＬ",
+    "id": 1051
+  },
+  "health-candy-xl": {
+    "en": "Health Candy XL",
+    "ja": "げんきのアメＸＬ",
+    "id": 1052
+  },
+  "mighty-candy-xl": {
+    "en": "Mighty Candy XL",
+    "ja": "ちからのアメＸＬ",
+    "id": 1053
+  },
+  "tough-candy-xl": {
+    "en": "Tough Candy XL",
+    "ja": "まもりのアメＸＬ",
+    "id": 1054
+  },
+  "smart-candy-xl": {
+    "en": "Smart Candy XL",
+    "ja": "ちしきのアメＸＬ",
+    "id": 1055
+  },
+  "courage-candy-xl": {
+    "en": "Courage Candy XL",
+    "ja": "こころのアメＸＬ",
+    "id": 1056
+  },
+  "quick-candy-xl": {
+    "en": "Quick Candy XL",
+    "ja": "はやさのアメＸＬ",
+    "id": 1057
+  },
+  "bulbasaur-candy": {
+    "en": "Bulbasaur Candy",
+    "ja": "フシギダネのアメ",
+    "id": 1058
+  },
+  "charmander-candy": {
+    "en": "Charmander Candy",
+    "ja": "ヒトカゲのアメ",
+    "id": 1059
+  },
+  "squirtle-candy": {
+    "en": "Squirtle Candy",
+    "ja": "ゼニガメのアメ",
+    "id": 1060
+  },
+  "caterpie-candy": {
+    "en": "Caterpie Candy",
+    "ja": "キャタピーのアメ",
+    "id": 1061
+  },
+  "weedle-candy": {
+    "en": "Weedle Candy",
+    "ja": "ビードルのアメ",
+    "id": 1062
+  },
+  "pidgey-candy": {
+    "en": "Pidgey Candy",
+    "ja": "ポッポのアメ",
+    "id": 1063
+  },
+  "rattata-candy": {
+    "en": "Rattata Candy",
+    "ja": "コラッタのアメ",
+    "id": 1064
+  },
+  "spearow-candy": {
+    "en": "Spearow Candy",
+    "ja": "オニスズメのアメ",
+    "id": 1065
+  },
+  "ekans-candy": {
+    "en": "Ekans Candy",
+    "ja": "アーボのアメ",
+    "id": 1066
+  },
+  "pikachu-candy": {
+    "en": "Pikachu Candy",
+    "ja": "ピカチュウのアメ",
+    "id": 1067
+  },
+  "sandshrew-candy": {
+    "en": "Sandshrew Candy",
+    "ja": "サンドのアメ",
+    "id": 1068
+  },
+  "nidoran-f-candy": {
+    "en": "Nidoran♀ Candy",
+    "ja": "ニドラン♀のアメ",
+    "id": 1069
+  },
+  "nidoran-m-candy": {
+    "en": "Nidoran♂ Candy",
+    "ja": "ニドラン♂のアメ",
+    "id": 1070
+  },
+  "clefairy-candy": {
+    "en": "Clefairy Candy",
+    "ja": "ピッピのアメ",
+    "id": 1071
+  },
+  "vulpix-candy": {
+    "en": "Vulpix Candy",
+    "ja": "ロコンのアメ",
+    "id": 1072
+  },
+  "jigglypuff-candy": {
+    "en": "Jigglypuff Candy",
+    "ja": "プリンのアメ",
+    "id": 1073
+  },
+  "zubat-candy": {
+    "en": "Zubat Candy",
+    "ja": "ズバットのアメ",
+    "id": 1074
+  },
+  "oddish-candy": {
+    "en": "Oddish Candy",
+    "ja": "ナゾノクサのアメ",
+    "id": 1075
+  },
+  "paras-candy": {
+    "en": "Paras Candy",
+    "ja": "パラスのアメ",
+    "id": 1076
+  },
+  "venonat-candy": {
+    "en": "Venonat Candy",
+    "ja": "コンパンのアメ",
+    "id": 1077
+  },
+  "diglett-candy": {
+    "en": "Diglett Candy",
+    "ja": "ディグダのアメ",
+    "id": 1078
+  },
+  "meowth-candy": {
+    "en": "Meowth Candy",
+    "ja": "ニャースのアメ",
+    "id": 1079
+  },
+  "psyduck-candy": {
+    "en": "Psyduck Candy",
+    "ja": "コダックのアメ",
+    "id": 1080
+  },
+  "mankey-candy": {
+    "en": "Mankey Candy",
+    "ja": "マンキーのアメ",
+    "id": 1081
+  },
+  "growlithe-candy": {
+    "en": "Growlithe Candy",
+    "ja": "ガーディのアメ",
+    "id": 1082
+  },
+  "poliwag-candy": {
+    "en": "Poliwag Candy",
+    "ja": "ニョロモのアメ",
+    "id": 1083
+  },
+  "abra-candy": {
+    "en": "Abra Candy",
+    "ja": "ケーシィのアメ",
+    "id": 1084
+  },
+  "machop-candy": {
+    "en": "Machop Candy",
+    "ja": "ワンリキーのアメ",
+    "id": 1085
+  },
+  "bellsprout-candy": {
+    "en": "Bellsprout Candy",
+    "ja": "マダツボミのアメ",
+    "id": 1086
+  },
+  "tentacool-candy": {
+    "en": "Tentacool Candy",
+    "ja": "メノクラゲのアメ",
+    "id": 1087
+  },
+  "geodude-candy": {
+    "en": "Geodude Candy",
+    "ja": "イシツブテのアメ",
+    "id": 1088
+  },
+  "ponyta-candy": {
+    "en": "Ponyta Candy",
+    "ja": "ポニータのアメ",
+    "id": 1089
+  },
+  "slowpoke-candy": {
+    "en": "Slowpoke Candy",
+    "ja": "ヤドンのアメ",
+    "id": 1090
+  },
+  "magnemite-candy": {
+    "en": "Magnemite Candy",
+    "ja": "コイルのアメ",
+    "id": 1091
+  },
+  "farfetchd-candy": {
+    "en": "Farfetch’d Candy",
+    "ja": "カモネギのアメ",
+    "id": 1092
+  },
+  "doduo-candy": {
+    "en": "Doduo Candy",
+    "ja": "ドードーのアメ",
+    "id": 1093
+  },
+  "seel-candy": {
+    "en": "Seel Candy",
+    "ja": "パウワウのアメ",
+    "id": 1094
+  },
+  "grimer-candy": {
+    "en": "Grimer Candy",
+    "ja": "ベトベターのアメ",
+    "id": 1095
+  },
+  "shellder-candy": {
+    "en": "Shellder Candy",
+    "ja": "シェルダーのアメ",
+    "id": 1096
+  },
+  "gastly-candy": {
+    "en": "Gastly Candy",
+    "ja": "ゴースのアメ",
+    "id": 1097
+  },
+  "onix-candy": {
+    "en": "Onix Candy",
+    "ja": "イワークのアメ",
+    "id": 1098
+  },
+  "drowzee-candy": {
+    "en": "Drowzee Candy",
+    "ja": "スリープのアメ",
+    "id": 1099
+  },
+  "krabby-candy": {
+    "en": "Krabby Candy",
+    "ja": "クラブのアメ",
+    "id": 1100
+  },
+  "voltorb-candy": {
+    "en": "Voltorb Candy",
+    "ja": "ビリリダマのアメ",
+    "id": 1101
+  },
+  "exeggcute-candy": {
+    "en": "Exeggcute Candy",
+    "ja": "タマタマのアメ",
+    "id": 1102
+  },
+  "cubone-candy": {
+    "en": "Cubone Candy",
+    "ja": "カラカラのアメ",
+    "id": 1103
+  },
+  "hitmonlee-candy": {
+    "en": "Hitmonlee Candy",
+    "ja": "サワムラーのアメ",
+    "id": 1104
+  },
+  "hitmonchan-candy": {
+    "en": "Hitmonchan Candy",
+    "ja": "エビワラーのアメ",
+    "id": 1105
+  },
+  "lickitung-candy": {
+    "en": "Lickitung Candy",
+    "ja": "ベロリンガのアメ",
+    "id": 1106
+  },
+  "koffing-candy": {
+    "en": "Koffing Candy",
+    "ja": "ドガースのアメ",
+    "id": 1107
+  },
+  "rhyhorn-candy": {
+    "en": "Rhyhorn Candy",
+    "ja": "サイホーンのアメ",
+    "id": 1108
+  },
+  "chansey-candy": {
+    "en": "Chansey Candy",
+    "ja": "ラッキーのアメ",
+    "id": 1109
+  },
+  "tangela-candy": {
+    "en": "Tangela Candy",
+    "ja": "モンジャラのアメ",
+    "id": 1110
+  },
+  "kangaskhan-candy": {
+    "en": "Kangaskhan Candy",
+    "ja": "ガルーラのアメ",
+    "id": 1111
+  },
+  "horsea-candy": {
+    "en": "Horsea Candy",
+    "ja": "タッツーのアメ",
+    "id": 1112
+  },
+  "goldeen-candy": {
+    "en": "Goldeen Candy",
+    "ja": "トサキントのアメ",
+    "id": 1113
+  },
+  "staryu-candy": {
+    "en": "Staryu Candy",
+    "ja": "ヒトデマンのアメ",
+    "id": 1114
+  },
+  "mr-mime-candy": {
+    "en": "Mr. Mime Candy",
+    "ja": "バリヤードのアメ",
+    "id": 1115
+  },
+  "scyther-candy": {
+    "en": "Scyther Candy",
+    "ja": "ストライクのアメ",
+    "id": 1116
+  },
+  "jynx-candy": {
+    "en": "Jynx Candy",
+    "ja": "ルージュラのアメ",
+    "id": 1117
+  },
+  "electabuzz-candy": {
+    "en": "Electabuzz Candy",
+    "ja": "エレブーのアメ",
+    "id": 1118
+  },
+  "pinsir-candy": {
+    "en": "Pinsir Candy",
+    "ja": "カイロスのアメ",
+    "id": 1119
+  },
+  "tauros-candy": {
+    "en": "Tauros Candy",
+    "ja": "ケンタロスのアメ",
+    "id": 1120
+  },
+  "magikarp-candy": {
+    "en": "Magikarp Candy",
+    "ja": "コイキングのアメ",
+    "id": 1121
+  },
+  "lapras-candy": {
+    "en": "Lapras Candy",
+    "ja": "ラプラスのアメ",
+    "id": 1122
+  },
+  "ditto-candy": {
+    "en": "Ditto Candy",
+    "ja": "メタモンのアメ",
+    "id": 1123
+  },
+  "eevee-candy": {
+    "en": "Eevee Candy",
+    "ja": "イーブイのアメ",
+    "id": 1124
+  },
+  "porygon-candy": {
+    "en": "Porygon Candy",
+    "ja": "ポリゴンのアメ",
+    "id": 1125
+  },
+  "omanyte-candy": {
+    "en": "Omanyte Candy",
+    "ja": "オムナイトのアメ",
+    "id": 1126
+  },
+  "kabuto-candy": {
+    "en": "Kabuto Candy",
+    "ja": "カブトのアメ",
+    "id": 1127
+  },
+  "aerodactyl-candy": {
+    "en": "Aerodactyl Candy",
+    "ja": "プテラのアメ",
+    "id": 1128
+  },
+  "snorlax-candy": {
+    "en": "Snorlax Candy",
+    "ja": "カビゴンのアメ",
+    "id": 1129
+  },
+  "articuno-candy": {
+    "en": "Articuno Candy",
+    "ja": "フリーザーのアメ",
+    "id": 1130
+  },
+  "zapdos-candy": {
+    "en": "Zapdos Candy",
+    "ja": "サンダーのアメ",
+    "id": 1131
+  },
+  "moltres-candy": {
+    "en": "Moltres Candy",
+    "ja": "ファイヤーのアメ",
+    "id": 1132
+  },
+  "dratini-candy": {
+    "en": "Dratini Candy",
+    "ja": "ミニリュウのアメ",
+    "id": 1133
+  },
+  "mewtwo-candy": {
+    "en": "Mewtwo Candy",
+    "ja": "ミュウツーのアメ",
+    "id": 1134
+  },
+  "mew-candy": {
+    "en": "Mew Candy",
+    "ja": "ミュウのアメ",
+    "id": 1135
+  },
+  "meltan-candy": {
+    "en": "Meltan Candy",
+    "ja": "メルタンのアメ",
+    "id": 1136
+  },
+  "magmar-candy": {
+    "en": "Magmar Candy",
+    "ja": "ブーバーのアメ",
+    "id": 1137
+  },
+  "endorsement": {
+    "en": "Endorsement",
+    "ja": "すいせんじょう",
+    "id": 1138
+  },
+  "pokemon-box-link": {
+    "en": "Pokémon Box Link",
+    "ja": "ポケモンボックス",
+    "id": 1139
+  },
+  "wishing-star": {
+    "en": "Wishing Star",
+    "ja": "ねがいぼし",
+    "id": 1140
+  },
+  "dynamax-band": {
+    "en": "Dynamax Band",
+    "ja": "ダイマックスＢ",
+    "id": 1141
+  },
+  "fishing-rod--galar": {
+    "en": "Fishing Rod",
+    "ja": "つりざお",
+    "id": 1142
+  },
+  "rotom-bike": {
+    "en": "Rotom Bike",
+    "ja": "ロトムじてんしゃ",
+    "id": 1143
+  },
+  "sausages": {
+    "en": "Sausages",
+    "ja": "あらびきヴルスト",
+    "id": 1144
+  },
+  "bobs-food-tin": {
+    "en": "Bob’s Food Tin",
+    "ja": "ボブのかんづめ",
+    "id": 1145
+  },
+  "bachs-food-tin": {
+    "en": "Bach’s Food Tin",
+    "ja": "バックのかんづめ",
+    "id": 1146
+  },
+  "tin-of-beans": {
+    "en": "Tin of Beans",
+    "ja": "マメかん",
+    "id": 1147
+  },
+  "bread": {
+    "en": "Bread",
+    "ja": "しょくパン",
+    "id": 1148
+  },
+  "pasta": {
+    "en": "Pasta",
+    "ja": "パスタ",
+    "id": 1149
+  },
+  "mixed-mushrooms": {
+    "en": "Mixed Mushrooms",
+    "ja": "キノコパック",
+    "id": 1150
+  },
+  "smoke-poke-tail": {
+    "en": "Smoke-Poke Tail",
+    "ja": "しっぽのくんせい",
+    "id": 1151
+  },
+  "large-leek": {
+    "en": "Large Leek",
+    "ja": "ふといながねぎ",
+    "id": 1152
+  },
+  "fancy-apple": {
+    "en": "Fancy Apple",
+    "ja": "とくせんリンゴ",
+    "id": 1153
+  },
+  "brittle-bones": {
+    "en": "Brittle Bones",
+    "ja": "かぼそいホネ",
+    "id": 1154
+  },
+  "pack-of-potatoes": {
+    "en": "Pack of Potatoes",
+    "ja": "ポテトパック",
+    "id": 1155
+  },
+  "pungent-root": {
+    "en": "Pungent Root",
+    "ja": "みずべのハーブ",
+    "id": 1156
+  },
+  "salad-mix": {
+    "en": "Salad Mix",
+    "ja": "やさいパック",
+    "id": 1157
+  },
+  "fried-food": {
+    "en": "Fried Food",
+    "ja": "フライもりあわせ",
+    "id": 1158
+  },
+  "boiled-egg": {
+    "en": "Boiled Egg",
+    "ja": "ゆでタマゴ",
+    "id": 1159
+  },
+  "camping-gear": {
+    "en": "Camping Gear",
+    "ja": "キャンプセット",
+    "id": 1160
+  },
+  "rusted-sword": {
+    "en": "Rusted Sword",
+    "ja": "くちたけん",
+    "id": 1161
+  },
+  "rusted-shield": {
+    "en": "Rusted Shield",
+    "ja": "くちたたて",
+    "id": 1162
+  },
+  "fossilized-bird": {
+    "en": "Fossilized Bird",
+    "ja": "カセキのトリ",
+    "id": 1163
+  },
+  "fossilized-fish": {
+    "en": "Fossilized Fish",
+    "ja": "カセキのサカナ",
+    "id": 1164
+  },
+  "fossilized-drake": {
+    "en": "Fossilized Drake",
+    "ja": "カセキのリュウ",
+    "id": 1165
+  },
+  "fossilized-dino": {
+    "en": "Fossilized Dino",
+    "ja": "カセキのクビナガ",
+    "id": 1166
+  },
+  "strawberry-sweet": {
+    "en": "Strawberry Sweet",
+    "ja": "いちごアメざいく",
+    "id": 1167
+  },
+  "love-sweet": {
+    "en": "Love Sweet",
+    "ja": "ハートアメざいく",
+    "id": 1168
+  },
+  "berry-sweet": {
+    "en": "Berry Sweet",
+    "ja": "ベリーアメざいく",
+    "id": 1169
+  },
+  "clover-sweet": {
+    "en": "Clover Sweet",
+    "ja": "よつばアメざいく",
+    "id": 1170
+  },
+  "flower-sweet": {
+    "en": "Flower Sweet",
+    "ja": "おはなアメざいく",
+    "id": 1171
+  },
+  "star-sweet": {
+    "en": "Star Sweet",
+    "ja": "スターアメざいく",
+    "id": 1172
+  },
+  "ribbon-sweet": {
+    "en": "Ribbon Sweet",
+    "ja": "リボンアメざいく",
+    "id": 1173
+  },
+  "sweet-apple": {
+    "en": "Sweet Apple",
+    "ja": "あまーいりんご",
+    "id": 1174
+  },
+  "tart-apple": {
+    "en": "Tart Apple",
+    "ja": "すっぱいりんご",
+    "id": 1175
+  },
   "throat-spray": {
     "en": "Throat Spray",
     "ja": "のどスプレー",
     "id": 1176
+  },
+  "eject-pack": {
+    "en": "Eject Pack",
+    "ja": "だっしゅつパック",
+    "id": 1177
+  },
+  "heavy-duty-boots": {
+    "en": "Heavy-Duty Boots",
+    "ja": "あつぞこブーツ",
+    "id": 1178
+  },
+  "blunder-policy": {
+    "en": "Blunder Policy",
+    "ja": "からぶりほけん",
+    "id": 1179
+  },
+  "room-service": {
+    "en": "Room Service",
+    "ja": "ルームサービス",
+    "id": 1180
+  },
+  "utility-umbrella": {
+    "en": "Utility Umbrella",
+    "ja": "ばんのうがさ",
+    "id": 1181
+  },
+  "exp-candy-xs": {
+    "en": "Exp. Candy XS",
+    "ja": "けいけんアメＸＳ",
+    "id": 1182
+  },
+  "exp-candy-s": {
+    "en": "Exp. Candy S",
+    "ja": "けいけんアメＳ",
+    "id": 1183
+  },
+  "exp-candy-m": {
+    "en": "Exp. Candy M",
+    "ja": "けいけんアメＭ",
+    "id": 1184
+  },
+  "exp-candy-l": {
+    "en": "Exp. Candy L",
+    "ja": "けいけんアメＬ",
+    "id": 1185
+  },
+  "exp-candy-xl": {
+    "en": "Exp. Candy XL",
+    "ja": "けいけんアメＸＬ",
+    "id": 1186
+  },
+  "dynamax-candy": {
+    "en": "Dynamax Candy",
+    "ja": "ダイマックスアメ",
+    "id": 1187
+  },
+  "tr00": {
+    "en": "TR00",
+    "ja": "わざレコード００",
+    "id": 1188
+  },
+  "tr01": {
+    "en": "TR01",
+    "ja": "わざレコード０１",
+    "id": 1189
+  },
+  "tr02": {
+    "en": "TR02",
+    "ja": "わざレコード０２",
+    "id": 1190
+  },
+  "tr03": {
+    "en": "TR03",
+    "ja": "わざレコード０３",
+    "id": 1191
+  },
+  "tr04": {
+    "en": "TR04",
+    "ja": "わざレコード０４",
+    "id": 1192
+  },
+  "tr05": {
+    "en": "TR05",
+    "ja": "わざレコード０５",
+    "id": 1193
+  },
+  "tr06": {
+    "en": "TR06",
+    "ja": "わざレコード０６",
+    "id": 1194
+  },
+  "tr07": {
+    "en": "TR07",
+    "ja": "わざレコード０７",
+    "id": 1195
+  },
+  "tr08": {
+    "en": "TR08",
+    "ja": "わざレコード０８",
+    "id": 1196
+  },
+  "tr09": {
+    "en": "TR09",
+    "ja": "わざレコード０９",
+    "id": 1197
+  },
+  "tr10": {
+    "en": "TR10",
+    "ja": "わざレコード１０",
+    "id": 1198
+  },
+  "tr11": {
+    "en": "TR11",
+    "ja": "わざレコード１１",
+    "id": 1199
+  },
+  "tr12": {
+    "en": "TR12",
+    "ja": "わざレコード１２",
+    "id": 1200
+  },
+  "tr13": {
+    "en": "TR13",
+    "ja": "わざレコード１３",
+    "id": 1201
+  },
+  "tr14": {
+    "en": "TR14",
+    "ja": "わざレコード１４",
+    "id": 1202
+  },
+  "tr15": {
+    "en": "TR15",
+    "ja": "わざレコード１５",
+    "id": 1203
+  },
+  "tr16": {
+    "en": "TR16",
+    "ja": "わざレコード１６",
+    "id": 1204
+  },
+  "tr17": {
+    "en": "TR17",
+    "ja": "わざレコード１７",
+    "id": 1205
+  },
+  "tr18": {
+    "en": "TR18",
+    "ja": "わざレコード１８",
+    "id": 1206
+  },
+  "tr19": {
+    "en": "TR19",
+    "ja": "わざレコード１９",
+    "id": 1207
+  },
+  "tr20": {
+    "en": "TR20",
+    "ja": "わざレコード２０",
+    "id": 1208
+  },
+  "tr21": {
+    "en": "TR21",
+    "ja": "わざレコード２１",
+    "id": 1209
+  },
+  "tr22": {
+    "en": "TR22",
+    "ja": "わざレコード２２",
+    "id": 1210
+  },
+  "tr23": {
+    "en": "TR23",
+    "ja": "わざレコード２３",
+    "id": 1211
+  },
+  "tr24": {
+    "en": "TR24",
+    "ja": "わざレコード２４",
+    "id": 1212
+  },
+  "tr25": {
+    "en": "TR25",
+    "ja": "わざレコード２５",
+    "id": 1213
+  },
+  "tr26": {
+    "en": "TR26",
+    "ja": "わざレコード２６",
+    "id": 1214
+  },
+  "tr27": {
+    "en": "TR27",
+    "ja": "わざレコード２７",
+    "id": 1215
+  },
+  "tr28": {
+    "en": "TR28",
+    "ja": "わざレコード２８",
+    "id": 1216
+  },
+  "tr29": {
+    "en": "TR29",
+    "ja": "わざレコード２９",
+    "id": 1217
+  },
+  "tr30": {
+    "en": "TR30",
+    "ja": "わざレコード３０",
+    "id": 1218
+  },
+  "tr31": {
+    "en": "TR31",
+    "ja": "わざレコード３１",
+    "id": 1219
+  },
+  "tr32": {
+    "en": "TR32",
+    "ja": "わざレコード３２",
+    "id": 1220
+  },
+  "tr33": {
+    "en": "TR33",
+    "ja": "わざレコード３３",
+    "id": 1221
+  },
+  "tr34": {
+    "en": "TR34",
+    "ja": "わざレコード３４",
+    "id": 1222
+  },
+  "tr35": {
+    "en": "TR35",
+    "ja": "わざレコード３５",
+    "id": 1223
+  },
+  "tr36": {
+    "en": "TR36",
+    "ja": "わざレコード３６",
+    "id": 1224
+  },
+  "tr37": {
+    "en": "TR37",
+    "ja": "わざレコード３７",
+    "id": 1225
+  },
+  "tr38": {
+    "en": "TR38",
+    "ja": "わざレコード３８",
+    "id": 1226
+  },
+  "tr39": {
+    "en": "TR39",
+    "ja": "わざレコード３９",
+    "id": 1227
+  },
+  "tr40": {
+    "en": "TR40",
+    "ja": "わざレコード４０",
+    "id": 1228
+  },
+  "tr41": {
+    "en": "TR41",
+    "ja": "わざレコード４１",
+    "id": 1229
+  },
+  "tr42": {
+    "en": "TR42",
+    "ja": "わざレコード４２",
+    "id": 1230
+  },
+  "tr43": {
+    "en": "TR43",
+    "ja": "わざレコード４３",
+    "id": 1231
+  },
+  "tr44": {
+    "en": "TR44",
+    "ja": "わざレコード４４",
+    "id": 1232
+  },
+  "tr45": {
+    "en": "TR45",
+    "ja": "わざレコード４５",
+    "id": 1233
+  },
+  "tr46": {
+    "en": "TR46",
+    "ja": "わざレコード４６",
+    "id": 1234
+  },
+  "tr47": {
+    "en": "TR47",
+    "ja": "わざレコード４７",
+    "id": 1235
+  },
+  "tr48": {
+    "en": "TR48",
+    "ja": "わざレコード４８",
+    "id": 1236
+  },
+  "tr49": {
+    "en": "TR49",
+    "ja": "わざレコード４９",
+    "id": 1237
+  },
+  "tr50": {
+    "en": "TR50",
+    "ja": "わざレコード５０",
+    "id": 1238
+  },
+  "tr51": {
+    "en": "TR51",
+    "ja": "わざレコード５１",
+    "id": 1239
+  },
+  "tr52": {
+    "en": "TR52",
+    "ja": "わざレコード５２",
+    "id": 1240
+  },
+  "tr53": {
+    "en": "TR53",
+    "ja": "わざレコード５３",
+    "id": 1241
+  },
+  "tr54": {
+    "en": "TR54",
+    "ja": "わざレコード５４",
+    "id": 1242
+  },
+  "tr55": {
+    "en": "TR55",
+    "ja": "わざレコード５５",
+    "id": 1243
+  },
+  "tr56": {
+    "en": "TR56",
+    "ja": "わざレコード５６",
+    "id": 1244
+  },
+  "tr57": {
+    "en": "TR57",
+    "ja": "わざレコード５７",
+    "id": 1245
+  },
+  "tr58": {
+    "en": "TR58",
+    "ja": "わざレコード５８",
+    "id": 1246
+  },
+  "tr59": {
+    "en": "TR59",
+    "ja": "わざレコード５９",
+    "id": 1247
+  },
+  "tr60": {
+    "en": "TR60",
+    "ja": "わざレコード６０",
+    "id": 1248
+  },
+  "tr61": {
+    "en": "TR61",
+    "ja": "わざレコード６１",
+    "id": 1249
+  },
+  "tr62": {
+    "en": "TR62",
+    "ja": "わざレコード６２",
+    "id": 1250
+  },
+  "tr63": {
+    "en": "TR63",
+    "ja": "わざレコード６３",
+    "id": 1251
+  },
+  "tr64": {
+    "en": "TR64",
+    "ja": "わざレコード６４",
+    "id": 1252
+  },
+  "tr65": {
+    "en": "TR65",
+    "ja": "わざレコード６５",
+    "id": 1253
+  },
+  "tr66": {
+    "en": "TR66",
+    "ja": "わざレコード６６",
+    "id": 1254
+  },
+  "tr67": {
+    "en": "TR67",
+    "ja": "わざレコード６７",
+    "id": 1255
+  },
+  "tr68": {
+    "en": "TR68",
+    "ja": "わざレコード６８",
+    "id": 1256
+  },
+  "tr69": {
+    "en": "TR69",
+    "ja": "わざレコード６９",
+    "id": 1257
+  },
+  "tr70": {
+    "en": "TR70",
+    "ja": "わざレコード７０",
+    "id": 1258
+  },
+  "tr71": {
+    "en": "TR71",
+    "ja": "わざレコード７１",
+    "id": 1259
+  },
+  "tr72": {
+    "en": "TR72",
+    "ja": "わざレコード７２",
+    "id": 1260
+  },
+  "tr73": {
+    "en": "TR73",
+    "ja": "わざレコード７３",
+    "id": 1261
+  },
+  "tr74": {
+    "en": "TR74",
+    "ja": "わざレコード７４",
+    "id": 1262
+  },
+  "tr75": {
+    "en": "TR75",
+    "ja": "わざレコード７５",
+    "id": 1263
+  },
+  "tr76": {
+    "en": "TR76",
+    "ja": "わざレコード７６",
+    "id": 1264
+  },
+  "tr77": {
+    "en": "TR77",
+    "ja": "わざレコード７７",
+    "id": 1265
+  },
+  "tr78": {
+    "en": "TR78",
+    "ja": "わざレコード７８",
+    "id": 1266
+  },
+  "tr79": {
+    "en": "TR79",
+    "ja": "わざレコード７９",
+    "id": 1267
+  },
+  "tr80": {
+    "en": "TR80",
+    "ja": "わざレコード８０",
+    "id": 1268
+  },
+  "tr81": {
+    "en": "TR81",
+    "ja": "わざレコード８１",
+    "id": 1269
+  },
+  "tr82": {
+    "en": "TR82",
+    "ja": "わざレコード８２",
+    "id": 1270
+  },
+  "tr83": {
+    "en": "TR83",
+    "ja": "わざレコード８３",
+    "id": 1271
+  },
+  "tr84": {
+    "en": "TR84",
+    "ja": "わざレコード８４",
+    "id": 1272
+  },
+  "tr85": {
+    "en": "TR85",
+    "ja": "わざレコード８５",
+    "id": 1273
+  },
+  "tr86": {
+    "en": "TR86",
+    "ja": "わざレコード８６",
+    "id": 1274
+  },
+  "tr87": {
+    "en": "TR87",
+    "ja": "わざレコード８７",
+    "id": 1275
+  },
+  "tr88": {
+    "en": "TR88",
+    "ja": "わざレコード８８",
+    "id": 1276
+  },
+  "tr89": {
+    "en": "TR89",
+    "ja": "わざレコード８９",
+    "id": 1277
+  },
+  "tr90": {
+    "en": "TR90",
+    "ja": "わざレコード９０",
+    "id": 1278
+  },
+  "tr91": {
+    "en": "TR91",
+    "ja": "わざレコード９１",
+    "id": 1279
+  },
+  "tr92": {
+    "en": "TR92",
+    "ja": "わざレコード９２",
+    "id": 1280
+  },
+  "tr93": {
+    "en": "TR93",
+    "ja": "わざレコード９３",
+    "id": 1281
+  },
+  "tr94": {
+    "en": "TR94",
+    "ja": "わざレコード９４",
+    "id": 1282
+  },
+  "tr95": {
+    "en": "TR95",
+    "ja": "わざレコード９５",
+    "id": 1283
+  },
+  "tr96": {
+    "en": "TR96",
+    "ja": "わざレコード９６",
+    "id": 1284
+  },
+  "tr97": {
+    "en": "TR97",
+    "ja": "わざレコード９７",
+    "id": 1285
+  },
+  "tr98": {
+    "en": "TR98",
+    "ja": "わざレコード９８",
+    "id": 1286
+  },
+  "tr99": {
+    "en": "TR99",
+    "ja": "わざレコード９９",
+    "id": 1287
+  },
+  "tm00": {
+    "en": "TM00",
+    "ja": "わざマシン００",
+    "id": 1288
+  },
+  "lonely-mint": {
+    "en": "Lonely Mint",
+    "ja": "さみしがりミント",
+    "id": 1289
+  },
+  "adamant-mint": {
+    "en": "Adamant Mint",
+    "ja": "いじっぱりミント",
+    "id": 1290
+  },
+  "naughty-mint": {
+    "en": "Naughty Mint",
+    "ja": "やんちゃミント",
+    "id": 1291
+  },
+  "brave-mint": {
+    "en": "Brave Mint",
+    "ja": "ゆうかんミント",
+    "id": 1292
+  },
+  "bold-mint": {
+    "en": "Bold Mint",
+    "ja": "ずぶといミント",
+    "id": 1293
+  },
+  "impish-mint": {
+    "en": "Impish Mint",
+    "ja": "わんぱくミント",
+    "id": 1294
+  },
+  "lax-mint": {
+    "en": "Lax Mint",
+    "ja": "のうてんきミント",
+    "id": 1295
+  },
+  "relaxed-mint": {
+    "en": "Relaxed Mint",
+    "ja": "のんきミント",
+    "id": 1296
+  },
+  "modest-mint": {
+    "en": "Modest Mint",
+    "ja": "ひかえめミント",
+    "id": 1297
+  },
+  "mild-mint": {
+    "en": "Mild Mint",
+    "ja": "おっとりミント",
+    "id": 1298
+  },
+  "rash-mint": {
+    "en": "Rash Mint",
+    "ja": "うっかりやミント",
+    "id": 1299
+  },
+  "quiet-mint": {
+    "en": "Quiet Mint",
+    "ja": "れいせいミント",
+    "id": 1300
+  },
+  "calm-mint": {
+    "en": "Calm Mint",
+    "ja": "おだやかミント",
+    "id": 1301
+  },
+  "gentle-mint": {
+    "en": "Gentle Mint",
+    "ja": "おとなしいミント",
+    "id": 1302
+  },
+  "careful-mint": {
+    "en": "Careful Mint",
+    "ja": "しんちょうミント",
+    "id": 1303
+  },
+  "sassy-mint": {
+    "en": "Sassy Mint",
+    "ja": "なまいきミント",
+    "id": 1304
+  },
+  "timid-mint": {
+    "en": "Timid Mint",
+    "ja": "おくびょうミント",
+    "id": 1305
+  },
+  "hasty-mint": {
+    "en": "Hasty Mint",
+    "ja": "せっかちミント",
+    "id": 1306
+  },
+  "jolly-mint": {
+    "en": "Jolly Mint",
+    "ja": "ようきミント",
+    "id": 1307
+  },
+  "naive-mint": {
+    "en": "Naive Mint",
+    "ja": "むじゃきミント",
+    "id": 1308
+  },
+  "serious-mint": {
+    "en": "Serious Mint",
+    "ja": "まじめミント",
+    "id": 1309
+  },
+  "wishing-piece": {
+    "en": "Wishing Piece",
+    "ja": "ねがいのかたまり",
+    "id": 1310
+  },
+  "cracked-pot": {
+    "en": "Cracked Pot",
+    "ja": "われたポット",
+    "id": 1311
+  },
+  "chipped-pot": {
+    "en": "Chipped Pot",
+    "ja": "かけたポット",
+    "id": 1312
+  },
+  "hi-tech-earbuds": {
+    "en": "Hi-tech Earbuds",
+    "ja": "すごいみみせん",
+    "id": 1313
+  },
+  "fruit-bunch": {
+    "en": "Fruit Bunch",
+    "ja": "フサパック",
+    "id": 1314
+  },
+  "moomoo-cheese": {
+    "en": "Moomoo Cheese",
+    "ja": "モーモーチーズ",
+    "id": 1315
+  },
+  "spice-mix": {
+    "en": "Spice Mix",
+    "ja": "スパイスセット",
+    "id": 1316
+  },
+  "fresh-cream": {
+    "en": "Fresh Cream",
+    "ja": "しんせんクリーム",
+    "id": 1317
+  },
+  "packaged-curry": {
+    "en": "Packaged Curry",
+    "ja": "レトルトカレー",
+    "id": 1318
+  },
+  "coconut-milk": {
+    "en": "Coconut Milk",
+    "ja": "ヤシのミルク",
+    "id": 1319
+  },
+  "instant-noodles": {
+    "en": "Instant Noodles",
+    "ja": "レトルトめん",
+    "id": 1320
+  },
+  "precooked-burger": {
+    "en": "Precooked Burger",
+    "ja": "レトルトバーグ",
+    "id": 1321
+  },
+  "gigantamix": {
+    "en": "Gigantamix",
+    "ja": "キョダイパウダー",
+    "id": 1322
+  },
+  "wishing-chip": {
+    "en": "Wishing Chip",
+    "ja": "ねがいのかけら",
+    "id": 1323
+  },
+  "rotom-bike--water-mode": {
+    "en": "Rotom Bike",
+    "ja": "ロトムじてんしゃ",
+    "id": 1324
+  },
+  "catching-charm": {
+    "en": "Catching Charm",
+    "ja": "ゆれないおまもり",
+    "id": 1325
+  },
+  "old-letter": {
+    "en": "Old Letter",
+    "ja": "ふるびたてがみ",
+    "id": 1326
+  },
+  "band-autograph": {
+    "en": "Band Autograph",
+    "ja": "バンドのサイン",
+    "id": 1327
+  },
+  "sonias-book": {
+    "en": "Sonia’s Book",
+    "ja": "ソニアのほん",
+    "id": 1328
+  },
+  "rotom-catalog": {
+    "en": "Rotom Catalog",
+    "ja": "ロトムのカタログ",
+    "id": 1329
+  },
+  "dynamax-crystal-and458": {
+    "en": "★And458",
+    "ja": "★And458",
+    "id": 1330
+  },
+  "dynamax-crystal-and15": {
+    "en": "★And15",
+    "ja": "★And15",
+    "id": 1331
+  },
+  "dynamax-crystal-and337": {
+    "en": "★And337",
+    "ja": "★And337",
+    "id": 1332
+  },
+  "dynamax-crystal-and603": {
+    "en": "★And603",
+    "ja": "★And603",
+    "id": 1333
+  },
+  "dynamax-crystal-and390": {
+    "en": "★And390",
+    "ja": "★And390",
+    "id": 1334
+  },
+  "dynamax-crystal-sgr6879": {
+    "en": "★Sgr6879",
+    "ja": "★Sgr6879",
+    "id": 1335
+  },
+  "dynamax-crystal-sgr6859": {
+    "en": "★Sgr6859",
+    "ja": "★Sgr6859",
+    "id": 1336
+  },
+  "dynamax-crystal-sgr6913": {
+    "en": "★Sgr6913",
+    "ja": "★Sgr6913",
+    "id": 1337
+  },
+  "dynamax-crystal-sgr7348": {
+    "en": "★Sgr7348",
+    "ja": "★Sgr7348",
+    "id": 1338
+  },
+  "dynamax-crystal-sgr7121": {
+    "en": "★Sgr7121",
+    "ja": "★Sgr7121",
+    "id": 1339
+  },
+  "dynamax-crystal-sgr6746": {
+    "en": "★Sgr6746",
+    "ja": "★Sgr6746",
+    "id": 1340
+  },
+  "dynamax-crystal-sgr7194": {
+    "en": "★Sgr7194",
+    "ja": "★Sgr7194",
+    "id": 1341
+  },
+  "dynamax-crystal-sgr7337": {
+    "en": "★Sgr7337",
+    "ja": "★Sgr7337",
+    "id": 1342
+  },
+  "dynamax-crystal-sgr7343": {
+    "en": "★Sgr7343",
+    "ja": "★Sgr7343",
+    "id": 1343
+  },
+  "dynamax-crystal-sgr6812": {
+    "en": "★Sgr6812",
+    "ja": "★Sgr6812",
+    "id": 1344
+  },
+  "dynamax-crystal-sgr7116": {
+    "en": "★Sgr7116",
+    "ja": "★Sgr7116",
+    "id": 1345
+  },
+  "dynamax-crystal-sgr7264": {
+    "en": "★Sgr7264",
+    "ja": "★Sgr7264",
+    "id": 1346
+  },
+  "dynamax-crystal-sgr7597": {
+    "en": "★Sgr7597",
+    "ja": "★Sgr7597",
+    "id": 1347
+  },
+  "dynamax-crystal-del7882": {
+    "en": "★Del7882",
+    "ja": "★Del7882",
+    "id": 1348
+  },
+  "dynamax-crystal-del7906": {
+    "en": "★Del7906",
+    "ja": "★Del7906",
+    "id": 1349
+  },
+  "dynamax-crystal-del7852": {
+    "en": "★Del7852",
+    "ja": "★Del7852",
+    "id": 1350
+  },
+  "dynamax-crystal-psc596": {
+    "en": "★Psc596",
+    "ja": "★Psc596",
+    "id": 1351
+  },
+  "dynamax-crystal-psc361": {
+    "en": "★Psc361",
+    "ja": "★Psc361",
+    "id": 1352
+  },
+  "dynamax-crystal-psc510": {
+    "en": "★Psc510",
+    "ja": "★Psc510",
+    "id": 1353
+  },
+  "dynamax-crystal-psc437": {
+    "en": "★Psc437",
+    "ja": "★Psc437",
+    "id": 1354
+  },
+  "dynamax-crystal-psc8773": {
+    "en": "★Psc8773",
+    "ja": "★Psc8773",
+    "id": 1355
+  },
+  "dynamax-crystal-lep1865": {
+    "en": "★Lep1865",
+    "ja": "★Lep1865",
+    "id": 1356
+  },
+  "dynamax-crystal-lep1829": {
+    "en": "★Lep1829",
+    "ja": "★Lep1829",
+    "id": 1357
+  },
+  "dynamax-crystal-boo5340": {
+    "en": "★Boo5340",
+    "ja": "★Boo5340",
+    "id": 1358
+  },
+  "dynamax-crystal-boo5506": {
+    "en": "★Boo5506",
+    "ja": "★Boo5506",
+    "id": 1359
+  },
+  "dynamax-crystal-boo5435": {
+    "en": "★Boo5435",
+    "ja": "★Boo5435",
+    "id": 1360
+  },
+  "dynamax-crystal-boo5602": {
+    "en": "★Boo5602",
+    "ja": "★Boo5602",
+    "id": 1361
+  },
+  "dynamax-crystal-boo5733": {
+    "en": "★Boo5733",
+    "ja": "★Boo5733",
+    "id": 1362
+  },
+  "dynamax-crystal-boo5235": {
+    "en": "★Boo5235",
+    "ja": "★Boo5235",
+    "id": 1363
+  },
+  "dynamax-crystal-boo5351": {
+    "en": "★Boo5351",
+    "ja": "★Boo5351",
+    "id": 1364
+  },
+  "dynamax-crystal-hya3748": {
+    "en": "★Hya3748",
+    "ja": "★Hya3748",
+    "id": 1365
+  },
+  "dynamax-crystal-hya3903": {
+    "en": "★Hya3903",
+    "ja": "★Hya3903",
+    "id": 1366
+  },
+  "dynamax-crystal-hya3418": {
+    "en": "★Hya3418",
+    "ja": "★Hya3418",
+    "id": 1367
+  },
+  "dynamax-crystal-hya3482": {
+    "en": "★Hya3482",
+    "ja": "★Hya3482",
+    "id": 1368
+  },
+  "dynamax-crystal-hya3845": {
+    "en": "★Hya3845",
+    "ja": "★Hya3845",
+    "id": 1369
+  },
+  "dynamax-crystal-eri1084": {
+    "en": "★Eri1084",
+    "ja": "★Eri1084",
+    "id": 1370
+  },
+  "dynamax-crystal-eri472": {
+    "en": "★Eri472",
+    "ja": "★Eri472",
+    "id": 1371
+  },
+  "dynamax-crystal-eri1666": {
+    "en": "★Eri1666",
+    "ja": "★Eri1666",
+    "id": 1372
+  },
+  "dynamax-crystal-eri897": {
+    "en": "★Eri897",
+    "ja": "★Eri897",
+    "id": 1373
+  },
+  "dynamax-crystal-eri1231": {
+    "en": "★Eri1231",
+    "ja": "★Eri1231",
+    "id": 1374
+  },
+  "dynamax-crystal-eri874": {
+    "en": "★Eri874",
+    "ja": "★Eri874",
+    "id": 1375
+  },
+  "dynamax-crystal-eri1298": {
+    "en": "★Eri1298",
+    "ja": "★Eri1298",
+    "id": 1376
+  },
+  "dynamax-crystal-eri1325": {
+    "en": "★Eri1325",
+    "ja": "★Eri1325",
+    "id": 1377
+  },
+  "dynamax-crystal-eri984": {
+    "en": "★Eri984",
+    "ja": "★Eri984",
+    "id": 1378
+  },
+  "dynamax-crystal-eri1464": {
+    "en": "★Eri1464",
+    "ja": "★Eri1464",
+    "id": 1379
+  },
+  "dynamax-crystal-eri1393": {
+    "en": "★Eri1393",
+    "ja": "★Eri1393",
+    "id": 1380
+  },
+  "dynamax-crystal-eri850": {
+    "en": "★Eri850",
+    "ja": "★Eri850",
+    "id": 1381
+  },
+  "dynamax-crystal-tau1409": {
+    "en": "★Tau1409",
+    "ja": "★Tau1409",
+    "id": 1382
+  },
+  "dynamax-crystal-tau1457": {
+    "en": "★Tau1457",
+    "ja": "★Tau1457",
+    "id": 1383
+  },
+  "dynamax-crystal-tau1165": {
+    "en": "★Tau1165",
+    "ja": "★Tau1165",
+    "id": 1384
+  },
+  "dynamax-crystal-tau1791": {
+    "en": "★Tau1791",
+    "ja": "★Tau1791",
+    "id": 1385
+  },
+  "dynamax-crystal-tau1910": {
+    "en": "★Tau1910",
+    "ja": "★Tau1910",
+    "id": 1386
+  },
+  "dynamax-crystal-tau1346": {
+    "en": "★Tau1346",
+    "ja": "★Tau1346",
+    "id": 1387
+  },
+  "dynamax-crystal-tau1373": {
+    "en": "★Tau1373",
+    "ja": "★Tau1373",
+    "id": 1388
+  },
+  "dynamax-crystal-tau1412": {
+    "en": "★Tau1412",
+    "ja": "★Tau1412",
+    "id": 1389
+  },
+  "dynamax-crystal-cma2491": {
+    "en": "★CMa2491",
+    "ja": "★CMa2491",
+    "id": 1390
+  },
+  "dynamax-crystal-cma2693": {
+    "en": "★CMa2693",
+    "ja": "★CMa2693",
+    "id": 1391
+  },
+  "dynamax-crystal-cma2294": {
+    "en": "★CMa2294",
+    "ja": "★CMa2294",
+    "id": 1392
+  },
+  "dynamax-crystal-cma2827": {
+    "en": "★CMa2827",
+    "ja": "★CMa2827",
+    "id": 1393
+  },
+  "dynamax-crystal-cma2282": {
+    "en": "★CMa2282",
+    "ja": "★CMa2282",
+    "id": 1394
+  },
+  "dynamax-crystal-cma2618": {
+    "en": "★CMa2618",
+    "ja": "★CMa2618",
+    "id": 1395
+  },
+  "dynamax-crystal-cma2657": {
+    "en": "★CMa2657",
+    "ja": "★CMa2657",
+    "id": 1396
+  },
+  "dynamax-crystal-cma2646": {
+    "en": "★CMa2646",
+    "ja": "★CMa2646",
+    "id": 1397
+  },
+  "dynamax-crystal-uma4905": {
+    "en": "★UMa4905",
+    "ja": "★UMa4905",
+    "id": 1398
+  },
+  "dynamax-crystal-uma4301": {
+    "en": "★UMa4301",
+    "ja": "★UMa4301",
+    "id": 1399
+  },
+  "dynamax-crystal-uma5191": {
+    "en": "★UMa5191",
+    "ja": "★UMa5191",
+    "id": 1400
+  },
+  "dynamax-crystal-uma5054": {
+    "en": "★UMa5054",
+    "ja": "★UMa5054",
+    "id": 1401
+  },
+  "dynamax-crystal-uma4295": {
+    "en": "★UMa4295",
+    "ja": "★UMa4295",
+    "id": 1402
+  },
+  "dynamax-crystal-uma4660": {
+    "en": "★UMa4660",
+    "ja": "★UMa4660",
+    "id": 1403
+  },
+  "dynamax-crystal-uma4554": {
+    "en": "★UMa4554",
+    "ja": "★UMa4554",
+    "id": 1404
+  },
+  "dynamax-crystal-uma4069": {
+    "en": "★UMa4069",
+    "ja": "★UMa4069",
+    "id": 1405
+  },
+  "dynamax-crystal-uma3569": {
+    "en": "★UMa3569",
+    "ja": "★UMa3569",
+    "id": 1406
+  },
+  "dynamax-crystal-uma3323": {
+    "en": "★UMa3323",
+    "ja": "★UMa3323",
+    "id": 1407
+  },
+  "dynamax-crystal-uma4033": {
+    "en": "★UMa4033",
+    "ja": "★UMa4033",
+    "id": 1408
+  },
+  "dynamax-crystal-uma4377": {
+    "en": "★UMa4377",
+    "ja": "★UMa4377",
+    "id": 1409
+  },
+  "dynamax-crystal-uma4375": {
+    "en": "★UMa4375",
+    "ja": "★UMa4375",
+    "id": 1410
+  },
+  "dynamax-crystal-uma4518": {
+    "en": "★UMa4518",
+    "ja": "★UMa4518",
+    "id": 1411
+  },
+  "dynamax-crystal-uma3594": {
+    "en": "★UMa3594",
+    "ja": "★UMa3594",
+    "id": 1412
+  },
+  "dynamax-crystal-vir5056": {
+    "en": "★Vir5056",
+    "ja": "★Vir5056",
+    "id": 1413
+  },
+  "dynamax-crystal-vir4825": {
+    "en": "★Vir4825",
+    "ja": "★Vir4825",
+    "id": 1414
+  },
+  "dynamax-crystal-vir4932": {
+    "en": "★Vir4932",
+    "ja": "★Vir4932",
+    "id": 1415
+  },
+  "dynamax-crystal-vir4540": {
+    "en": "★Vir4540",
+    "ja": "★Vir4540",
+    "id": 1416
+  },
+  "dynamax-crystal-vir4689": {
+    "en": "★Vir4689",
+    "ja": "★Vir4689",
+    "id": 1417
+  },
+  "dynamax-crystal-vir5338": {
+    "en": "★Vir5338",
+    "ja": "★Vir5338",
+    "id": 1418
+  },
+  "dynamax-crystal-vir4910": {
+    "en": "★Vir4910",
+    "ja": "★Vir4910",
+    "id": 1419
+  },
+  "dynamax-crystal-vir5315": {
+    "en": "★Vir5315",
+    "ja": "★Vir5315",
+    "id": 1420
+  },
+  "dynamax-crystal-vir5359": {
+    "en": "★Vir5359",
+    "ja": "★Vir5359",
+    "id": 1421
+  },
+  "dynamax-crystal-vir5409": {
+    "en": "★Vir5409",
+    "ja": "★Vir5409",
+    "id": 1422
+  },
+  "dynamax-crystal-vir5107": {
+    "en": "★Vir5107",
+    "ja": "★Vir5107",
+    "id": 1423
+  },
+  "dynamax-crystal-ari617": {
+    "en": "★Ari617",
+    "ja": "★Ari617",
+    "id": 1424
+  },
+  "dynamax-crystal-ari553": {
+    "en": "★Ari553",
+    "ja": "★Ari553",
+    "id": 1425
+  },
+  "dynamax-crystal-ari546": {
+    "en": "★Ari546",
+    "ja": "★Ari546",
+    "id": 1426
+  },
+  "dynamax-crystal-ari951": {
+    "en": "★Ari951",
+    "ja": "★Ari951",
+    "id": 1427
+  },
+  "dynamax-crystal-ori1713": {
+    "en": "★Ori1713",
+    "ja": "★Ori1713",
+    "id": 1428
+  },
+  "dynamax-crystal-ori2061": {
+    "en": "★Ori2061",
+    "ja": "★Ori2061",
+    "id": 1429
+  },
+  "dynamax-crystal-ori1790": {
+    "en": "★Ori1790",
+    "ja": "★Ori1790",
+    "id": 1430
+  },
+  "dynamax-crystal-ori1903": {
+    "en": "★Ori1903",
+    "ja": "★Ori1903",
+    "id": 1431
+  },
+  "dynamax-crystal-ori1948": {
+    "en": "★Ori1948",
+    "ja": "★Ori1948",
+    "id": 1432
+  },
+  "dynamax-crystal-ori2004": {
+    "en": "★Ori2004",
+    "ja": "★Ori2004",
+    "id": 1433
+  },
+  "dynamax-crystal-ori1852": {
+    "en": "★Ori1852",
+    "ja": "★Ori1852",
+    "id": 1434
+  },
+  "dynamax-crystal-ori1879": {
+    "en": "★Ori1879",
+    "ja": "★Ori1879",
+    "id": 1435
+  },
+  "dynamax-crystal-ori1899": {
+    "en": "★Ori1899",
+    "ja": "★Ori1899",
+    "id": 1436
+  },
+  "dynamax-crystal-ori1543": {
+    "en": "★Ori1543",
+    "ja": "★Ori1543",
+    "id": 1437
+  },
+  "dynamax-crystal-cas21": {
+    "en": "★Cas21",
+    "ja": "★Cas21",
+    "id": 1438
+  },
+  "dynamax-crystal-cas168": {
+    "en": "★Cas168",
+    "ja": "★Cas168",
+    "id": 1439
+  },
+  "dynamax-crystal-cas403": {
+    "en": "★Cas403",
+    "ja": "★Cas403",
+    "id": 1440
+  },
+  "dynamax-crystal-cas153": {
+    "en": "★Cas153",
+    "ja": "★Cas153",
+    "id": 1441
+  },
+  "dynamax-crystal-cas542": {
+    "en": "★Cas542",
+    "ja": "★Cas542",
+    "id": 1442
+  },
+  "dynamax-crystal-cas219": {
+    "en": "★Cas219",
+    "ja": "★Cas219",
+    "id": 1443
+  },
+  "dynamax-crystal-cas265": {
+    "en": "★Cas265",
+    "ja": "★Cas265",
+    "id": 1444
+  },
+  "dynamax-crystal-cnc3572": {
+    "en": "★Cnc3572",
+    "ja": "★Cnc3572",
+    "id": 1445
+  },
+  "dynamax-crystal-cnc3208": {
+    "en": "★Cnc3208",
+    "ja": "★Cnc3208",
+    "id": 1446
+  },
+  "dynamax-crystal-cnc3461": {
+    "en": "★Cnc3461",
+    "ja": "★Cnc3461",
+    "id": 1447
+  },
+  "dynamax-crystal-cnc3449": {
+    "en": "★Cnc3449",
+    "ja": "★Cnc3449",
+    "id": 1448
+  },
+  "dynamax-crystal-cnc3429": {
+    "en": "★Cnc3429",
+    "ja": "★Cnc3429",
+    "id": 1449
+  },
+  "dynamax-crystal-cnc3627": {
+    "en": "★Cnc3627",
+    "ja": "★Cnc3627",
+    "id": 1450
+  },
+  "dynamax-crystal-cnc3268": {
+    "en": "★Cnc3268",
+    "ja": "★Cnc3268",
+    "id": 1451
+  },
+  "dynamax-crystal-cnc3249": {
+    "en": "★Cnc3249",
+    "ja": "★Cnc3249",
+    "id": 1452
+  },
+  "dynamax-crystal-com4968": {
+    "en": "★Com4968",
+    "ja": "★Com4968",
+    "id": 1453
+  },
+  "dynamax-crystal-crv4757": {
+    "en": "★Crv4757",
+    "ja": "★Crv4757",
+    "id": 1454
+  },
+  "dynamax-crystal-crv4623": {
+    "en": "★Crv4623",
+    "ja": "★Crv4623",
+    "id": 1455
+  },
+  "dynamax-crystal-crv4662": {
+    "en": "★Crv4662",
+    "ja": "★Crv4662",
+    "id": 1456
+  },
+  "dynamax-crystal-crv4786": {
+    "en": "★Crv4786",
+    "ja": "★Crv4786",
+    "id": 1457
+  },
+  "dynamax-crystal-aur1708": {
+    "en": "★Aur1708",
+    "ja": "★Aur1708",
+    "id": 1458
+  },
+  "dynamax-crystal-aur2088": {
+    "en": "★Aur2088",
+    "ja": "★Aur2088",
+    "id": 1459
+  },
+  "dynamax-crystal-aur1605": {
+    "en": "★Aur1605",
+    "ja": "★Aur1605",
+    "id": 1460
+  },
+  "dynamax-crystal-aur2095": {
+    "en": "★Aur2095",
+    "ja": "★Aur2095",
+    "id": 1461
+  },
+  "dynamax-crystal-aur1577": {
+    "en": "★Aur1577",
+    "ja": "★Aur1577",
+    "id": 1462
+  },
+  "dynamax-crystal-aur1641": {
+    "en": "★Aur1641",
+    "ja": "★Aur1641",
+    "id": 1463
+  },
+  "dynamax-crystal-aur1612": {
+    "en": "★Aur1612",
+    "ja": "★Aur1612",
+    "id": 1464
+  },
+  "dynamax-crystal-pav7790": {
+    "en": "★Pav7790",
+    "ja": "★Pav7790",
+    "id": 1465
+  },
+  "dynamax-crystal-cet911": {
+    "en": "★Cet911",
+    "ja": "★Cet911",
+    "id": 1466
+  },
+  "dynamax-crystal-cet681": {
+    "en": "★Cet681",
+    "ja": "★Cet681",
+    "id": 1467
+  },
+  "dynamax-crystal-cet188": {
+    "en": "★Cet188",
+    "ja": "★Cet188",
+    "id": 1468
+  },
+  "dynamax-crystal-cet539": {
+    "en": "★Cet539",
+    "ja": "★Cet539",
+    "id": 1469
+  },
+  "dynamax-crystal-cet804": {
+    "en": "★Cet804",
+    "ja": "★Cet804",
+    "id": 1470
+  },
+  "dynamax-crystal-cep8974": {
+    "en": "★Cep8974",
+    "ja": "★Cep8974",
+    "id": 1471
+  },
+  "dynamax-crystal-cep8162": {
+    "en": "★Cep8162",
+    "ja": "★Cep8162",
+    "id": 1472
+  },
+  "dynamax-crystal-cep8238": {
+    "en": "★Cep8238",
+    "ja": "★Cep8238",
+    "id": 1473
+  },
+  "dynamax-crystal-cep8417": {
+    "en": "★Cep8417",
+    "ja": "★Cep8417",
+    "id": 1474
+  },
+  "dynamax-crystal-cen5267": {
+    "en": "★Cen5267",
+    "ja": "★Cen5267",
+    "id": 1475
+  },
+  "dynamax-crystal-cen5288": {
+    "en": "★Cen5288",
+    "ja": "★Cen5288",
+    "id": 1476
+  },
+  "dynamax-crystal-cen551": {
+    "en": "★Cen551",
+    "ja": "★Cen551",
+    "id": 1477
+  },
+  "dynamax-crystal-cen5459": {
+    "en": "★Cen5459",
+    "ja": "★Cen5459",
+    "id": 1478
+  },
+  "dynamax-crystal-cen5460": {
+    "en": "★Cen5460",
+    "ja": "★Cen5460",
+    "id": 1479
+  },
+  "dynamax-crystal-cmi2943": {
+    "en": "★CMi2943",
+    "ja": "★CMi2943",
+    "id": 1480
+  },
+  "dynamax-crystal-cmi2845": {
+    "en": "★CMi2845",
+    "ja": "★CMi2845",
+    "id": 1481
+  },
+  "dynamax-crystal-equ8131": {
+    "en": "★Equ8131",
+    "ja": "★Equ8131",
+    "id": 1482
+  },
+  "dynamax-crystal-vul7405": {
+    "en": "★Vul7405",
+    "ja": "★Vul7405",
+    "id": 1483
+  },
+  "dynamax-crystal-umi424": {
+    "en": "★UMi424",
+    "ja": "★UMi424",
+    "id": 1484
+  },
+  "dynamax-crystal-umi5563": {
+    "en": "★UMi5563",
+    "ja": "★UMi5563",
+    "id": 1485
+  },
+  "dynamax-crystal-umi5735": {
+    "en": "★UMi5735",
+    "ja": "★UMi5735",
+    "id": 1486
+  },
+  "dynamax-crystal-umi6789": {
+    "en": "★UMi6789",
+    "ja": "★UMi6789",
+    "id": 1487
+  },
+  "dynamax-crystal-crt4287": {
+    "en": "★Crt4287",
+    "ja": "★Crt4287",
+    "id": 1488
+  },
+  "dynamax-crystal-lyr7001": {
+    "en": "★Lyr7001",
+    "ja": "★Lyr7001",
+    "id": 1489
+  },
+  "dynamax-crystal-lyr7178": {
+    "en": "★Lyr7178",
+    "ja": "★Lyr7178",
+    "id": 1490
+  },
+  "dynamax-crystal-lyr7106": {
+    "en": "★Lyr7106",
+    "ja": "★Lyr7106",
+    "id": 1491
+  },
+  "dynamax-crystal-lyr7298": {
+    "en": "★Lyr7298",
+    "ja": "★Lyr7298",
+    "id": 1492
+  },
+  "dynamax-crystal-ara6585": {
+    "en": "★Ara6585",
+    "ja": "★Ara6585",
+    "id": 1493
+  },
+  "dynamax-crystal-sco6134": {
+    "en": "★Sco6134",
+    "ja": "★Sco6134",
+    "id": 1494
+  },
+  "dynamax-crystal-sco6527": {
+    "en": "★Sco6527",
+    "ja": "★Sco6527",
+    "id": 1495
+  },
+  "dynamax-crystal-sco6553": {
+    "en": "★Sco6553",
+    "ja": "★Sco6553",
+    "id": 1496
+  },
+  "dynamax-crystal-sco5953": {
+    "en": "★Sco5953",
+    "ja": "★Sco5953",
+    "id": 1497
+  },
+  "dynamax-crystal-sco5984": {
+    "en": "★Sco5984",
+    "ja": "★Sco5984",
+    "id": 1498
+  },
+  "dynamax-crystal-sco6508": {
+    "en": "★Sco6508",
+    "ja": "★Sco6508",
+    "id": 1499
+  },
+  "dynamax-crystal-sco6084": {
+    "en": "★Sco6084",
+    "ja": "★Sco6084",
+    "id": 1500
+  },
+  "dynamax-crystal-sco5944": {
+    "en": "★Sco5944",
+    "ja": "★Sco5944",
+    "id": 1501
+  },
+  "dynamax-crystal-sco6630": {
+    "en": "★Sco6630",
+    "ja": "★Sco6630",
+    "id": 1502
+  },
+  "dynamax-crystal-sco6027": {
+    "en": "★Sco6027",
+    "ja": "★Sco6027",
+    "id": 1503
+  },
+  "dynamax-crystal-sco6247": {
+    "en": "★Sco6247",
+    "ja": "★Sco6247",
+    "id": 1504
+  },
+  "dynamax-crystal-sco6252": {
+    "en": "★Sco6252",
+    "ja": "★Sco6252",
+    "id": 1505
+  },
+  "dynamax-crystal-sco5928": {
+    "en": "★Sco5928",
+    "ja": "★Sco5928",
+    "id": 1506
+  },
+  "dynamax-crystal-sco6241": {
+    "en": "★Sco6241",
+    "ja": "★Sco6241",
+    "id": 1507
+  },
+  "dynamax-crystal-sco6165": {
+    "en": "★Sco6165",
+    "ja": "★Sco6165",
+    "id": 1508
+  },
+  "dynamax-crystal-tri544": {
+    "en": "★Tri544",
+    "ja": "★Tri544",
+    "id": 1509
+  },
+  "dynamax-crystal-leo3982": {
+    "en": "★Leo3982",
+    "ja": "★Leo3982",
+    "id": 1510
+  },
+  "dynamax-crystal-leo4534": {
+    "en": "★Leo4534",
+    "ja": "★Leo4534",
+    "id": 1511
+  },
+  "dynamax-crystal-leo4357": {
+    "en": "★Leo4357",
+    "ja": "★Leo4357",
+    "id": 1512
+  },
+  "dynamax-crystal-leo4057": {
+    "en": "★Leo4057",
+    "ja": "★Leo4057",
+    "id": 1513
+  },
+  "dynamax-crystal-leo4359": {
+    "en": "★Leo4359",
+    "ja": "★Leo4359",
+    "id": 1514
+  },
+  "dynamax-crystal-leo4031": {
+    "en": "★Leo4031",
+    "ja": "★Leo4031",
+    "id": 1515
+  },
+  "dynamax-crystal-leo3852": {
+    "en": "★Leo3852",
+    "ja": "★Leo3852",
+    "id": 1516
+  },
+  "dynamax-crystal-leo3905": {
+    "en": "★Leo3905",
+    "ja": "★Leo3905",
+    "id": 1517
+  },
+  "dynamax-crystal-leo3773": {
+    "en": "★Leo3773",
+    "ja": "★Leo3773",
+    "id": 1518
+  },
+  "dynamax-crystal-gru8425": {
+    "en": "★Gru8425",
+    "ja": "★Gru8425",
+    "id": 1519
+  },
+  "dynamax-crystal-gru8636": {
+    "en": "★Gru8636",
+    "ja": "★Gru8636",
+    "id": 1520
+  },
+  "dynamax-crystal-gru8353": {
+    "en": "★Gru8353",
+    "ja": "★Gru8353",
+    "id": 1521
+  },
+  "dynamax-crystal-lib5685": {
+    "en": "★Lib5685",
+    "ja": "★Lib5685",
+    "id": 1522
+  },
+  "dynamax-crystal-lib5531": {
+    "en": "★Lib5531",
+    "ja": "★Lib5531",
+    "id": 1523
+  },
+  "dynamax-crystal-lib5787": {
+    "en": "★Lib5787",
+    "ja": "★Lib5787",
+    "id": 1524
+  },
+  "dynamax-crystal-lib5603": {
+    "en": "★Lib5603",
+    "ja": "★Lib5603",
+    "id": 1525
+  },
+  "dynamax-crystal-pup3165": {
+    "en": "★Pup3165",
+    "ja": "★Pup3165",
+    "id": 1526
+  },
+  "dynamax-crystal-pup3185": {
+    "en": "★Pup3185",
+    "ja": "★Pup3185",
+    "id": 1527
+  },
+  "dynamax-crystal-pup3045": {
+    "en": "★Pup3045",
+    "ja": "★Pup3045",
+    "id": 1528
+  },
+  "dynamax-crystal-cyg7924": {
+    "en": "★Cyg7924",
+    "ja": "★Cyg7924",
+    "id": 1529
+  },
+  "dynamax-crystal-cyg7417": {
+    "en": "★Cyg7417",
+    "ja": "★Cyg7417",
+    "id": 1530
+  },
+  "dynamax-crystal-cyg7796": {
+    "en": "★Cyg7796",
+    "ja": "★Cyg7796",
+    "id": 1531
+  },
+  "dynamax-crystal-cyg8301": {
+    "en": "★Cyg8301",
+    "ja": "★Cyg8301",
+    "id": 1532
+  },
+  "dynamax-crystal-cyg7949": {
+    "en": "★Cyg7949",
+    "ja": "★Cyg7949",
+    "id": 1533
+  },
+  "dynamax-crystal-cyg7528": {
+    "en": "★Cyg7528",
+    "ja": "★Cyg7528",
+    "id": 1534
+  },
+  "dynamax-crystal-oct7228": {
+    "en": "★Oct7228",
+    "ja": "★Oct7228",
+    "id": 1535
+  },
+  "dynamax-crystal-col1956": {
+    "en": "★Col1956",
+    "ja": "★Col1956",
+    "id": 1536
+  },
+  "dynamax-crystal-col2040": {
+    "en": "★Col2040",
+    "ja": "★Col2040",
+    "id": 1537
+  },
+  "dynamax-crystal-col2177": {
+    "en": "★Col2177",
+    "ja": "★Col2177",
+    "id": 1538
+  },
+  "dynamax-crystal-gem2990": {
+    "en": "★Gem2990",
+    "ja": "★Gem2990",
+    "id": 1539
+  },
+  "dynamax-crystal-gem2891": {
+    "en": "★Gem2891",
+    "ja": "★Gem2891",
+    "id": 1540
+  },
+  "dynamax-crystal-gem2421": {
+    "en": "★Gem2421",
+    "ja": "★Gem2421",
+    "id": 1541
+  },
+  "dynamax-crystal-gem2473": {
+    "en": "★Gem2473",
+    "ja": "★Gem2473",
+    "id": 1542
+  },
+  "dynamax-crystal-gem2216": {
+    "en": "★Gem2216",
+    "ja": "★Gem2216",
+    "id": 1543
+  },
+  "dynamax-crystal-gem2777": {
+    "en": "★Gem2777",
+    "ja": "★Gem2777",
+    "id": 1544
+  },
+  "dynamax-crystal-gem2650": {
+    "en": "★Gem2650",
+    "ja": "★Gem2650",
+    "id": 1545
+  },
+  "dynamax-crystal-gem2286": {
+    "en": "★Gem2286",
+    "ja": "★Gem2286",
+    "id": 1546
+  },
+  "dynamax-crystal-gem2484": {
+    "en": "★Gem2484",
+    "ja": "★Gem2484",
+    "id": 1547
+  },
+  "dynamax-crystal-gem2930": {
+    "en": "★Gem2930",
+    "ja": "★Gem2930",
+    "id": 1548
+  },
+  "dynamax-crystal-peg8775": {
+    "en": "★Peg8775",
+    "ja": "★Peg8775",
+    "id": 1549
+  },
+  "dynamax-crystal-peg8781": {
+    "en": "★Peg8781",
+    "ja": "★Peg8781",
+    "id": 1550
+  },
+  "dynamax-crystal-peg39": {
+    "en": "★Peg39",
+    "ja": "★Peg39",
+    "id": 1551
+  },
+  "dynamax-crystal-peg8308": {
+    "en": "★Peg8308",
+    "ja": "★Peg8308",
+    "id": 1552
+  },
+  "dynamax-crystal-peg8650": {
+    "en": "★Peg8650",
+    "ja": "★Peg8650",
+    "id": 1553
+  },
+  "dynamax-crystal-peg8634": {
+    "en": "★Peg8634",
+    "ja": "★Peg8634",
+    "id": 1554
+  },
+  "dynamax-crystal-peg8684": {
+    "en": "★Peg8684",
+    "ja": "★Peg8684",
+    "id": 1555
+  },
+  "dynamax-crystal-peg8450": {
+    "en": "★Peg8450",
+    "ja": "★Peg8450",
+    "id": 1556
+  },
+  "dynamax-crystal-peg8880": {
+    "en": "★Peg8880",
+    "ja": "★Peg8880",
+    "id": 1557
+  },
+  "dynamax-crystal-peg8905": {
+    "en": "★Peg8905",
+    "ja": "★Peg8905",
+    "id": 1558
+  },
+  "dynamax-crystal-oph6556": {
+    "en": "★Oph6556",
+    "ja": "★Oph6556",
+    "id": 1559
+  },
+  "dynamax-crystal-oph6378": {
+    "en": "★Oph6378",
+    "ja": "★Oph6378",
+    "id": 1560
+  },
+  "dynamax-crystal-oph6603": {
+    "en": "★Oph6603",
+    "ja": "★Oph6603",
+    "id": 1561
+  },
+  "dynamax-crystal-oph6149": {
+    "en": "★Oph6149",
+    "ja": "★Oph6149",
+    "id": 1562
+  },
+  "dynamax-crystal-oph6056": {
+    "en": "★Oph6056",
+    "ja": "★Oph6056",
+    "id": 1563
+  },
+  "dynamax-crystal-oph6075": {
+    "en": "★Oph6075",
+    "ja": "★Oph6075",
+    "id": 1564
+  },
+  "dynamax-crystal-ser5854": {
+    "en": "★Ser5854",
+    "ja": "★Ser5854",
+    "id": 1565
+  },
+  "dynamax-crystal-ser7141": {
+    "en": "★Ser7141",
+    "ja": "★Ser7141",
+    "id": 1566
+  },
+  "dynamax-crystal-ser5879": {
+    "en": "★Ser5879",
+    "ja": "★Ser5879",
+    "id": 1567
+  },
+  "dynamax-crystal-her6406": {
+    "en": "★Her6406",
+    "ja": "★Her6406",
+    "id": 1568
+  },
+  "dynamax-crystal-her6148": {
+    "en": "★Her6148",
+    "ja": "★Her6148",
+    "id": 1569
+  },
+  "dynamax-crystal-her6410": {
+    "en": "★Her6410",
+    "ja": "★Her6410",
+    "id": 1570
+  },
+  "dynamax-crystal-her6526": {
+    "en": "★Her6526",
+    "ja": "★Her6526",
+    "id": 1571
+  },
+  "dynamax-crystal-her6117": {
+    "en": "★Her6117",
+    "ja": "★Her6117",
+    "id": 1572
+  },
+  "dynamax-crystal-her6008": {
+    "en": "★Her6008",
+    "ja": "★Her6008",
+    "id": 1573
+  },
+  "dynamax-crystal-per936": {
+    "en": "★Per936",
+    "ja": "★Per936",
+    "id": 1574
+  },
+  "dynamax-crystal-per1017": {
+    "en": "★Per1017",
+    "ja": "★Per1017",
+    "id": 1575
+  },
+  "dynamax-crystal-per1131": {
+    "en": "★Per1131",
+    "ja": "★Per1131",
+    "id": 1576
+  },
+  "dynamax-crystal-per1228": {
+    "en": "★Per1228",
+    "ja": "★Per1228",
+    "id": 1577
+  },
+  "dynamax-crystal-per834": {
+    "en": "★Per834",
+    "ja": "★Per834",
+    "id": 1578
+  },
+  "dynamax-crystal-per941": {
+    "en": "★Per941",
+    "ja": "★Per941",
+    "id": 1579
+  },
+  "dynamax-crystal-phe99": {
+    "en": "★Phe99",
+    "ja": "★Phe99",
+    "id": 1580
+  },
+  "dynamax-crystal-phe338": {
+    "en": "★Phe338",
+    "ja": "★Phe338",
+    "id": 1581
+  },
+  "dynamax-crystal-vel3634": {
+    "en": "★Vel3634",
+    "ja": "★Vel3634",
+    "id": 1582
+  },
+  "dynamax-crystal-vel3485": {
+    "en": "★Vel3485",
+    "ja": "★Vel3485",
+    "id": 1583
+  },
+  "dynamax-crystal-vel3734": {
+    "en": "★Vel3734",
+    "ja": "★Vel3734",
+    "id": 1584
+  },
+  "dynamax-crystal-aqr8232": {
+    "en": "★Aqr8232",
+    "ja": "★Aqr8232",
+    "id": 1585
+  },
+  "dynamax-crystal-aqr8414": {
+    "en": "★Aqr8414",
+    "ja": "★Aqr8414",
+    "id": 1586
+  },
+  "dynamax-crystal-aqr8709": {
+    "en": "★Aqr8709",
+    "ja": "★Aqr8709",
+    "id": 1587
+  },
+  "dynamax-crystal-aqr8518": {
+    "en": "★Aqr8518",
+    "ja": "★Aqr8518",
+    "id": 1588
+  },
+  "dynamax-crystal-aqr7950": {
+    "en": "★Aqr7950",
+    "ja": "★Aqr7950",
+    "id": 1589
+  },
+  "dynamax-crystal-aqr8499": {
+    "en": "★Aqr8499",
+    "ja": "★Aqr8499",
+    "id": 1590
+  },
+  "dynamax-crystal-aqr8610": {
+    "en": "★Aqr8610",
+    "ja": "★Aqr8610",
+    "id": 1591
+  },
+  "dynamax-crystal-aqr8264": {
+    "en": "★Aqr8264",
+    "ja": "★Aqr8264",
+    "id": 1592
+  },
+  "dynamax-crystal-cru4853": {
+    "en": "★Cru4853",
+    "ja": "★Cru4853",
+    "id": 1593
+  },
+  "dynamax-crystal-cru4730": {
+    "en": "★Cru4730",
+    "ja": "★Cru4730",
+    "id": 1594
+  },
+  "dynamax-crystal-cru4763": {
+    "en": "★Cru4763",
+    "ja": "★Cru4763",
+    "id": 1595
+  },
+  "dynamax-crystal-cru4700": {
+    "en": "★Cru4700",
+    "ja": "★Cru4700",
+    "id": 1596
+  },
+  "dynamax-crystal-cru4656": {
+    "en": "★Cru4656",
+    "ja": "★Cru4656",
+    "id": 1597
+  },
+  "dynamax-crystal-psa8728": {
+    "en": "★PsA8728",
+    "ja": "★PsA8728",
+    "id": 1598
+  },
+  "dynamax-crystal-tra6217": {
+    "en": "★TrA6217",
+    "ja": "★TrA6217",
+    "id": 1599
+  },
+  "dynamax-crystal-cap7776": {
+    "en": "★Cap7776",
+    "ja": "★Cap7776",
+    "id": 1600
+  },
+  "dynamax-crystal-cap7754": {
+    "en": "★Cap7754",
+    "ja": "★Cap7754",
+    "id": 1601
+  },
+  "dynamax-crystal-cap8278": {
+    "en": "★Cap8278",
+    "ja": "★Cap8278",
+    "id": 1602
+  },
+  "dynamax-crystal-cap8322": {
+    "en": "★Cap8322",
+    "ja": "★Cap8322",
+    "id": 1603
+  },
+  "dynamax-crystal-cap7773": {
+    "en": "★Cap7773",
+    "ja": "★Cap7773",
+    "id": 1604
+  },
+  "dynamax-crystal-sge7479": {
+    "en": "★Sge7479",
+    "ja": "★Sge7479",
+    "id": 1605
+  },
+  "dynamax-crystal-car2326": {
+    "en": "★Car2326",
+    "ja": "★Car2326",
+    "id": 1606
+  },
+  "dynamax-crystal-car3685": {
+    "en": "★Car3685",
+    "ja": "★Car3685",
+    "id": 1607
+  },
+  "dynamax-crystal-car3307": {
+    "en": "★Car3307",
+    "ja": "★Car3307",
+    "id": 1608
+  },
+  "dynamax-crystal-car3699": {
+    "en": "★Car3699",
+    "ja": "★Car3699",
+    "id": 1609
+  },
+  "dynamax-crystal-dra5744": {
+    "en": "★Dra5744",
+    "ja": "★Dra5744",
+    "id": 1610
+  },
+  "dynamax-crystal-dra5291": {
+    "en": "★Dra5291",
+    "ja": "★Dra5291",
+    "id": 1611
+  },
+  "dynamax-crystal-dra6705": {
+    "en": "★Dra6705",
+    "ja": "★Dra6705",
+    "id": 1612
+  },
+  "dynamax-crystal-dra6536": {
+    "en": "★Dra6536",
+    "ja": "★Dra6536",
+    "id": 1613
+  },
+  "dynamax-crystal-dra7310": {
+    "en": "★Dra7310",
+    "ja": "★Dra7310",
+    "id": 1614
+  },
+  "dynamax-crystal-dra6688": {
+    "en": "★Dra6688",
+    "ja": "★Dra6688",
+    "id": 1615
+  },
+  "dynamax-crystal-dra4434": {
+    "en": "★Dra4434",
+    "ja": "★Dra4434",
+    "id": 1616
+  },
+  "dynamax-crystal-dra6370": {
+    "en": "★Dra6370",
+    "ja": "★Dra6370",
+    "id": 1617
+  },
+  "dynamax-crystal-dra7462": {
+    "en": "★Dra7462",
+    "ja": "★Dra7462",
+    "id": 1618
+  },
+  "dynamax-crystal-dra6396": {
+    "en": "★Dra6396",
+    "ja": "★Dra6396",
+    "id": 1619
+  },
+  "dynamax-crystal-dra6132": {
+    "en": "★Dra6132",
+    "ja": "★Dra6132",
+    "id": 1620
+  },
+  "dynamax-crystal-dra6636": {
+    "en": "★Dra6636",
+    "ja": "★Dra6636",
+    "id": 1621
+  },
+  "dynamax-crystal-cvn4915": {
+    "en": "★CVn4915",
+    "ja": "★CVn4915",
+    "id": 1622
+  },
+  "dynamax-crystal-cvn4785": {
+    "en": "★CVn4785",
+    "ja": "★CVn4785",
+    "id": 1623
+  },
+  "dynamax-crystal-cvn4846": {
+    "en": "★CVn4846",
+    "ja": "★CVn4846",
+    "id": 1624
+  },
+  "dynamax-crystal-aql7595": {
+    "en": "★Aql7595",
+    "ja": "★Aql7595",
+    "id": 1625
+  },
+  "dynamax-crystal-aql7557": {
+    "en": "★Aql7557",
+    "ja": "★Aql7557",
+    "id": 1626
+  },
+  "dynamax-crystal-aql7525": {
+    "en": "★Aql7525",
+    "ja": "★Aql7525",
+    "id": 1627
+  },
+  "dynamax-crystal-aql7602": {
+    "en": "★Aql7602",
+    "ja": "★Aql7602",
+    "id": 1628
+  },
+  "dynamax-crystal-aql7235": {
+    "en": "★Aql7235",
+    "ja": "★Aql7235",
+    "id": 1629
+  },
+  "max-honey": {
+    "en": "Max Honey",
+    "ja": "ダイミツ",
+    "id": 1630
+  },
+  "max-mushrooms": {
+    "en": "Max Mushrooms",
+    "ja": "ダイキノコ",
+    "id": 1631
+  },
+  "galarica-twig": {
+    "en": "Galarica Twig",
+    "ja": "ガラナツのえだ",
+    "id": 1632
+  },
+  "galarica-cuff": {
+    "en": "Galarica Cuff",
+    "ja": "ガラナツブレス",
+    "id": 1633
+  },
+  "style-card": {
+    "en": "Style Card",
+    "ja": "おしゃれカード",
+    "id": 1634
+  },
+  "armor-pass": {
+    "en": "Armor Pass",
+    "ja": "ヨロイパス",
+    "id": 1635
+  },
+  "rotom-bike--sparkling-white": {
+    "en": "Rotom Bike",
+    "ja": "ロトムじてんしゃ",
+    "id": 1636
+  },
+  "rotom-bike--glistening-black": {
+    "en": "Rotom Bike",
+    "ja": "ロトムじてんしゃ",
+    "id": 1637
+  },
+  "exp-charm": {
+    "en": "Exp. Charm",
+    "ja": "けいけんおまもり",
+    "id": 1638
+  },
+  "armorite-ore": {
+    "en": "Armorite Ore",
+    "ja": "ヨロイこうせき",
+    "id": 1639
+  },
+  "mark-charm": {
+    "en": "Mark Charm",
+    "ja": "あかしのおまもり",
+    "id": 1640
+  },
+  "reins-of-unity--merge": {
+    "en": "Reins of Unity",
+    "ja": "キズナのタヅナ",
+    "id": 1641
+  },
+  "reins-of-unity--split": {
+    "en": "Reins of Unity",
+    "ja": "キズナのタヅナ",
+    "id": 1642
+  },
+  "galarica-wreath": {
+    "en": "Galarica Wreath",
+    "ja": "ガラナツリース",
+    "id": 1643
+  },
+  "legendary-clue-1": {
+    "en": "Legendary Clue 1",
+    "ja": "でんせつのメモ１",
+    "id": 1644
+  },
+  "legendary-clue-2": {
+    "en": "Legendary Clue 2",
+    "ja": "でんせつのメモ２",
+    "id": 1645
+  },
+  "legendary-clue-3": {
+    "en": "Legendary Clue 3",
+    "ja": "でんせつのメモ３",
+    "id": 1646
+  },
+  "legendary-clue-question": {
+    "en": "Legendary Clue?",
+    "ja": "でんせつのメモ？",
+    "id": 1647
+  },
+  "crown-pass": {
+    "en": "Crown Pass",
+    "ja": "カンムリパス",
+    "id": 1648
+  },
+  "wooden-crown": {
+    "en": "Wooden Crown",
+    "ja": "きぼりのかんむり",
+    "id": 1649
+  },
+  "radiant-petal": {
+    "en": "Radiant Petal",
+    "ja": "かがやくはなびら",
+    "id": 1650
+  },
+  "white-mane-hair": {
+    "en": "White Mane Hair",
+    "ja": "しろいたてがみ",
+    "id": 1651
+  },
+  "black-mane-hair": {
+    "en": "Black Mane Hair",
+    "ja": "くろいたてがみ",
+    "id": 1652
+  },
+  "iceroot-carrot": {
+    "en": "Iceroot Carrot",
+    "ja": "つめたいにんじん",
+    "id": 1653
+  },
+  "shaderoot-carrot": {
+    "en": "Shaderoot Carrot",
+    "ja": "くろいにんじん",
+    "id": 1654
+  },
+  "dynite-ore": {
+    "en": "Dynite Ore",
+    "ja": "マックスこうせき",
+    "id": 1655
+  },
+  "carrot-seeds": {
+    "en": "Carrot Seeds",
+    "ja": "にんじんのタネ",
+    "id": 1656
+  },
+  "ability-patch": {
+    "en": "Ability Patch",
+    "ja": "とくせいパッチ",
+    "id": 1657
+  },
+  "reins-of-unity": {
+    "en": "Reins of Unity",
+    "ja": "キズナのタヅナ",
+    "id": 1658
+  },
+  "adamant-crystal": {
+    "en": "Adamant Crystal",
+    "ja": "だいこんごうだま",
+    "id": 1659
+  },
+  "lustrous-globe": {
+    "en": "Lustrous Globe",
+    "ja": "だいしらたま",
+    "id": 1660
+  },
+  "griseous-core": {
+    "en": "Griseous Core",
+    "ja": "だいはっきんだま",
+    "id": 1661
+  },
+  "blank-plate": {
+    "en": "Blank Plate",
+    "ja": "まっさらプレート",
+    "id": 1662
+  },
+  "strange-ball": {
+    "en": "Strange Ball",
+    "ja": "ストレンジボール",
+    "id": 1663
+  },
+  "legend-plate": {
+    "en": "Legend Plate",
+    "ja": "レジェンドプレート",
+    "id": 1664
+  },
+  "rotom-phone": {
+    "en": "Rotom Phone",
+    "ja": "スマホロトム",
+    "id": 1665
+  },
+  "sandwich": {
+    "en": "Sandwich",
+    "ja": "サンドウィッチ",
+    "id": 1666
+  },
+  "koraidons-poke-ball": {
+    "en": "Koraidon’s Poké Ball",
+    "ja": "コライドンのボール",
+    "id": 1667
+  },
+  "miraidons-poke-ball": {
+    "en": "Miraidon’s Poké Ball",
+    "ja": "ミライドンのボール",
+    "id": 1668
+  },
+  "tera-orb": {
+    "en": "Tera Orb",
+    "ja": "テラスタルオーブ",
+    "id": 1669
+  },
+  "scarlet-book": {
+    "en": "Scarlet Book",
+    "ja": "スカーレットブック",
+    "id": 1670
+  },
+  "violet-book": {
+    "en": "Violet Book",
+    "ja": "バイオレットブック",
+    "id": 1671
+  },
+  "kofus-wallet": {
+    "en": "Kofu’s Wallet",
+    "ja": "ハイダイのサイフ",
+    "id": 1672
+  },
+  "tiny-bamboo-shoot": {
+    "en": "Tiny Bamboo Shoot",
+    "ja": "ちいさなタケノコ",
+    "id": 1673
+  },
+  "big-bamboo-shoot": {
+    "en": "Big Bamboo Shoot",
+    "ja": "おおきなタケノコ",
+    "id": 1674
+  },
+  "scroll-of-darkness": {
+    "en": "Scroll of Darkness",
+    "ja": "あくのかけじく",
+    "id": 1675
+  },
+  "scroll-of-waters": {
+    "en": "Scroll of Waters",
+    "ja": "みずのかけじく",
+    "id": 1676
+  },
+  "malicious-armor": {
+    "en": "Malicious Armor",
+    "ja": "ノロイノヨロイ",
+    "id": 1677
+  },
+  "normal-tera-shard": {
+    "en": "Normal Tera Shard",
+    "ja": "テラピースノーマル",
+    "id": 1678
+  },
+  "fire-tera-shard": {
+    "en": "Fire Tera Shard",
+    "ja": "テラピースほのお",
+    "id": 1679
+  },
+  "water-tera-shard": {
+    "en": "Water Tera Shard",
+    "ja": "テラピースみず",
+    "id": 1680
+  },
+  "electric-tera-shard": {
+    "en": "Electric Tera Shard",
+    "ja": "テラピースでんき",
+    "id": 1681
+  },
+  "grass-tera-shard": {
+    "en": "Grass Tera Shard",
+    "ja": "テラピースくさ",
+    "id": 1682
+  },
+  "ice-tera-shard": {
+    "en": "Ice Tera Shard",
+    "ja": "テラピースこおり",
+    "id": 1683
+  },
+  "fighting-tera-shard": {
+    "en": "Fighting Tera Shard",
+    "ja": "テラピースかくとう",
+    "id": 1684
+  },
+  "poison-tera-shard": {
+    "en": "Poison Tera Shard",
+    "ja": "テラピースどく",
+    "id": 1685
+  },
+  "ground-tera-shard": {
+    "en": "Ground Tera Shard",
+    "ja": "テラピースじめん",
+    "id": 1686
+  },
+  "flying-tera-shard": {
+    "en": "Flying Tera Shard",
+    "ja": "テラピースひこう",
+    "id": 1687
+  },
+  "psychic-tera-shard": {
+    "en": "Psychic Tera Shard",
+    "ja": "テラピースエスパー",
+    "id": 1688
+  },
+  "bug-tera-shard": {
+    "en": "Bug Tera Shard",
+    "ja": "テラピースむし",
+    "id": 1689
+  },
+  "rock-tera-shard": {
+    "en": "Rock Tera Shard",
+    "ja": "テラピースいわ",
+    "id": 1690
+  },
+  "ghost-tera-shard": {
+    "en": "Ghost Tera Shard",
+    "ja": "テラピースゴースト",
+    "id": 1691
+  },
+  "dragon-tera-shard": {
+    "en": "Dragon Tera Shard",
+    "ja": "テラピースドラゴン",
+    "id": 1692
+  },
+  "dark-tera-shard": {
+    "en": "Dark Tera Shard",
+    "ja": "テラピースあく",
+    "id": 1693
+  },
+  "steel-tera-shard": {
+    "en": "Steel Tera Shard",
+    "ja": "テラピースはがね",
+    "id": 1694
+  },
+  "fairy-tera-shard": {
+    "en": "Fairy Tera Shard",
+    "ja": "テラピースフェアリー",
+    "id": 1695
+  },
+  "booster-energy": {
+    "en": "Booster Energy",
+    "ja": "ブーストエナジー",
+    "id": 1696
+  },
+  "ability-shield": {
+    "en": "Ability Shield",
+    "ja": "とくせいガード",
+    "id": 1697
+  },
+  "clear-amulet": {
+    "en": "Clear Amulet",
+    "ja": "クリアチャーム",
+    "id": 1698
+  },
+  "mirror-herb": {
+    "en": "Mirror Herb",
+    "ja": "ものまねハーブ",
+    "id": 1699
+  },
+  "punching-glove": {
+    "en": "Punching Glove",
+    "ja": "パンチグローブ",
+    "id": 1700
+  },
+  "covert-cloak": {
+    "en": "Covert Cloak",
+    "ja": "おんみつマント",
+    "id": 1701
+  },
+  "loaded-dice": {
+    "en": "Loaded Dice",
+    "ja": "いかさまダイス",
+    "id": 1702
+  },
+  "baguette": {
+    "en": "Baguette",
+    "ja": "バケット",
+    "id": 1703
+  },
+  "mayonnaise": {
+    "en": "Mayonnaise",
+    "ja": "マヨネーズ",
+    "id": 1704
+  },
+  "ketchup": {
+    "en": "Ketchup",
+    "ja": "ケチャップ",
+    "id": 1705
+  },
+  "mustard": {
+    "en": "Mustard",
+    "ja": "マスタード",
+    "id": 1706
+  },
+  "butter": {
+    "en": "Butter",
+    "ja": "バター",
+    "id": 1707
+  },
+  "peanut-butter": {
+    "en": "Peanut Butter",
+    "ja": "ピーナッツバター",
+    "id": 1708
+  },
+  "chili-sauce": {
+    "en": "Chili Sauce",
+    "ja": "チリソース",
+    "id": 1709
+  },
+  "salt": {
+    "en": "Salt",
+    "ja": "ソルト",
+    "id": 1710
+  },
+  "pepper": {
+    "en": "Pepper",
+    "ja": "ペッパー",
+    "id": 1711
+  },
+  "yogurt": {
+    "en": "Yogurt",
+    "ja": "ヨーグルト",
+    "id": 1712
+  },
+  "whipped-cream": {
+    "en": "Whipped Cream",
+    "ja": "ホイップクリーム",
+    "id": 1713
+  },
+  "cream-cheese": {
+    "en": "Cream Cheese",
+    "ja": "クリームチーズ",
+    "id": 1714
+  },
+  "jam": {
+    "en": "Jam",
+    "ja": "ベリージャム",
+    "id": 1715
+  },
+  "marmalade": {
+    "en": "Marmalade",
+    "ja": "マーマレード",
+    "id": 1716
+  },
+  "olive-oil": {
+    "en": "Olive Oil",
+    "ja": "オリーブオイル",
+    "id": 1717
+  },
+  "vinegar": {
+    "en": "Vinegar",
+    "ja": "ビネガー",
+    "id": 1718
+  },
+  "sweet-herba-mystica": {
+    "en": "Sweet Herba Mystica",
+    "ja": "ひでん：あまスパイス",
+    "id": 1719
+  },
+  "salty-herba-mystica": {
+    "en": "Salty Herba Mystica",
+    "ja": "ひでん：しおスパイス",
+    "id": 1720
+  },
+  "sour-herba-mystica": {
+    "en": "Sour Herba Mystica",
+    "ja": "ひでん：すぱスパイス",
+    "id": 1721
+  },
+  "bitter-herba-mystica": {
+    "en": "Bitter Herba Mystica",
+    "ja": "ひでん：にがスパイス",
+    "id": 1722
+  },
+  "spicy-herba-mystica": {
+    "en": "Spicy Herba Mystica",
+    "ja": "ひでん：からスパイス",
+    "id": 1723
+  },
+  "lettuce": {
+    "en": "Lettuce",
+    "ja": "レタス",
+    "id": 1724
+  },
+  "tomato": {
+    "en": "Tomato",
+    "ja": "トマトスライス",
+    "id": 1725
+  },
+  "cherry-tomatoes": {
+    "en": "Cherry Tomatoes",
+    "ja": "カットミニトマト",
+    "id": 1726
+  },
+  "cucumber": {
+    "en": "Cucumber",
+    "ja": "キュウリスライス",
+    "id": 1727
+  },
+  "pickle": {
+    "en": "Pickle",
+    "ja": "ピクルススライス",
+    "id": 1728
+  },
+  "onion": {
+    "en": "Onion",
+    "ja": "たまねぎスライス",
+    "id": 1729
+  },
+  "red-onion": {
+    "en": "Red Onion",
+    "ja": "アーリーレッド",
+    "id": 1730
+  },
+  "green-bell-pepper": {
+    "en": "Green Bell Pepper",
+    "ja": "ピーマンスライス",
+    "id": 1731
+  },
+  "red-bell-pepper": {
+    "en": "Red Bell Pepper",
+    "ja": "あかパプリカスライス",
+    "id": 1732
+  },
+  "yellow-bell-pepper": {
+    "en": "Yellow Bell Pepper",
+    "ja": "きパプリカスライス",
+    "id": 1733
+  },
+  "avocado": {
+    "en": "Avocado",
+    "ja": "アボカド",
+    "id": 1734
+  },
+  "bacon": {
+    "en": "Bacon",
+    "ja": "やきベーコン",
+    "id": 1735
+  },
+  "ham": {
+    "en": "Ham",
+    "ja": "ハムスライス",
+    "id": 1736
+  },
+  "prosciutto": {
+    "en": "Prosciutto",
+    "ja": "なまハム",
+    "id": 1737
+  },
+  "chorizo": {
+    "en": "Chorizo",
+    "ja": "やきチョリソー",
+    "id": 1738
+  },
+  "herbed-sausage": {
+    "en": "Herbed Sausage",
+    "ja": "ハーブソーセージ",
+    "id": 1739
+  },
+  "hamburger": {
+    "en": "Hamburger",
+    "ja": "ハンバーグ",
+    "id": 1740
+  },
+  "klawf-stick": {
+    "en": "Klawf Stick",
+    "ja": "ガケガニスティック",
+    "id": 1741
+  },
+  "smoked-fillet": {
+    "en": "Smoked Fillet",
+    "ja": "スモークきりみ",
+    "id": 1742
+  },
+  "fried-fillet": {
+    "en": "Fried Fillet",
+    "ja": "きりみフライ",
+    "id": 1743
+  },
+  "egg": {
+    "en": "Egg",
+    "ja": "スライスエッグ",
+    "id": 1744
+  },
+  "potato-tortilla": {
+    "en": "Potato Tortilla",
+    "ja": "トルティージャ",
+    "id": 1745
+  },
+  "tofu": {
+    "en": "Tofu",
+    "ja": "トーフ",
+    "id": 1746
+  },
+  "rice": {
+    "en": "Rice",
+    "ja": "ライス",
+    "id": 1747
+  },
+  "noodles": {
+    "en": "Noodles",
+    "ja": "ヌードル",
+    "id": 1748
+  },
+  "potato-salad": {
+    "en": "Potato Salad",
+    "ja": "ポテトサラダ",
+    "id": 1749
+  },
+  "cheese": {
+    "en": "Cheese",
+    "ja": "スライスチーズ",
+    "id": 1750
+  },
+  "banana": {
+    "en": "Banana",
+    "ja": "バナナスライス",
+    "id": 1751
+  },
+  "strawberry": {
+    "en": "Strawberry",
+    "ja": "いちごスライス",
+    "id": 1752
+  },
+  "apple": {
+    "en": "Apple",
+    "ja": "わぎりリンゴ",
+    "id": 1753
+  },
+  "kiwi": {
+    "en": "Kiwi",
+    "ja": "わぎりキウイ",
+    "id": 1754
+  },
+  "pineapple": {
+    "en": "Pineapple",
+    "ja": "カットパイン",
+    "id": 1755
+  },
+  "jalapeno": {
+    "en": "Jalapeño",
+    "ja": "バラペーニョ",
+    "id": 1756
+  },
+  "horseradish": {
+    "en": "Horseradish",
+    "ja": "ホースラディッシュ",
+    "id": 1757
+  },
+  "curry-powder": {
+    "en": "Curry Powder",
+    "ja": "カレーパウダー",
+    "id": 1758
+  },
+  "wasabi": {
+    "en": "Wasabi",
+    "ja": "ワサビソース",
+    "id": 1759
+  },
+  "watercress": {
+    "en": "Watercress",
+    "ja": "クレソン",
+    "id": 1760
+  },
+  "basil": {
+    "en": "Basil",
+    "ja": "バジル",
+    "id": 1761
+  },
+  "venonat-fang": {
+    "en": "Venonat Fang",
+    "ja": "コンパンのキバ",
+    "id": 1762
+  },
+  "diglett-dirt": {
+    "en": "Diglett Dirt",
+    "ja": "ディグダのつち",
+    "id": 1763
+  },
+  "meowth-fur": {
+    "en": "Meowth Fur",
+    "ja": "ニャースのけ",
+    "id": 1764
+  },
+  "psyduck-down": {
+    "en": "Psyduck Down",
+    "ja": "コダックのうもう",
+    "id": 1765
+  },
+  "mankey-fur": {
+    "en": "Mankey Fur",
+    "ja": "マンキーのけ",
+    "id": 1766
+  },
+  "growlithe-fur": {
+    "en": "Growlithe Fur",
+    "ja": "ガーディのけ",
+    "id": 1767
+  },
+  "slowpoke-claw": {
+    "en": "Slowpoke Claw",
+    "ja": "ヤドンのツメ",
+    "id": 1768
+  },
+  "magnemite-screw": {
+    "en": "Magnemite Screw",
+    "ja": "コイルのねじ",
+    "id": 1769
+  },
+  "grimer-toxin": {
+    "en": "Grimer Toxin",
+    "ja": "ベトベターのどくそ",
+    "id": 1770
+  },
+  "shellder-pearl": {
+    "en": "Shellder Pearl",
+    "ja": "シェルダーのしんじゅ",
+    "id": 1771
+  },
+  "gastly-gas": {
+    "en": "Gastly Gas",
+    "ja": "ゴースのガス",
+    "id": 1772
+  },
+  "drowzee-fur": {
+    "en": "Drowzee Fur",
+    "ja": "スリープのけ",
+    "id": 1773
+  },
+  "voltorb-sparks": {
+    "en": "Voltorb Sparks",
+    "ja": "ビリリダマのでんき",
+    "id": 1774
+  },
+  "scyther-claw": {
+    "en": "Scyther Claw",
+    "ja": "ストライクのツメ",
+    "id": 1775
+  },
+  "tauros-hair": {
+    "en": "Tauros Hair",
+    "ja": "ケンタロスのけ",
+    "id": 1776
+  },
+  "magikarp-scales": {
+    "en": "Magikarp Scales",
+    "ja": "コイキングのウロコ",
+    "id": 1777
+  },
+  "ditto-goo": {
+    "en": "Ditto Goo",
+    "ja": "メタモンのべたべた",
+    "id": 1778
+  },
+  "eevee-fur": {
+    "en": "Eevee Fur",
+    "ja": "イーブイのけ",
+    "id": 1779
+  },
+  "dratini-scales": {
+    "en": "Dratini Scales",
+    "ja": "ミニリュウのウロコ",
+    "id": 1780
+  },
+  "pichu-fur": {
+    "en": "Pichu Fur",
+    "ja": "ピチューのけ",
+    "id": 1781
+  },
+  "igglybuff-fluff": {
+    "en": "Igglybuff Fluff",
+    "ja": "ププリンのけ",
+    "id": 1782
+  },
+  "mareep-wool": {
+    "en": "Mareep Wool",
+    "ja": "メリープのけだま",
+    "id": 1783
+  },
+  "hoppip-leaf": {
+    "en": "Hoppip Leaf",
+    "ja": "ハネッコのはっぱ",
+    "id": 1784
+  },
+  "sunkern-leaf": {
+    "en": "Sunkern Leaf",
+    "ja": "ヒマナッツのはっぱ",
+    "id": 1785
+  },
+  "murkrow-bauble": {
+    "en": "Murkrow Bauble",
+    "ja": "ヤミカラスのおたから",
+    "id": 1786
+  },
+  "misdreavus-tears": {
+    "en": "Misdreavus Tears",
+    "ja": "ムウマのなみだ",
+    "id": 1787
+  },
+  "girafarig-fur": {
+    "en": "Girafarig Fur",
+    "ja": "キリンリキのけ",
+    "id": 1788
+  },
+  "pineco-husk": {
+    "en": "Pineco Husk",
+    "ja": "クヌギダマのから",
+    "id": 1789
+  },
+  "dunsparce-scales": {
+    "en": "Dunsparce Scales",
+    "ja": "ノコッチのウロコ",
+    "id": 1790
+  },
+  "qwilfish-spines": {
+    "en": "Qwilfish Spines",
+    "ja": "ハリーセンのトゲ",
+    "id": 1791
+  },
+  "heracross-claw": {
+    "en": "Heracross Claw",
+    "ja": "ヘラクロスのツメ",
+    "id": 1792
+  },
+  "sneasel-claw": {
+    "en": "Sneasel Claw",
+    "ja": "ニューラのツメ",
+    "id": 1793
+  },
+  "teddiursa-claw": {
+    "en": "Teddiursa Claw",
+    "ja": "ヒメグマのツメ",
+    "id": 1794
+  },
+  "delibird-parcel": {
+    "en": "Delibird Parcel",
+    "ja": "デリバードのにもつ",
+    "id": 1795
+  },
+  "houndour-fang": {
+    "en": "Houndour Fang",
+    "ja": "デルビルのキバ",
+    "id": 1796
+  },
+  "phanpy-nail": {
+    "en": "Phanpy Nail",
+    "ja": "ゴマゾウのツメ",
+    "id": 1797
+  },
+  "stantler-hair": {
+    "en": "Stantler Hair",
+    "ja": "オドシシのけ",
+    "id": 1798
+  },
+  "larvitar-claw": {
+    "en": "Larvitar Claw",
+    "ja": "ヨーギラスのツメ",
+    "id": 1799
+  },
+  "wingull-feather": {
+    "en": "Wingull Feather",
+    "ja": "キャモメのはね",
+    "id": 1800
+  },
+  "ralts-dust": {
+    "en": "Ralts Dust",
+    "ja": "ラルトスのおとしもの",
+    "id": 1801
+  },
+  "surskit-syrup": {
+    "en": "Surskit Syrup",
+    "ja": "アメタマのミツ",
+    "id": 1802
+  },
+  "shroomish-spores": {
+    "en": "Shroomish Spores",
+    "ja": "キノココのほうし",
+    "id": 1803
+  },
+  "slakoth-fur": {
+    "en": "Slakoth Fur",
+    "ja": "ナマケロのけ",
+    "id": 1804
+  },
+  "makuhita-sweat": {
+    "en": "Makuhita Sweat",
+    "ja": "マクノシタのあせ",
+    "id": 1805
+  },
+  "azurill-fur": {
+    "en": "Azurill Fur",
+    "ja": "ルリリのけ",
+    "id": 1806
+  },
+  "sableye-gem": {
+    "en": "Sableye Gem",
+    "ja": "ヤミラミのほうせき",
+    "id": 1807
+  },
+  "meditite-sweat": {
+    "en": "Meditite Sweat",
+    "ja": "アサナンのあせ",
+    "id": 1808
+  },
+  "gulpin-mucus": {
+    "en": "Gulpin Mucus",
+    "ja": "ゴクリンのねんえき",
+    "id": 1809
+  },
+  "numel-lava": {
+    "en": "Numel Lava",
+    "ja": "ドンメルのようがん",
+    "id": 1810
+  },
+  "torkoal-coal": {
+    "en": "Torkoal Coal",
+    "ja": "コータスのせきたん",
+    "id": 1811
+  },
+  "spoink-pearl": {
+    "en": "Spoink Pearl",
+    "ja": "バネブーのしんじゅ",
+    "id": 1812
+  },
+  "cacnea-needle": {
+    "en": "Cacnea Needle",
+    "ja": "サボネアのトゲ",
+    "id": 1813
+  },
+  "swablu-fluff": {
+    "en": "Swablu Fluff",
+    "ja": "チルットのはね",
+    "id": 1814
+  },
+  "zangoose-claw": {
+    "en": "Zangoose Claw",
+    "ja": "ザングースのツメ",
+    "id": 1815
+  },
+  "seviper-fang": {
+    "en": "Seviper Fang",
+    "ja": "ハブネークのキバ",
+    "id": 1816
+  },
+  "barboach-slime": {
+    "en": "Barboach Slime",
+    "ja": "ドジョッチのねんえき",
+    "id": 1817
+  },
+  "shuppet-scrap": {
+    "en": "Shuppet Scrap",
+    "ja": "カゲボウズのきれはし",
+    "id": 1818
+  },
+  "tropius-leaf": {
+    "en": "Tropius Leaf",
+    "ja": "トロピウスのはっぱ",
+    "id": 1819
+  },
+  "snorunt-fur": {
+    "en": "Snorunt Fur",
+    "ja": "ユキワラシのけ",
+    "id": 1820
+  },
+  "luvdisc-scales": {
+    "en": "Luvdisc Scales",
+    "ja": "ラブカスのウロコ",
+    "id": 1821
+  },
+  "bagon-scales": {
+    "en": "Bagon Scales",
+    "ja": "タツベイのウロコ",
+    "id": 1822
+  },
+  "starly-feather": {
+    "en": "Starly Feather",
+    "ja": "ムックルのはね",
+    "id": 1823
+  },
+  "kricketot-shell": {
+    "en": "Kricketot Shell",
+    "ja": "コロボーシのぬけがら",
+    "id": 1824
+  },
+  "shinx-fang": {
+    "en": "Shinx Fang",
+    "ja": "コリンクのキバ",
+    "id": 1825
+  },
+  "combee-honey": {
+    "en": "Combee Honey",
+    "ja": "ミツハニーのミツ",
+    "id": 1826
+  },
+  "pachirisu-fur": {
+    "en": "Pachirisu Fur",
+    "ja": "パチリスのけ",
+    "id": 1827
+  },
+  "buizel-fur": {
+    "en": "Buizel Fur",
+    "ja": "ブイゼルのけ",
+    "id": 1828
+  },
+  "shellos-mucus": {
+    "en": "Shellos Mucus",
+    "ja": "カラナクシのねんえき",
+    "id": 1829
+  },
+  "drifloon-gas": {
+    "en": "Drifloon Gas",
+    "ja": "フワンテのガス",
+    "id": 1830
+  },
+  "stunky-fur": {
+    "en": "Stunky Fur",
+    "ja": "スカンプーのけ",
+    "id": 1831
+  },
+  "bronzor-fragment": {
+    "en": "Bronzor Fragment",
+    "ja": "ドーミラーのかけら",
+    "id": 1832
+  },
+  "bonsly-tears": {
+    "en": "Bonsly Tears",
+    "ja": "ウソハチのなみだ",
+    "id": 1833
+  },
+  "happiny-dust": {
+    "en": "Happiny Dust",
+    "ja": "ピンプクのおとしもの",
+    "id": 1834
+  },
+  "spiritomb-fragment": {
+    "en": "Spiritomb Fragment",
+    "ja": "ミカルゲのかけら",
+    "id": 1835
+  },
+  "gible-scales": {
+    "en": "Gible Scales",
+    "ja": "フカマルのウロコ",
+    "id": 1836
+  },
+  "riolu-fur": {
+    "en": "Riolu Fur",
+    "ja": "リオルのけ",
+    "id": 1837
+  },
+  "hippopotas-sand": {
+    "en": "Hippopotas Sand",
+    "ja": "ヒポポタスのすな",
+    "id": 1838
+  },
+  "croagunk-poison": {
+    "en": "Croagunk Poison",
+    "ja": "グレッグルのどくそ",
+    "id": 1839
+  },
+  "finneon-scales": {
+    "en": "Finneon Scales",
+    "ja": "ケイコウオのウロコ",
+    "id": 1840
+  },
+  "snover-berries": {
+    "en": "Snover Berries",
+    "ja": "ユキカブリのみ",
+    "id": 1841
+  },
+  "rotom-sparks": {
+    "en": "Rotom Sparks",
+    "ja": "ロトムのでんき",
+    "id": 1842
+  },
+  "petilil-leaf": {
+    "en": "Petilil Leaf",
+    "ja": "チュリネのはっぱ",
+    "id": 1843
+  },
+  "basculin-fang": {
+    "en": "Basculin Fang",
+    "ja": "バスラオのキバ",
+    "id": 1844
+  },
+  "sandile-claw": {
+    "en": "Sandile Claw",
+    "ja": "メグロコのツメ",
+    "id": 1845
+  },
+  "zorua-fur": {
+    "en": "Zorua Fur",
+    "ja": "ゾロアのけ",
+    "id": 1846
+  },
+  "gothita-eyelash": {
+    "en": "Gothita Eyelash",
+    "ja": "ゴチムのまつげ",
+    "id": 1847
+  },
+  "deerling-hair": {
+    "en": "Deerling Hair",
+    "ja": "シキジカのけ",
+    "id": 1848
+  },
+  "foongus-spores": {
+    "en": "Foongus Spores",
+    "ja": "タマゲタケのほうし",
+    "id": 1849
+  },
+  "alomomola-mucus": {
+    "en": "Alomomola Mucus",
+    "ja": "ママンボウのねんえき",
+    "id": 1850
+  },
+  "tynamo-slime": {
+    "en": "Tynamo Slime",
+    "ja": "シビシラスのねんえき",
+    "id": 1851
+  },
+  "axew-scales": {
+    "en": "Axew Scales",
+    "ja": "キバゴのウロコ",
+    "id": 1852
+  },
+  "cubchoo-fur": {
+    "en": "Cubchoo Fur",
+    "ja": "クマシュンのけ",
+    "id": 1853
+  },
+  "cryogonal-ice": {
+    "en": "Cryogonal Ice",
+    "ja": "フリージオのこおり",
+    "id": 1854
+  },
+  "pawniard-blade": {
+    "en": "Pawniard Blade",
+    "ja": "コマタナのやいば",
+    "id": 1855
+  },
+  "rufflet-feather": {
+    "en": "Rufflet Feather",
+    "ja": "ワシボンのはね",
+    "id": 1856
+  },
+  "deino-scales": {
+    "en": "Deino Scales",
+    "ja": "モノズのウロコ",
+    "id": 1857
+  },
+  "larvesta-fuzz": {
+    "en": "Larvesta Fuzz",
+    "ja": "メラルバのけ",
+    "id": 1858
+  },
+  "fletchling-feather": {
+    "en": "Fletchling Feather",
+    "ja": "ヤヤコマのはね",
+    "id": 1859
+  },
+  "scatterbug-powder": {
+    "en": "Scatterbug Powder",
+    "ja": "コフキムシのこな",
+    "id": 1860
+  },
+  "litleo-tuft": {
+    "en": "Litleo Tuft",
+    "ja": "シシコのたてがみ",
+    "id": 1861
+  },
+  "flabebe-pollen": {
+    "en": "Flabébé Pollen",
+    "ja": "フラベベのかふん",
+    "id": 1862
+  },
+  "skiddo-leaf": {
+    "en": "Skiddo Leaf",
+    "ja": "メェークルのはっぱ",
+    "id": 1863
+  },
+  "skrelp-kelp": {
+    "en": "Skrelp Kelp",
+    "ja": "クズモーのもくず",
+    "id": 1864
+  },
+  "clauncher-claw": {
+    "en": "Clauncher Claw",
+    "ja": "ウデッポウのハサミ",
+    "id": 1865
+  },
+  "hawlucha-down": {
+    "en": "Hawlucha Down",
+    "ja": "ルチャブルのうもう",
+    "id": 1866
+  },
+  "dedenne-fur": {
+    "en": "Dedenne Fur",
+    "ja": "デデンネのけ",
+    "id": 1867
+  },
+  "goomy-goo": {
+    "en": "Goomy Goo",
+    "ja": "ヌメラのねんえき",
+    "id": 1868
+  },
+  "klefki-key": {
+    "en": "Klefki Key",
+    "ja": "クレッフィのかぎ",
+    "id": 1869
+  },
+  "bergmite-ice": {
+    "en": "Bergmite Ice",
+    "ja": "カチコールのこおり",
+    "id": 1870
+  },
+  "noibat-fur": {
+    "en": "Noibat Fur",
+    "ja": "オンバットのけ",
+    "id": 1871
+  },
+  "yungoos-fur": {
+    "en": "Yungoos Fur",
+    "ja": "ヤングースのけ",
+    "id": 1872
+  },
+  "crabrawler-shell": {
+    "en": "Crabrawler Shell",
+    "ja": "マケンカニのから",
+    "id": 1873
+  },
+  "oricorio-feather": {
+    "en": "Oricorio Feather",
+    "ja": "オドリドリのはね",
+    "id": 1874
+  },
+  "rockruff-rock": {
+    "en": "Rockruff Rock",
+    "ja": "イワンコのいわ",
+    "id": 1875
+  },
+  "mareanie-spike": {
+    "en": "Mareanie Spike",
+    "ja": "ヒドイデのトゲ",
+    "id": 1876
+  },
+  "mudbray-mud": {
+    "en": "Mudbray Mud",
+    "ja": "ドロバンコのどろ",
+    "id": 1877
+  },
+  "fomantis-leaf": {
+    "en": "Fomantis Leaf",
+    "ja": "カリキリのはっぱ",
+    "id": 1878
+  },
+  "salandit-gas": {
+    "en": "Salandit Gas",
+    "ja": "ヤトウモリのガス",
+    "id": 1879
+  },
+  "bounsweet-sweat": {
+    "en": "Bounsweet Sweat",
+    "ja": "アマカジのあせ",
+    "id": 1880
+  },
+  "oranguru-fur": {
+    "en": "Oranguru Fur",
+    "ja": "ヤレユータンのけ",
+    "id": 1881
+  },
+  "passimian-fur": {
+    "en": "Passimian Fur",
+    "ja": "ナゲツケサルのけ",
+    "id": 1882
+  },
+  "sandygast-sand": {
+    "en": "Sandygast Sand",
+    "ja": "スナバァのすな",
+    "id": 1883
+  },
+  "komala-claw": {
+    "en": "Komala Claw",
+    "ja": "ネッコアラのツメ",
+    "id": 1884
+  },
+  "mimikyu-scrap": {
+    "en": "Mimikyu Scrap",
+    "ja": "ミミッキュのきれはし",
+    "id": 1885
+  },
+  "bruxish-tooth": {
+    "en": "Bruxish Tooth",
+    "ja": "ハギギシリのは",
+    "id": 1886
+  },
+  "chewtle-claw": {
+    "en": "Chewtle Claw",
+    "ja": "カムカメのツメ",
+    "id": 1887
+  },
+  "skwovet-fur": {
+    "en": "Skwovet Fur",
+    "ja": "ホシガリスのけ",
+    "id": 1888
+  },
+  "arrokuda-scales": {
+    "en": "Arrokuda Scales",
+    "ja": "サシカマスのウロコ",
+    "id": 1889
+  },
+  "rookidee-feather": {
+    "en": "Rookidee Feather",
+    "ja": "ココガラのはね",
+    "id": 1890
+  },
+  "toxel-sparks": {
+    "en": "Toxel Sparks",
+    "ja": "エレズンのでんき",
+    "id": 1891
+  },
+  "falinks-sweat": {
+    "en": "Falinks Sweat",
+    "ja": "タイレーツのあせ",
+    "id": 1892
+  },
+  "cufant-tarnish": {
+    "en": "Cufant Tarnish",
+    "ja": "ゾウドウのさび",
+    "id": 1893
+  },
+  "rolycoly-coal": {
+    "en": "Rolycoly Coal",
+    "ja": "タンドンのせきたん",
+    "id": 1894
+  },
+  "silicobra-sand": {
+    "en": "Silicobra Sand",
+    "ja": "スナヘビのすな",
+    "id": 1895
+  },
+  "indeedee-fur": {
+    "en": "Indeedee Fur",
+    "ja": "イエッサンのけ",
+    "id": 1896
+  },
+  "pincurchin-spines": {
+    "en": "Pincurchin Spines",
+    "ja": "バチンウニのはり",
+    "id": 1897
+  },
+  "snom-thread": {
+    "en": "Snom Thread",
+    "ja": "ユキハミのいと",
+    "id": 1898
+  },
+  "impidimp-hair": {
+    "en": "Impidimp Hair",
+    "ja": "ベロバーのけ",
+    "id": 1899
+  },
+  "applin-juice": {
+    "en": "Applin Juice",
+    "ja": "カジッチュのかじゅう",
+    "id": 1900
+  },
+  "sinistea-chip": {
+    "en": "Sinistea Chip",
+    "ja": "ヤバチャのかけら",
+    "id": 1901
+  },
+  "hatenna-dust": {
+    "en": "Hatenna Dust",
+    "ja": "ミブリムのおとしもの",
+    "id": 1902
+  },
+  "stonjourner-stone": {
+    "en": "Stonjourner Stone",
+    "ja": "イシヘンジンのいわ",
+    "id": 1903
+  },
+  "eiscue-down": {
+    "en": "Eiscue Down",
+    "ja": "コオリッポのうもう",
+    "id": 1904
+  },
+  "dreepy-powder": {
+    "en": "Dreepy Powder",
+    "ja": "ドラメシヤのこな",
+    "id": 1905
+  },
+  "lechonk-hair": {
+    "en": "Lechonk Hair",
+    "ja": "グルトンのけ",
+    "id": 1906
+  },
+  "tarountula-thread": {
+    "en": "Tarountula Thread",
+    "ja": "タマンチュラのいと",
+    "id": 1907
+  },
+  "nymble-claw": {
+    "en": "Nymble Claw",
+    "ja": "マメバッタのツメ",
+    "id": 1908
+  },
+  "rellor-mud": {
+    "en": "Rellor Mud",
+    "ja": "シガロコのどろ",
+    "id": 1909
+  },
+  "greavard-wax": {
+    "en": "Greavard Wax",
+    "ja": "ボチのろう",
+    "id": 1910
+  },
+  "flittle-down": {
+    "en": "Flittle Down",
+    "ja": "ヒラヒナのうもう",
+    "id": 1911
+  },
+  "wiglett-sand": {
+    "en": "Wiglett Sand",
+    "ja": "ウミディグダのすな",
+    "id": 1912
+  },
+  "dondozo-whisker": {
+    "en": "Dondozo Whisker",
+    "ja": "ヘイラッシャのヒゲ",
+    "id": 1913
+  },
+  "veluza-fillet": {
+    "en": "Veluza Fillet",
+    "ja": "ミガルーサのきりみ",
+    "id": 1914
+  },
+  "finizen-mucus": {
+    "en": "Finizen Mucus",
+    "ja": "ナミイルカのねんえき",
+    "id": 1915
+  },
+  "smoliv-oil": {
+    "en": "Smoliv Oil",
+    "ja": "ミニーブのオイル",
+    "id": 1916
+  },
+  "capsakid-seed": {
+    "en": "Capsakid Seed",
+    "ja": "カプサイジのたね",
+    "id": 1917
+  },
+  "tadbulb-mucus": {
+    "en": "Tadbulb Mucus",
+    "ja": "ズピカのねんえき",
+    "id": 1918
+  },
+  "varoom-fume": {
+    "en": "Varoom Fume",
+    "ja": "ブロロンのガス",
+    "id": 1919
+  },
+  "orthworm-tarnish": {
+    "en": "Orthworm Tarnish",
+    "ja": "ミミズズのさび",
+    "id": 1920
+  },
+  "tandemaus-fur": {
+    "en": "Tandemaus Fur",
+    "ja": "ワッカネズミのけ",
+    "id": 1921
+  },
+  "cetoddle-grease": {
+    "en": "Cetoddle Grease",
+    "ja": "アルクジラのあぶら",
+    "id": 1922
+  },
+  "frigibax-scales": {
+    "en": "Frigibax Scales",
+    "ja": "セビエのウロコ",
+    "id": 1923
+  },
+  "tatsugiri-scales": {
+    "en": "Tatsugiri Scales",
+    "ja": "シャリタツのウロコ",
+    "id": 1924
+  },
+  "cyclizar-scales": {
+    "en": "Cyclizar Scales",
+    "ja": "モトトカゲのウロコ",
+    "id": 1925
+  },
+  "pawmi-fur": {
+    "en": "Pawmi Fur",
+    "ja": "パモのけ",
+    "id": 1926
+  },
+  "wattrel-feather": {
+    "en": "Wattrel Feather",
+    "ja": "カイデンのはね",
+    "id": 1927
+  },
+  "bombirdier-feather": {
+    "en": "Bombirdier Feather",
+    "ja": "オトシドリのはね",
+    "id": 1928
+  },
+  "squawkabilly-feather": {
+    "en": "Squawkabilly Feather",
+    "ja": "イキリンコのはね",
+    "id": 1929
+  },
+  "flamigo-down": {
+    "en": "Flamigo Down",
+    "ja": "カラミンゴのうもう",
+    "id": 1930
+  },
+  "klawf-claw": {
+    "en": "Klawf Claw",
+    "ja": "ガケガニのハサミ",
+    "id": 1931
+  },
+  "nacli-salt": {
+    "en": "Nacli Salt",
+    "ja": "コジオのしお",
+    "id": 1932
+  },
+  "glimmet-crystal": {
+    "en": "Glimmet Crystal",
+    "ja": "キラーメのけっしょう",
+    "id": 1933
+  },
+  "shroodle-ink": {
+    "en": "Shroodle Ink",
+    "ja": "シルシュルーのインク",
+    "id": 1934
+  },
+  "fidough-fur": {
+    "en": "Fidough Fur",
+    "ja": "パピモッチのけ",
+    "id": 1935
+  },
+  "maschiff-fang": {
+    "en": "Maschiff Fang",
+    "ja": "オラチフのキバ",
+    "id": 1936
+  },
+  "bramblin-twig": {
+    "en": "Bramblin Twig",
+    "ja": "アノクサのえだ",
+    "id": 1937
+  },
+  "gimmighoul-coin": {
+    "en": "Gimmighoul Coin",
+    "ja": "コレクレーのコイン",
+    "id": 1938
+  },
+  "tinkatink-hair": {
+    "en": "Tinkatink Hair",
+    "ja": "カヌチャンのけ",
+    "id": 1939
+  },
+  "charcadet-soot": {
+    "en": "Charcadet Soot",
+    "ja": "カルボウのすす",
+    "id": 1940
+  },
+  "toedscool-flaps": {
+    "en": "Toedscool Flaps",
+    "ja": "ノノクラゲのヒラヒラ",
+    "id": 1941
+  },
+  "wooper-slime": {
+    "en": "Wooper Slime",
+    "ja": "ウパーのねんえき",
+    "id": 1942
+  },
+  "tm101": {
+    "en": "TM101",
+    "ja": "わざマシン１０１",
+    "id": 1944
+  },
+  "tm102": {
+    "en": "TM102",
+    "ja": "わざマシン１０２",
+    "id": 1945
+  },
+  "tm103": {
+    "en": "TM103",
+    "ja": "わざマシン１０３",
+    "id": 1946
+  },
+  "tm104": {
+    "en": "TM104",
+    "ja": "わざマシン１０４",
+    "id": 1947
+  },
+  "tm105": {
+    "en": "TM105",
+    "ja": "わざマシン１０５",
+    "id": 1948
+  },
+  "tm106": {
+    "en": "TM106",
+    "ja": "わざマシン１０６",
+    "id": 1949
+  },
+  "tm107": {
+    "en": "TM107",
+    "ja": "わざマシン１０７",
+    "id": 1950
+  },
+  "tm108": {
+    "en": "TM108",
+    "ja": "わざマシン１０８",
+    "id": 1951
+  },
+  "tm109": {
+    "en": "TM109",
+    "ja": "わざマシン１０９",
+    "id": 1952
+  },
+  "tm110": {
+    "en": "TM110",
+    "ja": "わざマシン１１０",
+    "id": 1953
+  },
+  "tm111": {
+    "en": "TM111",
+    "ja": "わざマシン１１１",
+    "id": 1954
+  },
+  "tm112": {
+    "en": "TM112",
+    "ja": "わざマシン１１２",
+    "id": 1955
+  },
+  "tm113": {
+    "en": "TM113",
+    "ja": "わざマシン１１３",
+    "id": 1956
+  },
+  "tm114": {
+    "en": "TM114",
+    "ja": "わざマシン１１４",
+    "id": 1957
+  },
+  "tm115": {
+    "en": "TM115",
+    "ja": "わざマシン１１５",
+    "id": 1958
+  },
+  "tm116": {
+    "en": "TM116",
+    "ja": "わざマシン１１６",
+    "id": 1959
+  },
+  "tm117": {
+    "en": "TM117",
+    "ja": "わざマシン１１７",
+    "id": 1960
+  },
+  "tm118": {
+    "en": "TM118",
+    "ja": "わざマシン１１８",
+    "id": 1961
+  },
+  "tm119": {
+    "en": "TM119",
+    "ja": "わざマシン１１９",
+    "id": 1962
+  },
+  "tm120": {
+    "en": "TM120",
+    "ja": "わざマシン１２０",
+    "id": 1963
+  },
+  "tm121": {
+    "en": "TM121",
+    "ja": "わざマシン１２１",
+    "id": 1964
+  },
+  "tm122": {
+    "en": "TM122",
+    "ja": "わざマシン１２２",
+    "id": 1965
+  },
+  "tm123": {
+    "en": "TM123",
+    "ja": "わざマシン１２３",
+    "id": 1966
+  },
+  "tm124": {
+    "en": "TM124",
+    "ja": "わざマシン１２４",
+    "id": 1967
+  },
+  "tm125": {
+    "en": "TM125",
+    "ja": "わざマシン１２５",
+    "id": 1968
+  },
+  "tm126": {
+    "en": "TM126",
+    "ja": "わざマシン１２６",
+    "id": 1969
+  },
+  "tm127": {
+    "en": "TM127",
+    "ja": "わざマシン１２７",
+    "id": 1970
+  },
+  "tm128": {
+    "en": "TM128",
+    "ja": "わざマシン１２８",
+    "id": 1971
+  },
+  "tm129": {
+    "en": "TM129",
+    "ja": "わざマシン１２９",
+    "id": 1972
+  },
+  "tm130": {
+    "en": "TM130",
+    "ja": "わざマシン１３０",
+    "id": 1973
+  },
+  "tm131": {
+    "en": "TM131",
+    "ja": "わざマシン１３１",
+    "id": 1974
+  },
+  "tm132": {
+    "en": "TM132",
+    "ja": "わざマシン１３２",
+    "id": 1975
+  },
+  "tm133": {
+    "en": "TM133",
+    "ja": "わざマシン１３３",
+    "id": 1976
+  },
+  "tm134": {
+    "en": "TM134",
+    "ja": "わざマシン１３４",
+    "id": 1977
+  },
+  "tm135": {
+    "en": "TM135",
+    "ja": "わざマシン１３５",
+    "id": 1978
+  },
+  "tm136": {
+    "en": "TM136",
+    "ja": "わざマシン１３６",
+    "id": 1979
+  },
+  "tm137": {
+    "en": "TM137",
+    "ja": "わざマシン１３７",
+    "id": 1980
+  },
+  "tm138": {
+    "en": "TM138",
+    "ja": "わざマシン１３８",
+    "id": 1981
+  },
+  "tm139": {
+    "en": "TM139",
+    "ja": "わざマシン１３９",
+    "id": 1982
+  },
+  "tm140": {
+    "en": "TM140",
+    "ja": "わざマシン１４０",
+    "id": 1983
+  },
+  "tm141": {
+    "en": "TM141",
+    "ja": "わざマシン１４１",
+    "id": 1984
+  },
+  "tm142": {
+    "en": "TM142",
+    "ja": "わざマシン１４２",
+    "id": 1985
+  },
+  "tm143": {
+    "en": "TM143",
+    "ja": "わざマシン１４３",
+    "id": 1986
+  },
+  "tm144": {
+    "en": "TM144",
+    "ja": "わざマシン１４４",
+    "id": 1987
+  },
+  "tm145": {
+    "en": "TM145",
+    "ja": "わざマシン１４５",
+    "id": 1988
+  },
+  "tm146": {
+    "en": "TM146",
+    "ja": "わざマシン１４６",
+    "id": 1989
+  },
+  "tm147": {
+    "en": "TM147",
+    "ja": "わざマシン１４７",
+    "id": 1990
+  },
+  "tm148": {
+    "en": "TM148",
+    "ja": "わざマシン１４８",
+    "id": 1991
+  },
+  "tm149": {
+    "en": "TM149",
+    "ja": "わざマシン１４９",
+    "id": 1992
+  },
+  "tm150": {
+    "en": "TM150",
+    "ja": "わざマシン１５０",
+    "id": 1993
+  },
+  "tm151": {
+    "en": "TM151",
+    "ja": "わざマシン１５１",
+    "id": 1994
+  },
+  "tm152": {
+    "en": "TM152",
+    "ja": "わざマシン１５２",
+    "id": 1995
+  },
+  "tm153": {
+    "en": "TM153",
+    "ja": "わざマシン１５３",
+    "id": 1996
+  },
+  "tm154": {
+    "en": "TM154",
+    "ja": "わざマシン１５４",
+    "id": 1997
+  },
+  "tm155": {
+    "en": "TM155",
+    "ja": "わざマシン１５５",
+    "id": 1998
+  },
+  "tm156": {
+    "en": "TM156",
+    "ja": "わざマシン１５６",
+    "id": 1999
+  },
+  "tm157": {
+    "en": "TM157",
+    "ja": "わざマシン１５７",
+    "id": 2000
+  },
+  "tm158": {
+    "en": "TM158",
+    "ja": "わざマシン１５８",
+    "id": 2001
+  },
+  "tm159": {
+    "en": "TM159",
+    "ja": "わざマシン１５９",
+    "id": 2002
+  },
+  "tm160": {
+    "en": "TM160",
+    "ja": "わざマシン１６０",
+    "id": 2003
+  },
+  "tm161": {
+    "en": "TM161",
+    "ja": "わざマシン１６１",
+    "id": 2004
+  },
+  "tm162": {
+    "en": "TM162",
+    "ja": "わざマシン１６２",
+    "id": 2005
+  },
+  "tm163": {
+    "en": "TM163",
+    "ja": "わざマシン１６３",
+    "id": 2006
+  },
+  "tm164": {
+    "en": "TM164",
+    "ja": "わざマシン１６４",
+    "id": 2007
+  },
+  "tm165": {
+    "en": "TM165",
+    "ja": "わざマシン１６５",
+    "id": 2008
+  },
+  "tm166": {
+    "en": "TM166",
+    "ja": "わざマシン１６６",
+    "id": 2009
+  },
+  "tm167": {
+    "en": "TM167",
+    "ja": "わざマシン１６７",
+    "id": 2010
+  },
+  "tm168": {
+    "en": "TM168",
+    "ja": "わざマシン１６８",
+    "id": 2011
+  },
+  "tm169": {
+    "en": "TM169",
+    "ja": "わざマシン１６９",
+    "id": 2012
+  },
+  "tm170": {
+    "en": "TM170",
+    "ja": "わざマシン１７０",
+    "id": 2013
+  },
+  "tm171": {
+    "en": "TM171",
+    "ja": "わざマシン１７１",
+    "id": 2014
+  },
+  "picnic-set": {
+    "en": "Picnic Set",
+    "ja": "ピクニックセット",
+    "id": 2015
+  },
+  "academy-bottle": {
+    "en": "Academy Bottle",
+    "ja": "スクールボトル",
+    "id": 2016
+  },
+  "polka-dot-bottle": {
+    "en": "Polka-Dot Bottle",
+    "ja": "みずたまボトル",
+    "id": 2018
+  },
+  "striped-bottle": {
+    "en": "Striped Bottle",
+    "ja": "ストライプボトル",
+    "id": 2019
+  },
+  "diamond-bottle": {
+    "en": "Diamond Bottle",
+    "ja": "ダイヤボトル",
+    "id": 2020
+  },
+  "academy-cup": {
+    "en": "Academy Cup",
+    "ja": "スクールカップ",
+    "id": 2021
+  },
+  "striped-cup": {
+    "en": "Striped Cup",
+    "ja": "たてストライプカップ",
+    "id": 2023
+  },
+  "polka-dot-cup": {
+    "en": "Polka-Dot Cup",
+    "ja": "みずたまカップ",
+    "id": 2024
+  },
+  "flower-pattern-cup": {
+    "en": "Flower Pattern Cup",
+    "ja": "フラワーカップ",
+    "id": 2025
+  },
+  "academy-tablecloth": {
+    "en": "Academy Tablecloth",
+    "ja": "スクールクロス",
+    "id": 2026
+  },
+  "whimsical-tablecloth": {
+    "en": "Whimsical Tablecloth",
+    "ja": "ファンシークロス",
+    "id": 2028
+  },
+  "leafy-tablecloth": {
+    "en": "Leafy Tablecloth",
+    "ja": "ネイチャークロス",
+    "id": 2029
+  },
+  "spooky-tablecloth": {
+    "en": "Spooky Tablecloth",
+    "ja": "うらめしクロス",
+    "id": 2030
+  },
+  "academy-ball": {
+    "en": "Academy Ball",
+    "ja": "スクールボール",
+    "id": 2031
+  },
+  "marill-ball": {
+    "en": "Marill Ball",
+    "ja": "マリルボール",
+    "id": 2033
+  },
+  "yarn-ball": {
+    "en": "Yarn Ball",
+    "ja": "けいとボール",
+    "id": 2034
+  },
+  "cyber-ball": {
+    "en": "Cyber Ball",
+    "ja": "ゲーミングボール",
+    "id": 2035
+  },
+  "gold-pick": {
+    "en": "Gold Pick",
+    "ja": "ゴールドピック",
+    "id": 2036
+  },
+  "silver-pick": {
+    "en": "Silver Pick",
+    "ja": "シルバーピック",
+    "id": 2037
+  },
+  "red-flag-pick": {
+    "en": "Red-Flag Pick",
+    "ja": "あかいはたピック",
+    "id": 2038
+  },
+  "blue-flag-pick": {
+    "en": "Blue-Flag Pick",
+    "ja": "あおいはたピック",
+    "id": 2039
+  },
+  "pika-pika-pick": {
+    "en": "Pika-Pika Pick",
+    "ja": "ピカピカピック",
+    "id": 2040
+  },
+  "winking-pika-pick": {
+    "en": "Winking Pika Pick",
+    "ja": "パチピカピック",
+    "id": 2041
+  },
+  "vee-vee-pick": {
+    "en": "Vee-Vee Pick",
+    "ja": "ブイブイピック",
+    "id": 2042
+  },
+  "smiling-vee-pick": {
+    "en": "Smiling Vee Pick",
+    "ja": "ニコブイピック",
+    "id": 2043
+  },
+  "blue-poke-ball-pick": {
+    "en": "Blue Poké Ball Pick",
+    "ja": "あおボールピック",
+    "id": 2044
+  },
+  "auspicious-armor": {
+    "en": "Auspicious Armor",
+    "ja": "イワイノヨロイ",
+    "id": 2045
+  },
+  "leaders-crest": {
+    "en": "Leader’s Crest",
+    "ja": "かしらのしるし",
+    "id": 2046
+  },
+  "pink-bottle": {
+    "en": "Pink Bottle",
+    "ja": "ピンクボトル",
+    "id": 2047
+  },
+  "blue-bottle": {
+    "en": "Blue Bottle",
+    "ja": "ブルーボトル",
+    "id": 2048
+  },
+  "yellow-bottle": {
+    "en": "Yellow Bottle",
+    "ja": "イエローボトル",
+    "id": 2049
+  },
+  "steel-bottle-r": {
+    "en": "Steel Bottle (R)",
+    "ja": "Rステンレスボトル",
+    "id": 2050
+  },
+  "steel-bottle-y": {
+    "en": "Steel Bottle (Y)",
+    "ja": "Yステンレスボトル",
+    "id": 2051
+  },
+  "steel-bottle-b": {
+    "en": "Steel Bottle (B)",
+    "ja": "Bステンレスボトル",
+    "id": 2052
+  },
+  "silver-bottle": {
+    "en": "Silver Bottle",
+    "ja": "シルバーチタンボトル",
+    "id": 2053
+  },
+  "barred-cup": {
+    "en": "Barred Cup",
+    "ja": "よこストライプカップ",
+    "id": 2054
+  },
+  "diamond-pattern-cup": {
+    "en": "Diamond Pattern Cup",
+    "ja": "ダイヤカップ",
+    "id": 2055
+  },
+  "fire-pattern-cup": {
+    "en": "Fire Pattern Cup",
+    "ja": "ファイヤーカップ",
+    "id": 2056
+  },
+  "pink-cup": {
+    "en": "Pink Cup",
+    "ja": "ピンクカップ",
+    "id": 2057
+  },
+  "blue-cup": {
+    "en": "Blue Cup",
+    "ja": "ブルーカップ",
+    "id": 2058
+  },
+  "yellow-cup": {
+    "en": "Yellow Cup",
+    "ja": "イエローカップ",
+    "id": 2059
+  },
+  "pikachu-cup": {
+    "en": "Pikachu Cup",
+    "ja": "ピカチュウカップ",
+    "id": 2060
+  },
+  "eevee-cup": {
+    "en": "Eevee Cup",
+    "ja": "イーブイカップ",
+    "id": 2061
+  },
+  "slowpoke-cup": {
+    "en": "Slowpoke Cup",
+    "ja": "ヤドンカップ",
+    "id": 2062
+  },
+  "silver-cup": {
+    "en": "Silver Cup",
+    "ja": "シルバーチタンカップ",
+    "id": 2063
+  },
+  "exercise-ball": {
+    "en": "Exercise Ball",
+    "ja": "バランスボール",
+    "id": 2064
+  },
+  "plaid-tablecloth-y": {
+    "en": "Plaid Tablecloth (Y)",
+    "ja": "きいろチェッククロス",
+    "id": 2065
+  },
+  "plaid-tablecloth-b": {
+    "en": "Plaid Tablecloth (B)",
+    "ja": "あおチェッククロス",
+    "id": 2066
+  },
+  "plaid-tablecloth-r": {
+    "en": "Plaid Tablecloth (R)",
+    "ja": "あかチェッククロス",
+    "id": 2067
+  },
+  "bw-grass-tablecloth": {
+    "en": "B&W Grass Tablecloth",
+    "ja": "くさむらモノクロス",
+    "id": 2068
+  },
+  "battle-tablecloth": {
+    "en": "Battle Tablecloth",
+    "ja": "しょうぶクロス",
+    "id": 2069
+  },
+  "monstrous-tablecloth": {
+    "en": "Monstrous Tablecloth",
+    "ja": "かいじゅうクロス",
+    "id": 2070
+  },
+  "striped-tablecloth": {
+    "en": "Striped Tablecloth",
+    "ja": "ストライプクロス",
+    "id": 2071
+  },
+  "diamond-tablecloth": {
+    "en": "Diamond Tablecloth",
+    "ja": "ダイヤクロス",
+    "id": 2072
+  },
+  "polka-dot-tablecloth": {
+    "en": "Polka-Dot Tablecloth",
+    "ja": "みずたまクロス",
+    "id": 2073
+  },
+  "lilac-tablecloth": {
+    "en": "Lilac Tablecloth",
+    "ja": "パープルクロス",
+    "id": 2074
+  },
+  "mint-tablecloth": {
+    "en": "Mint Tablecloth",
+    "ja": "ミントクロス",
+    "id": 2075
+  },
+  "peach-tablecloth": {
+    "en": "Peach Tablecloth",
+    "ja": "ベージュクロス",
+    "id": 2076
+  },
+  "yellow-tablecloth": {
+    "en": "Yellow Tablecloth",
+    "ja": "イエロークロス",
+    "id": 2077
+  },
+  "blue-tablecloth": {
+    "en": "Blue Tablecloth",
+    "ja": "ブルークロス",
+    "id": 2078
+  },
+  "pink-tablecloth": {
+    "en": "Pink Tablecloth",
+    "ja": "ピンククロス",
+    "id": 2079
+  },
+  "gold-bottle": {
+    "en": "Gold Bottle",
+    "ja": "ゴールドチタンボトル",
+    "id": 2080
+  },
+  "bronze-bottle": {
+    "en": "Bronze Bottle",
+    "ja": "ブロンズチタンボトル",
+    "id": 2081
+  },
+  "gold-cup": {
+    "en": "Gold Cup",
+    "ja": "ゴールドチタンカップ",
+    "id": 2082
+  },
+  "bronze-cup": {
+    "en": "Bronze Cup",
+    "ja": "ブロンズチタンカップ",
+    "id": 2083
+  },
+  "green-poke-ball-pick": {
+    "en": "Green Poké Ball Pick",
+    "ja": "みどりボールピック",
+    "id": 2084
+  },
+  "red-poke-ball-pick": {
+    "en": "Red Poké Ball Pick",
+    "ja": "あかボールピック",
+    "id": 2085
+  },
+  "party-sparkler-pick": {
+    "en": "Party Sparkler Pick",
+    "ja": "おいわいはなびピック",
+    "id": 2086
+  },
+  "heroic-sword-pick": {
+    "en": "Heroic Sword Pick",
+    "ja": "ゆうしゃのけんピック",
+    "id": 2087
+  },
+  "magical-star-pick": {
+    "en": "Magical Star Pick",
+    "ja": "マジカルスターピック",
+    "id": 2088
+  },
+  "magical-heart-pick": {
+    "en": "Magical Heart Pick",
+    "ja": "マジカルハートピック",
+    "id": 2089
+  },
+  "parasol-pick": {
+    "en": "Parasol Pick",
+    "ja": "パラソルピック",
+    "id": 2090
+  },
+  "blue-sky-flower-pick": {
+    "en": "Blue-Sky Flower Pick",
+    "ja": "あおぞらおはなピック",
+    "id": 2091
+  },
+  "sunset-flower-pick": {
+    "en": "Sunset Flower Pick",
+    "ja": "ゆうやけおはなピック",
+    "id": 2092
+  },
+  "sunrise-flower-pick": {
+    "en": "Sunrise Flower Pick",
+    "ja": "あさやけおはなピック",
+    "id": 2093
+  },
+  "blue-dish": {
+    "en": "Blue Dish",
+    "ja": "ブループレート",
+    "id": 2094
+  },
+  "green-dish": {
+    "en": "Green Dish",
+    "ja": "グリーンプレート",
+    "id": 2095
+  },
+  "orange-dish": {
+    "en": "Orange Dish",
+    "ja": "オレンジプレート",
+    "id": 2096
+  },
+  "red-dish": {
+    "en": "Red Dish",
+    "ja": "レッドプレート",
+    "id": 2097
+  },
+  "white-dish": {
+    "en": "White Dish",
+    "ja": "ホワイトプレート",
+    "id": 2098
+  },
+  "yellow-dish": {
+    "en": "Yellow Dish",
+    "ja": "イエロープレート",
+    "id": 2099
+  },
+  "roto-stick": {
+    "en": "Roto-Stick",
+    "ja": "ロトりぼう",
+    "id": 2100
+  },
+  "teal-style-card": {
+    "en": "Teal Style Card",
+    "ja": "おしゃれカードみどり",
+    "id": 2101
+  },
+  "teal-mask": {
+    "en": "Teal Mask",
+    "ja": "みどりのめん",
+    "id": 2102
+  },
+  "glimmering-charm": {
+    "en": "Glimmering Charm",
+    "ja": "きらめくおまもり",
+    "id": 2103
+  },
+  "crystal-cluster": {
+    "en": "Crystal Cluster",
+    "ja": "けっしょうのかけら",
+    "id": 2104
+  },
+  "fairy-feather": {
+    "en": "Fairy Feather",
+    "ja": "ようせいのハネ",
+    "id": 2105
+  },
+  "wellspring-mask": {
+    "en": "Wellspring Mask",
+    "ja": "いどのめん",
+    "id": 2106
+  },
+  "hearthflame-mask": {
+    "en": "Hearthflame Mask",
+    "ja": "かまどのめん",
+    "id": 2107
+  },
+  "cornerstone-mask": {
+    "en": "Cornerstone Mask",
+    "ja": "いしずえのめん",
+    "id": 2108
+  },
+  "syrupy-apple": {
+    "en": "Syrupy Apple",
+    "ja": "みついりりんご",
+    "id": 2109
+  },
+  "unremarkable-teacup": {
+    "en": "Unremarkable Teacup",
+    "ja": "ボンサクのちゃわん",
+    "id": 2110
+  },
+  "masterpiece-teacup": {
+    "en": "Masterpiece Teacup",
+    "ja": "ケッサクのちゃわん",
+    "id": 2111
+  },
+  "health-mochi": {
+    "en": "Health Mochi",
+    "ja": "たいりょくのもち",
+    "id": 2112
+  },
+  "muscle-mochi": {
+    "en": "Muscle Mochi",
+    "ja": "きんりょくのもち",
+    "id": 2113
+  },
+  "resist-mochi": {
+    "en": "Resist Mochi",
+    "ja": "ていこうのもち",
+    "id": 2114
+  },
+  "genius-mochi": {
+    "en": "Genius Mochi",
+    "ja": "ちりょくのもち",
+    "id": 2115
+  },
+  "clever-mochi": {
+    "en": "Clever Mochi",
+    "ja": "せいしんのもち",
+    "id": 2116
+  },
+  "swift-mochi": {
+    "en": "Swift Mochi",
+    "ja": "しゅんぱつのもち",
+    "id": 2117
+  },
+  "fresh-start-mochi": {
+    "en": "Fresh-Start Mochi",
+    "ja": "まっさらもち",
+    "id": 2118
+  },
+  "ekans-fang": {
+    "en": "Ekans Fang",
+    "ja": "アーボのきば",
+    "id": 2119
+  },
+  "sandshrew-claw": {
+    "en": "Sandshrew Claw",
+    "ja": "サンドのツメ",
+    "id": 2120
+  },
+  "cleffa-fur": {
+    "en": "Cleffa Fur",
+    "ja": "ピィのけ",
+    "id": 2121
+  },
+  "vulpix-fur": {
+    "en": "Vulpix Fur",
+    "ja": "ロコンのけ",
+    "id": 2122
+  },
+  "poliwag-slime": {
+    "en": "Poliwag Slime",
+    "ja": "ニョロモのめんえき",
+    "id": 2123
+  },
+  "bellsprout-vine": {
+    "en": "Bellsprout Vine",
+    "ja": "マダツボミのツル",
+    "id": 2124
+  },
+  "geodude-fragment": {
+    "en": "Geodude Fragment",
+    "ja": "イシツブテのかけら",
+    "id": 2125
+  },
+  "koffing-gas": {
+    "en": "Koffing Gas",
+    "ja": "ドガースのガス",
+    "id": 2126
+  },
+  "munchlax-fang": {
+    "en": "Munchlax Fang",
+    "ja": "ゴンベのキバ",
+    "id": 2127
+  },
+  "sentret-fur": {
+    "en": "Sentret Fur",
+    "ja": "オタチのけ",
+    "id": 2128
+  },
+  "hoothoot-feather": {
+    "en": "Hoothoot Feather",
+    "ja": "ホーホーのはね",
+    "id": 2129
+  },
+  "spinarak-thread": {
+    "en": "Spinarak Thread",
+    "ja": "イトマルのいと",
+    "id": 2130
+  },
+  "aipom-hair": {
+    "en": "Aipom Hair",
+    "ja": "エイパムのけ",
+    "id": 2131
+  },
+  "yanma-spike": {
+    "en": "Yanma Spike",
+    "ja": "ヤンヤンマのトゲ",
+    "id": 2132
+  },
+  "gligar-fang": {
+    "en": "Gligar Fang",
+    "ja": "グライガーのキバ",
+    "id": 2133
+  },
+  "slugma-lava": {
+    "en": "Slugma Lava",
+    "ja": "マグマッグのようがん",
+    "id": 2134
+  },
+  "swinub-hair": {
+    "en": "Swinub Hair",
+    "ja": "ウリムーのけ",
+    "id": 2135
+  },
+  "poochyena-fang": {
+    "en": "Poochyena Fang",
+    "ja": "ポチエナのキバ",
+    "id": 2136
+  },
+  "lotad-leaf": {
+    "en": "Lotad Leaf",
+    "ja": "ハスボーのはっぱ",
+    "id": 2137
+  },
+  "seedot-stem": {
+    "en": "Seedot Stem",
+    "ja": "タネボーのえだ",
+    "id": 2138
+  },
+  "nosepass-fragment": {
+    "en": "Nosepass Fragment",
+    "ja": "ノズパスのかけら",
+    "id": 2139
+  },
+  "volbeat-fluid": {
+    "en": "Volbeat Fluid",
+    "ja": "バルビートのしる",
+    "id": 2140
+  },
+  "illumise-fluid": {
+    "en": "Illumise Fluid",
+    "ja": "イルミーゼのしる",
+    "id": 2141
+  },
+  "corphish-shell": {
+    "en": "Corphish Shell",
+    "ja": "ヘイガニのから",
+    "id": 2142
+  },
+  "feebas-scales": {
+    "en": "Feebas Scales",
+    "ja": "ヒンバスのうろこ",
+    "id": 2143
+  },
+  "duskull-fragment": {
+    "en": "Duskull Fragment",
+    "ja": "ヨマワルのかけら",
+    "id": 2144
+  },
+  "chingling-fragment": {
+    "en": "Chingling Fragment",
+    "ja": "リーシャンのかけら",
+    "id": 2145
+  },
+  "timburr-sweat": {
+    "en": "Timburr Sweat",
+    "ja": "ドッコラーのあせ",
+    "id": 2146
+  },
+  "sewaddle-leaf": {
+    "en": "Sewaddle Leaf",
+    "ja": "クルミルのはっぱ",
+    "id": 2147
+  },
+  "ducklett-feather": {
+    "en": "Ducklett Feather",
+    "ja": "コアルヒーのはね",
+    "id": 2148
+  },
+  "litwick-soot": {
+    "en": "Litwick Soot",
+    "ja": "ヒトモシのすす",
+    "id": 2149
+  },
+  "mienfoo-claw": {
+    "en": "Mienfoo Claw",
+    "ja": "コジョフーのツメ",
+    "id": 2150
+  },
+  "vullaby-feather": {
+    "en": "Vullaby Feather",
+    "ja": "バルチャイのはね",
+    "id": 2151
+  },
+  "carbink-jewel": {
+    "en": "Carbink Jewel",
+    "ja": "メレシーのほうせき",
+    "id": 2152
+  },
+  "phantump-twig": {
+    "en": "Phantump Twig",
+    "ja": "ボクレーのえだ",
+    "id": 2153
+  },
+  "grubbin-thread": {
+    "en": "Grubbin Thread",
+    "ja": "アゴジムシのいと",
+    "id": 2154
+  },
+  "cutiefly-powder": {
+    "en": "Cutiefly Powder",
+    "ja": "アブリーのこな",
+    "id": 2155
+  },
+  "jangmo-o-scales": {
+    "en": "Jangmo-o Scales",
+    "ja": "ジャラコのウロコ",
+    "id": 2156
+  },
+  "cramorant-down": {
+    "en": "Cramorant Down",
+    "ja": "ウッウのうもう",
+    "id": 2157
+  },
+  "morpeko-snack": {
+    "en": "Morpeko Snack",
+    "ja": "モルペコのたね",
+    "id": 2158
+  },
+  "poltchageist-powder": {
+    "en": "Poltchageist Powder",
+    "ja": "チャデスのこな",
+    "id": 2159
+  },
+  "linking-cord": {
+    "en": "Linking Cord",
+    "ja": "つながりのヒモ",
+    "id": 2160
   },
   "chesnaughtite": {
     "en": "Chesnaughtite",

@@ -15,6 +15,7 @@
 - `games/progression-gates.json` — 交換・転送・コンテスト施設の進行度解放条件（手書き。`scripts/validate-game-compatibility.mjs` が検証）
 - `abilities/` — 特性データの正本
 - `mappings/` — リボン・あかし・ボール・性格等の英日マッピング正本
+- `mappings/pokemon-genera.json` — 全国図鑑1〜1025のポケモンの分類名の英日対比（`scripts/fetch-pokemon-genera.py` で生成）
 - `mappings/venues.json` — 配布場所のスラッグ・表示名・分類の正本
 - `mappings/form-image-suffixes.json` — 姿名 → 画像ファイル名の ASCII サフィックス（日本語→ASCII。content-hub ADR 0020）
 - `ribbons/catalog.json` — リボン・あかし完全カタログの正本（`mappings/ribbons.json` は EN→JA 対訳（配布データ用）で catalog のサブセット。消費者: ribbon-tracker `scripts/generate-ribbons.mjs`）

@@ -4889,6 +4889,10 @@
       "games": [
         "home"
       ],
+      "originGame": [
+        "sword",
+        "shield"
+      ],
       "eventName": "ゼラオラ勝利記念！①",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2020-06-30",
@@ -4933,6 +4937,10 @@
       "pokemonName": "メルメタル",
       "games": [
         "home"
+      ],
+      "originGame": [
+        "sword",
+        "shield"
       ],
       "eventName": "『Pokémon GO』連携記念",
       "distributionMethod": "プレゼントボックス",
@@ -5337,6 +5345,10 @@
       "games": [
         "home"
       ],
+      "originGame": [
+        "sword",
+        "shield"
+      ],
       "eventName": "スマホ版　Ver.1.4.0　リリース記念②",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2021-06-17",
@@ -5381,6 +5393,10 @@
       "pokemonName": "フシギダネ",
       "games": [
         "home"
+      ],
+      "originGame": [
+        "sword",
+        "shield"
       ],
       "eventName": "スマホ版　Ver.1.4.0　リリース記念①",
       "distributionMethod": "プレゼントボックス",

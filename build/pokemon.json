@@ -29538,6 +29538,7 @@
     "gameIds": [
       "home"
     ],
+    "originGame": "ソード, シールド",
     "eventName": "ゼラオラ勝利記念！①",
     "distributionMethod": "プレゼントボックス",
     "startDate": "2020-06-30",
@@ -29578,6 +29579,7 @@
     "gameIds": [
       "home"
     ],
+    "originGame": "ソード, シールド",
     "eventName": "『Pokémon GO』連携記念",
     "distributionMethod": "プレゼントボックス",
     "startDate": "2020-11-11",
@@ -29955,6 +29957,7 @@
     "gameIds": [
       "home"
     ],
+    "originGame": "ソード, シールド",
     "eventName": "スマホ版　Ver.1.4.0　リリース記念②",
     "distributionMethod": "プレゼントボックス",
     "startDate": "2021-06-17",
@@ -29997,6 +30000,7 @@
     "gameIds": [
       "home"
     ],
+    "originGame": "ソード, シールド",
     "eventName": "スマホ版　Ver.1.4.0　リリース記念①",
     "distributionMethod": "プレゼントボックス",
     "startDate": "2021-06-17",
@@ -34215,6 +34219,7 @@
     "gameIds": [
       "home"
     ],
+    "originGame": "Pokémon LEGENDS Z-A",
     "eventName": "『Pokémon LEGENDS Z-A』連携記念！①",
     "distributionMethod": "プレゼントボックス",
     "startDate": "2026-04-03",

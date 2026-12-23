@@ -24162,6 +24162,18 @@
     "eventName": "『ポケットモンスター サン・ムーン 特別体験版』サトシゲッコウガ",
     "distributionMethod": "SM体験版",
     "startDate": "2016-11-18",
+    "entryClosed": {
+      "reason": "software-unavailable",
+      "closedOn": "2023-03-28",
+      "checkedAt": "2026-12-23",
+      "note": "体験版の新規ダウンロードは終了しました。導入済みの本体からは、いまも本編へ送れます。",
+      "references": [
+        {
+          "url": "https://support.nintendo.com/jp/information/2022/0216.html",
+          "label": "任天堂: ニンテンドーeショップサービス終了に関するお知らせ（体験版は2023年3月28日午前9時以降、再ダウンロードも含めて不可）"
+        }
+      ]
+    },
     "ot": {
       "JPN": "サトシ",
       "ENG": "Ash",
@@ -26104,6 +26116,17 @@
     "eventName": "2022 International Challenge April",
     "distributionMethod": "大会参加賞",
     "startDate": "2022-04-18",
+    "entryClosed": {
+      "reason": "event-ended",
+      "checkedAt": "2026-12-23",
+      "note": "大会が終了したため、これから参加して受け取ることはできません。",
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/info/2022/01/220114_e01.html",
+          "label": "ポケモン公式: 「ポケモンジャパンチャンピオンシップス2022」開催決定（2022年2月・3月・4月のインターネット大会の参加者にガラル三鳥の色違いをプレゼント）"
+        }
+      ]
+    },
     "ot": {
       "JPN": "ヨロイ",
       "ENG": "Armor",
@@ -26150,6 +26173,17 @@
     "eventName": "2022 International Challenge March",
     "distributionMethod": "大会参加賞",
     "startDate": "2022-03-14",
+    "entryClosed": {
+      "reason": "event-ended",
+      "checkedAt": "2026-12-23",
+      "note": "大会が終了したため、これから参加して受け取ることはできません。",
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/info/2022/01/220114_e01.html",
+          "label": "ポケモン公式: 「ポケモンジャパンチャンピオンシップス2022」開催決定（2022年2月・3月・4月のインターネット大会の参加者にガラル三鳥の色違いをプレゼント）"
+        }
+      ]
+    },
     "ot": {
       "JPN": "ワイルド",
       "ENG": "Wild",
@@ -26244,6 +26278,17 @@
     "eventName": "2022 International Challenge February",
     "distributionMethod": "大会参加賞",
     "startDate": "2022-02-21",
+    "entryClosed": {
+      "reason": "event-ended",
+      "checkedAt": "2026-12-23",
+      "note": "大会が終了したため、これから参加して受け取ることはできません。",
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/info/2022/01/220114_e01.html",
+          "label": "ポケモン公式: 「ポケモンジャパンチャンピオンシップス2022」開催決定（2022年2月・3月・4月のインターネット大会の参加者にガラル三鳥の色違いをプレゼント）"
+        }
+      ]
+    },
     "ot": {
       "JPN": "カンムリ",
       "ENG": "Crown",
@@ -30197,6 +30242,18 @@
     ],
     "startDate": "2025-11-01",
     "endDate": "2027-01-31",
+    "entryClosed": {
+      "reason": "code-distribution-ended",
+      "closedOn": "2026-10-31",
+      "checkedAt": "2026-12-23",
+      "note": "コードの配布は2026年10月31日で終了しました。お持ちのコードは2027年1月31日まで受け取れます。",
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/info/2025/10/251003_p02.html",
+          "label": "ポケモン公式: わくわくおたんじょうび 2025-2026（プレゼント期間 2025年11月1日〜2026年10月31日、シリアルコード有効期間 2027年1月31日まで）"
+        }
+      ]
+    },
     "ot": {
       "JPN": "ポケセン",
       "ENG": "PokéCenter",
@@ -30253,6 +30310,18 @@
     ],
     "startDate": "2025-11-01",
     "endDate": "2027-01-31",
+    "entryClosed": {
+      "reason": "code-distribution-ended",
+      "closedOn": "2026-10-31",
+      "checkedAt": "2026-12-23",
+      "note": "コードの配布は2026年10月31日で終了しました。お持ちのコードは2027年1月31日まで受け取れます。",
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/info/2025/10/251003_p02.html",
+          "label": "ポケモン公式: わくわくおたんじょうび 2025-2026（プレゼント期間 2025年11月1日〜2026年10月31日、シリアルコード有効期間 2027年1月31日まで）"
+        }
+      ]
+    },
     "ot": {
       "JPN": "ポケセン",
       "ENG": "PokéCenter",
@@ -34355,6 +34424,17 @@
       "tournament-venue"
     ],
     "startDate": "2026-08-28",
+    "entryClosed": {
+      "reason": "code-distribution-ended",
+      "checkedAt": "2026-12-23",
+      "note": "コードの配布は終了しました。コードの使用期限は発表されていません。",
+      "references": [
+        {
+          "url": "https://worlds.pokemon.com/ja-jp/about/experience",
+          "label": "WCS2026公式: イベント体験（ゲッコウガの入手はポケモンXPとWCS2026の開催期間中）"
+        }
+      ]
+    },
     "ot": {
       "JPN": "WCS26",
       "ENG": "Worlds26",

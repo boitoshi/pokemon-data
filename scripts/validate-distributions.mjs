@@ -44,6 +44,9 @@ const teraTypeNames = new Set(Object.values(readJson("mappings/types.json")));
 const TERA_MOVE_MARKER = "（テラスタイプで変わる）";
 const schema = readJson("distributions/schema.json");
 const eventKinds = new Set(schema.$defs.entry.properties.event.properties.kind.enum);
+const entryClosedSchema = schema.$defs.entry.properties.entryClosed;
+const entryClosedPropertyNames = new Set(Object.keys(entryClosedSchema.properties));
+const entryClosedReasons = new Set(entryClosedSchema.properties.reason.enum);
 const eventPropertyNames = new Set(Object.keys(schema.$defs.entry.properties.event.properties));
 
 // distributionMethod のうち、移行マスター（mappings/distribution-methods.json、
@@ -72,6 +75,14 @@ function isRealDate(dateStr) {
   if (month < 1 || month > 12 || day < 1 || day > 31) return false;
   const date = new Date(Date.UTC(year, month - 1, day));
   return date.getUTCFullYear() === year && date.getUTCMonth() === month - 1 && date.getUTCDate() === day;
+}
+
+// 今日の日付（日本時間）。実行環境のタイムゾーン（CI は UTC）に左右されないよう、UTC+9 で求める
+const todayJst = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+
+// 出典として開ける形の URL か（http / https のみ。ホスト名が無いもの・空白入り・構文エラーは不可）
+function isHttpUrl(value) {
+  return typeof value === "string" && /^https?:\/\/[^\s/]\S*$/.test(value) && URL.canParse(value);
 }
 
 const titleIds = new Set(titles.map((t) => t.id));
@@ -212,6 +223,43 @@ for (const fileName of files) {
         if (key in ev && typeof ev[key] !== "string") {
           throw new Error(`${where}: event.${key} は文字列である必要があります (got: ${typeof ev[key]})`);
         }
+      }
+    }
+
+    // ---- entryClosed（新規入手の終了。endDate とは独立なので前後関係は見ない） ----
+    if ("entryClosed" in entry) {
+      const ec = entry.entryClosed;
+      if (ec === null || typeof ec !== "object" || Array.isArray(ec)) {
+        throw new Error(`${where}: entryClosed はオブジェクトである必要があります`);
+      }
+      for (const key of Object.keys(ec)) {
+        if (!entryClosedPropertyNames.has(key)) {
+          throw new Error(`${where}: entryClosed に未知のフィールド "${key}" があります`);
+        }
+      }
+      if (!entryClosedReasons.has(ec.reason)) {
+        throw new Error(`${where}: entryClosed.reason "${ec.reason}" は ${[...entryClosedReasons].join(" / ")} のいずれか`);
+      }
+      if (typeof ec.checkedAt !== "string" || !isRealDate(ec.checkedAt)) {
+        throw new Error(`${where}: entryClosed.checkedAt は実在する日付（YYYY-MM-DD）で必須です (got: ${JSON.stringify(ec.checkedAt)})`);
+      }
+      if (ec.checkedAt > todayJst) {
+        throw new Error(`${where}: entryClosed.checkedAt "${ec.checkedAt}" が今日（日本時間 ${todayJst}）より後です`);
+      }
+      if ("closedOn" in ec && (typeof ec.closedOn !== "string" || !isRealDate(ec.closedOn))) {
+        throw new Error(`${where}: entryClosed.closedOn は実在する日付（YYYY-MM-DD）である必要があります (got: ${JSON.stringify(ec.closedOn)})`);
+      }
+      if ("closedOn" in ec && ec.closedOn > ec.checkedAt) {
+        throw new Error(`${where}: entryClosed.closedOn "${ec.closedOn}" が checkedAt "${ec.checkedAt}" より後です（終了を確認してから記録する）`);
+      }
+      if (typeof ec.note !== "string" || ec.note.trim() === "") {
+        throw new Error(`${where}: entryClosed.note には空白以外の文字を含む文字列が必要です`);
+      }
+      if ("references" in ec && (!Array.isArray(ec.references) || ec.references.length === 0
+        || ec.references.some((r) => !isHttpUrl(r?.url)
+          || Object.keys(r).some((k) => k !== "url" && k !== "label")
+          || ("label" in r && typeof r.label !== "string")))) {
+        throw new Error(`${where}: entryClosed.references は { url: "https://…", label } の配列（1件以上）`);
       }
     }
 

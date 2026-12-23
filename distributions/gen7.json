@@ -5820,6 +5820,18 @@
       "eventName": "『ポケットモンスター サン・ムーン 特別体験版』サトシゲッコウガ",
       "distributionMethod": "SM体験版",
       "startDate": "2016-11-18",
+      "entryClosed": {
+        "reason": "software-unavailable",
+        "closedOn": "2023-03-28",
+        "checkedAt": "2026-12-23",
+        "note": "体験版の新規ダウンロードは終了しました。導入済みの本体からは、いまも本編へ送れます。",
+        "references": [
+          {
+            "url": "https://support.nintendo.com/jp/information/2022/0216.html",
+            "label": "任天堂: ニンテンドーeショップサービス終了に関するお知らせ（体験版は2023年3月28日午前9時以降、再ダウンロードも含めて不可）"
+          }
+        ]
+      },
       "region": [
         "全世界"
       ],

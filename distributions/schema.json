@@ -78,6 +78,32 @@
         "locationNote": { "type": "string" },
         "startDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "「プレイヤーがそのポケモンを受け取れた期間」の開始日。配布・イベントの開始日（シリアルコードなら配布開始日）を入れる。⚠ 日本でも受け取れる配信（全世界を含む）は日本公式（pokemon.co.jp 等）の日付（日本時間）を正とする。日本で受け取れない海外だけの配信は、その地域の公式が書いている現地の日付を入れ、日本時間に換算しない（例: 08022 は米国公式の告知で 8/22 11:00 PDT 開始の番組内であいことばを公開 → 2020-08-22。日本時間では 8/23）。Bulbapedia の日付は UTC 基準などで1日ズレることがあり、そのまま入れない" },
         "endDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "「プレイヤーがそのポケモンを受け取れた期間」の最終日。⚠ 店頭でのコード配布終了日ではなく、**受け取りの期限**（シリアルコードなら有効期限）を入れる。例: 色違いムゲンダイナは実施2022/10/21-11/17・コード有効期限11/24 → endDate は 2022-11-24。地域ごとに期限が違う配信は日本の期間を採用し、他地域は notes に書く。日付の時間帯は startDate と同じ（日本で受け取れるなら日本時間、海外だけなら現地の日付）。省略＝無期限または未定" },
+        "entryClosed": {
+          "type": "object",
+          "required": ["reason", "checkedAt", "note"],
+          "additionalProperties": false,
+          "description": "新規入手の終了。まだ何も持っていない人が、いまから正規に入手して条件を満たすことができないと確認した配信に付ける。endDate（受け取りの期限）とは独立で、endDate が未来・未定でも付けられる。省略＝未確認（受け取れるという意味ではない）",
+          "properties": {
+            "reason": { "enum": ["event-ended", "code-distribution-ended", "software-unavailable"], "description": "event-ended=参加が条件の大会・催しが終了 / code-distribution-ended=コードの新規配布が終了 / software-unavailable=必要なソフトを新しく入手できない" },
+            "closedOn": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "新規入手が終わった日（公式の表記どおり）。公式に分かるときだけ書き、推測で埋めない" },
+            "checkedAt": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "資料を読んで終了を確認した日（日本時間。未来日は不可）" },
+            "note": { "type": "string", "pattern": "\\S", "description": "読者向けの理由1文。すでにコードやソフトを持っている人がまだ受け取れる場合は、それも書く" },
+            "references": {
+              "type": "array",
+              "minItems": 1,
+              "description": "終了の根拠になる出典",
+              "items": {
+                "type": "object",
+                "required": ["url"],
+                "additionalProperties": false,
+                "properties": {
+                  "url": { "type": "string" },
+                  "label": { "type": "string" }
+                }
+              }
+            }
+          }
+        },
         "region": {
           "type": "array",
           "items": { "type": "string" },

@@ -70,6 +70,57 @@ try {
   check(1, /mappings\/venues\.json/, validator);
   write("mappings/venues.json", venuesMap);
   write("distributions/gen9.json", gen9);
+  // entryClosed（新規入手の終了）: 必須項目・値集合・日付形式を検査し、build へそのまま渡す
+  const closedFixture = structuredClone(gen9);
+  const closedEntry = closedFixture.entries.find((e) => e.entryClosed === undefined && e.duplicateOf === undefined);
+  const validClosed = { reason: "event-ended", checkedAt: "2026-12-23", note: "大会が終了しました。" };
+  const checkClosed = (value, pattern) => {
+    closedEntry.entryClosed = value;
+    write("distributions/gen9.json", closedFixture);
+    check(1, pattern, validator);
+  };
+  for (const value of [null, "event-ended", []]) checkClosed(value, /entryClosed はオブジェクト/);
+  checkClosed({ ...validClosed, closedAt: "2026-12-23" }, /entryClosed に未知のフィールド "closedAt"/);
+  for (const reason of ["unknown-reason", undefined, "toString"]) checkClosed({ ...validClosed, reason }, /entryClosed\.reason/);
+  for (const checkedAt of [undefined, "", "2026/12/23", "2026-02-30", 20261223]) checkClosed({ ...validClosed, checkedAt }, /entryClosed\.checkedAt/);
+  for (const closedOn of [null, "", "2026-10", "2026-02-30", "2026-12-24"]) checkClosed({ ...validClosed, closedOn }, /entryClosed\.closedOn/);
+  // 未来日は checkedAt 単独でも、closedOn と両方でも拒否する
+  checkClosed({ ...validClosed, checkedAt: "2099-01-01" }, /entryClosed\.checkedAt "2099-01-01" が今日（日本時間/);
+  checkClosed({ ...validClosed, checkedAt: "2099-01-01", closedOn: "2099-01-01" }, /entryClosed\.checkedAt "2099-01-01" が今日（日本時間/);
+  // 「今日」は日本時間で切り替わる（時計を固定し、実行環境のタイムゾーンを変えても同じ結果になる）
+  closedEntry.entryClosed = { ...validClosed, checkedAt: "2026-12-24", closedOn: "2026-12-24" };
+  write("distributions/gen9.json", closedFixture);
+  for (const TZ of ["UTC", "Asia/Tokyo", "America/Los_Angeles"]) {
+    for (const [now, ok] of [["2026-12-23T14:59:59Z", false], ["2026-12-23T15:00:00Z", true]]) {
+      const clock = `data:text/javascript,Date.now=()=>${Date.parse(now)}`;
+      const result = spawnSync(process.execPath, ["--import", clock, path.join(root, "scripts/validate-distributions.mjs")],
+        { cwd: temp, encoding: "utf8", env: { ...process.env, TZ } });
+      assert.equal(result.status === 0, ok, `${TZ} ${now}: ${result.stderr}`);
+      if (!ok) assert.match(result.stderr, /entryClosed\.checkedAt "2026-12-24" が今日（日本時間 2026-12-23）/);
+    }
+  }
+  for (const note of [undefined, "", " \t　", 1]) checkClosed({ ...validClosed, note }, /entryClosed\.note/);
+  for (const references of [[], {}, [{ label: "出典" }], [{ url: "example.com" }], [{ url: "https://example.com", title: "出典" }], [{ url: "https://example.com", label: 1 }]]) {
+    checkClosed({ ...validClosed, references }, /entryClosed\.references/);
+  }
+  for (const url of ["https://", "https:///", "https:///path", "https://?q=1", "https://exa mple.com", "https://example.com/a b", "https://example.com:99999", "https:example.com", "ftp://example.com", "javascript:alert(1)"]) {
+    checkClosed({ ...validClosed, references: [{ url }] }, /entryClosed\.references/);
+  }
+  for (const reason of ["event-ended", "code-distribution-ended", "software-unavailable"]) {
+    closedEntry.entryClosed = { ...validClosed, reason, closedOn: "2026-12-23", references: [{ url: "https://example.com", label: "出典" }] };
+    write("distributions/gen9.json", closedFixture);
+    check(0);
+    const closedBuilt = read("build/pokemon.json").find((e) => e.managementId === closedEntry.id);
+    assert.deepEqual(closedBuilt.entryClosed, closedEntry.entryClosed);
+    assert.equal(closedBuilt.endDate, closedEntry.endDate);
+  }
+  // 任意項目なしでも通り、欄が無い配信には何も補完しない
+  closedEntry.entryClosed = validClosed;
+  write("distributions/gen9.json", closedFixture);
+  check(0);
+  write("distributions/gen9.json", gen9);
+  check(0);
+  assert.ok(!("entryClosed" in read("build/pokemon.json").find((e) => e.managementId === closedEntry.id)));
   const candidates = ["せいでんき", "ひらいしん"];
   for (const value of [null, "せいでんき", [], ["せいでんき"], ["せいでんき", "せいでんき"], ["せいでんき", "未知の特性"], ["せいでんき", "ランダム"], ["せいでんき", 1], ["せいでんき", " ひらいしん"]]) {
     const copy = structuredClone(gen9);

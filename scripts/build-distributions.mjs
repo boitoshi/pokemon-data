@@ -115,6 +115,7 @@ const OUTPUT_KEY_ORDER = [
   "venueCategories",
   "startDate",
   "endDate",
+  "entryClosed",
   "ot",
   "trainerId",
   "metLocation",
@@ -290,6 +291,7 @@ const KNOWN_ENTRY_KEYS = new Set([
   "locationNote",
   "startDate",
   "endDate",
+  "entryClosed",
   "region",
   "level",
   "levelNote",
@@ -364,6 +366,8 @@ function convertEntry(entry, generation) {
 
   out.startDate = entry.startDate;
   if (entry.endDate !== undefined) out.endDate = entry.endDate;
+  // 新規入手の終了（受け取り期限 endDate とは独立）。無い＝未確認なので、消費側で補完しない
+  if (entry.entryClosed !== undefined) out.entryClosed = entry.entryClosed;
 
   Object.assign(out, convertOt(entry, managementId));
   if (entry.trainerId !== undefined) out.trainerId = entry.trainerId;

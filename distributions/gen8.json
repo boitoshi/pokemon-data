@@ -1370,6 +1370,17 @@
       "eventName": "2022 International Challenge April",
       "distributionMethod": "大会参加賞",
       "startDate": "2022-04-18",
+      "entryClosed": {
+        "reason": "event-ended",
+        "checkedAt": "2026-12-23",
+        "note": "大会が終了したため、これから参加して受け取ることはできません。",
+        "references": [
+          {
+            "url": "https://www.pokemon.co.jp/info/2022/01/220114_e01.html",
+            "label": "ポケモン公式: 「ポケモンジャパンチャンピオンシップス2022」開催決定（2022年2月・3月・4月のインターネット大会の参加者にガラル三鳥の色違いをプレゼント）"
+          }
+        ]
+      },
       "region": [
         "全世界"
       ],
@@ -1417,6 +1428,17 @@
       "eventName": "2022 International Challenge March",
       "distributionMethod": "大会参加賞",
       "startDate": "2022-03-14",
+      "entryClosed": {
+        "reason": "event-ended",
+        "checkedAt": "2026-12-23",
+        "note": "大会が終了したため、これから参加して受け取ることはできません。",
+        "references": [
+          {
+            "url": "https://www.pokemon.co.jp/info/2022/01/220114_e01.html",
+            "label": "ポケモン公式: 「ポケモンジャパンチャンピオンシップス2022」開催決定（2022年2月・3月・4月のインターネット大会の参加者にガラル三鳥の色違いをプレゼント）"
+          }
+        ]
+      },
       "region": [
         "全世界"
       ],
@@ -1513,6 +1535,17 @@
       "eventName": "2022 International Challenge February",
       "distributionMethod": "大会参加賞",
       "startDate": "2022-02-21",
+      "entryClosed": {
+        "reason": "event-ended",
+        "checkedAt": "2026-12-23",
+        "note": "大会が終了したため、これから参加して受け取ることはできません。",
+        "references": [
+          {
+            "url": "https://www.pokemon.co.jp/info/2022/01/220114_e01.html",
+            "label": "ポケモン公式: 「ポケモンジャパンチャンピオンシップス2022」開催決定（2022年2月・3月・4月のインターネット大会の参加者にガラル三鳥の色違いをプレゼント）"
+          }
+        ]
+      },
       "region": [
         "全世界"
       ],

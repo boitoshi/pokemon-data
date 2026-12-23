@@ -44,6 +44,9 @@ const teraTypeNames = new Set(Object.values(readJson("mappings/types.json")));
 const TERA_MOVE_MARKER = "（テラスタイプで変わる）";
 const schema = readJson("distributions/schema.json");
 const eventKinds = new Set(schema.$defs.entry.properties.event.properties.kind.enum);
+const entryClosedSchema = schema.$defs.entry.properties.entryClosed;
+const entryClosedPropertyNames = new Set(Object.keys(entryClosedSchema.properties));
+const entryClosedReasons = new Set(entryClosedSchema.properties.reason.enum);
 const eventPropertyNames = new Set(Object.keys(schema.$defs.entry.properties.event.properties));
 
 // distributionMethod のうち、移行マスター（mappings/distribution-methods.json、
@@ -212,6 +215,40 @@ for (const fileName of files) {
         if (key in ev && typeof ev[key] !== "string") {
           throw new Error(`${where}: event.${key} は文字列である必要があります (got: ${typeof ev[key]})`);
         }
+      }
+    }
+
+    // ---- entryClosed（新規入手の終了。endDate とは独立なので前後関係は見ない） ----
+    if ("entryClosed" in entry) {
+      const ec = entry.entryClosed;
+      if (ec === null || typeof ec !== "object" || Array.isArray(ec)) {
+        throw new Error(`${where}: entryClosed はオブジェクトである必要があります`);
+      }
+      for (const key of Object.keys(ec)) {
+        if (!entryClosedPropertyNames.has(key)) {
+          throw new Error(`${where}: entryClosed に未知のフィールド "${key}" があります`);
+        }
+      }
+      if (!entryClosedReasons.has(ec.reason)) {
+        throw new Error(`${where}: entryClosed.reason "${ec.reason}" は ${[...entryClosedReasons].join(" / ")} のいずれか`);
+      }
+      if (typeof ec.checkedAt !== "string" || !isRealDate(ec.checkedAt)) {
+        throw new Error(`${where}: entryClosed.checkedAt は実在する日付（YYYY-MM-DD）で必須です (got: ${JSON.stringify(ec.checkedAt)})`);
+      }
+      if ("closedOn" in ec && (typeof ec.closedOn !== "string" || !isRealDate(ec.closedOn))) {
+        throw new Error(`${where}: entryClosed.closedOn は実在する日付（YYYY-MM-DD）である必要があります (got: ${JSON.stringify(ec.closedOn)})`);
+      }
+      if ("closedOn" in ec && ec.closedOn > ec.checkedAt) {
+        throw new Error(`${where}: entryClosed.closedOn "${ec.closedOn}" が checkedAt "${ec.checkedAt}" より後です（終了を確認してから記録する）`);
+      }
+      if (typeof ec.note !== "string" || ec.note.trim() === "") {
+        throw new Error(`${where}: entryClosed.note には空白以外の文字を含む文字列が必要です`);
+      }
+      if ("references" in ec && (!Array.isArray(ec.references) || ec.references.length === 0
+        || ec.references.some((r) => typeof r?.url !== "string" || !/^https?:\/\//.test(r.url)
+          || Object.keys(r).some((k) => k !== "url" && k !== "label")
+          || ("label" in r && typeof r.label !== "string")))) {
+        throw new Error(`${where}: entryClosed.references は { url: "https://…", label } の配列（1件以上）`);
       }
     }
 

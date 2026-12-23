@@ -167,6 +167,18 @@
       "locationNote": "ポケモンセンターオンラインでも配布。",
       "startDate": "2025-11-01",
       "endDate": "2027-01-31",
+      "entryClosed": {
+        "reason": "code-distribution-ended",
+        "closedOn": "2026-10-31",
+        "checkedAt": "2026-12-23",
+        "note": "コードの配布は2026年10月31日で終了しました。お持ちのコードは2027年1月31日まで受け取れます。",
+        "references": [
+          {
+            "url": "https://www.pokemon.co.jp/info/2025/10/251003_p02.html",
+            "label": "ポケモン公式: わくわくおたんじょうび 2025-2026（プレゼント期間 2025年11月1日〜2026年10月31日、シリアルコード有効期間 2027年1月31日まで）"
+          }
+        ]
+      },
       "region": [
         "日本",
         "シンガポール"
@@ -224,6 +236,18 @@
       "locationNote": "ポケモンセンターオンラインでも配布。",
       "startDate": "2025-11-01",
       "endDate": "2027-01-31",
+      "entryClosed": {
+        "reason": "code-distribution-ended",
+        "closedOn": "2026-10-31",
+        "checkedAt": "2026-12-23",
+        "note": "コードの配布は2026年10月31日で終了しました。お持ちのコードは2027年1月31日まで受け取れます。",
+        "references": [
+          {
+            "url": "https://www.pokemon.co.jp/info/2025/10/251003_p02.html",
+            "label": "ポケモン公式: わくわくおたんじょうび 2025-2026（プレゼント期間 2025年11月1日〜2026年10月31日、シリアルコード有効期間 2027年1月31日まで）"
+          }
+        ]
+      },
       "region": [
         "日本",
         "シンガポール"
@@ -4391,6 +4415,17 @@
         "wcs-2026"
       ],
       "startDate": "2026-08-28",
+      "entryClosed": {
+        "reason": "code-distribution-ended",
+        "checkedAt": "2026-12-23",
+        "note": "コードの配布は終了しました。コードの使用期限は発表されていません。",
+        "references": [
+          {
+            "url": "https://worlds.pokemon.com/ja-jp/about/experience",
+            "label": "WCS2026公式: イベント体験（ゲッコウガの入手はポケモンXPとWCS2026の開催期間中）"
+          }
+        ]
+      },
       "region": [
         "北米"
       ],

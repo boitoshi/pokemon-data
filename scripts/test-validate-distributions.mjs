@@ -70,6 +70,39 @@ try {
   check(1, /mappings\/venues\.json/, validator);
   write("mappings/venues.json", venuesMap);
   write("distributions/gen9.json", gen9);
+  // entryClosed（新規入手の終了）: 必須項目・値集合・日付形式を検査し、build へそのまま渡す
+  const closedFixture = structuredClone(gen9);
+  const closedEntry = closedFixture.entries.find((e) => e.entryClosed === undefined && e.duplicateOf === undefined);
+  const validClosed = { reason: "event-ended", checkedAt: "2026-12-23", note: "大会が終了しました。" };
+  const checkClosed = (value, pattern) => {
+    closedEntry.entryClosed = value;
+    write("distributions/gen9.json", closedFixture);
+    check(1, pattern, validator);
+  };
+  for (const value of [null, "event-ended", []]) checkClosed(value, /entryClosed はオブジェクト/);
+  checkClosed({ ...validClosed, closedAt: "2026-12-23" }, /entryClosed に未知のフィールド "closedAt"/);
+  for (const reason of ["unknown-reason", undefined, "toString"]) checkClosed({ ...validClosed, reason }, /entryClosed\.reason/);
+  for (const checkedAt of [undefined, "", "2026/12/23", "2026-02-30", 20261223]) checkClosed({ ...validClosed, checkedAt }, /entryClosed\.checkedAt/);
+  for (const closedOn of [null, "", "2026-10", "2026-02-30", "2026-12-24"]) checkClosed({ ...validClosed, closedOn }, /entryClosed\.closedOn/);
+  for (const note of [undefined, "", " \t　", 1]) checkClosed({ ...validClosed, note }, /entryClosed\.note/);
+  for (const references of [[], {}, [{ label: "出典" }], [{ url: "example.com" }], [{ url: "https://example.com", title: "出典" }], [{ url: "https://example.com", label: 1 }]]) {
+    checkClosed({ ...validClosed, references }, /entryClosed\.references/);
+  }
+  for (const reason of ["event-ended", "code-distribution-ended", "software-unavailable"]) {
+    closedEntry.entryClosed = { ...validClosed, reason, closedOn: "2026-12-23", references: [{ url: "https://example.com", label: "出典" }] };
+    write("distributions/gen9.json", closedFixture);
+    check(0);
+    const closedBuilt = read("build/pokemon.json").find((e) => e.managementId === closedEntry.id);
+    assert.deepEqual(closedBuilt.entryClosed, closedEntry.entryClosed);
+    assert.equal(closedBuilt.endDate, closedEntry.endDate);
+  }
+  // 任意項目なしでも通り、欄が無い配信には何も補完しない
+  closedEntry.entryClosed = validClosed;
+  write("distributions/gen9.json", closedFixture);
+  check(0);
+  write("distributions/gen9.json", gen9);
+  check(0);
+  assert.ok(!("entryClosed" in read("build/pokemon.json").find((e) => e.managementId === closedEntry.id)));
   const candidates = ["せいでんき", "ひらいしん"];
   for (const value of [null, "せいでんき", [], ["せいでんき"], ["せいでんき", "せいでんき"], ["せいでんき", "未知の特性"], ["せいでんき", "ランダム"], ["せいでんき", 1], ["せいでんき", " ひらいしん"]]) {
     const copy = structuredClone(gen9);

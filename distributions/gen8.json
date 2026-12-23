@@ -4820,6 +4820,9 @@
       "eventName": "『ポケモン SW・SH』連携記念！③",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2020-06-02",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "ひかえめ",
@@ -4843,7 +4846,25 @@
       "source": {
         "kind": "bulbapedia"
       },
-      "postUrl": "https://www.pokebros.net/ss-pokemonhome-sobble/"
+      "postUrl": "https://www.pokebros.net/ss-pokemonhome-sobble/",
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/topics/2020/0602_01.html",
+          "label": "Pokémon HOME 公式サイト（隠れ特性のサルノリ・ヒバニー・メッソン）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/topics/2020/0602_01.html",
+          "label": "Pokémon HOME 公式サイト・簡体字版（隠れ特性のサルノリ・ヒバニー・メッソン）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/topics/2020/0602_01.html",
+          "label": "Pokémon HOME 公式サイト・繁体字版（隠れ特性のサルノリ・ヒバニー・メッソン）"
+        },
+        {
+          "url": "https://web.archive.org/web/20200614130527/https://www.pokemon.com/us/pokemon-news/get-grookey-scorbunny-and-sobble-with-hidden-abilities-through-pokemon-home/",
+          "label": "Pokemon.com（保存版。隠れ特性のサルノリ・ヒバニー・メッソン）"
+        }
+      ]
     },
     {
       "id": "08109",
@@ -4855,6 +4876,9 @@
       "eventName": "『ポケモン SW・SH』連携記念！②",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2020-06-02",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "ようき",
@@ -4878,7 +4902,25 @@
       "source": {
         "kind": "bulbapedia"
       },
-      "postUrl": "https://www.pokebros.net/ss-pokemonhome-scorbunny/"
+      "postUrl": "https://www.pokebros.net/ss-pokemonhome-scorbunny/",
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/topics/2020/0602_01.html",
+          "label": "Pokémon HOME 公式サイト（隠れ特性のサルノリ・ヒバニー・メッソン）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/topics/2020/0602_01.html",
+          "label": "Pokémon HOME 公式サイト・簡体字版（隠れ特性のサルノリ・ヒバニー・メッソン）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/topics/2020/0602_01.html",
+          "label": "Pokémon HOME 公式サイト・繁体字版（隠れ特性のサルノリ・ヒバニー・メッソン）"
+        },
+        {
+          "url": "https://web.archive.org/web/20200614130527/https://www.pokemon.com/us/pokemon-news/get-grookey-scorbunny-and-sobble-with-hidden-abilities-through-pokemon-home/",
+          "label": "Pokemon.com（保存版。隠れ特性のサルノリ・ヒバニー・メッソン）"
+        }
+      ]
     },
     {
       "id": "08110",
@@ -4890,6 +4932,9 @@
       "eventName": "『ポケモン SW・SH』連携記念！①",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2020-06-02",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "いじっぱり",
@@ -4913,7 +4958,25 @@
       "source": {
         "kind": "bulbapedia"
       },
-      "postUrl": "https://www.pokebros.net/ss-pokemonhome-grookey/"
+      "postUrl": "https://www.pokebros.net/ss-pokemonhome-grookey/",
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/topics/2020/0602_01.html",
+          "label": "Pokémon HOME 公式サイト（隠れ特性のサルノリ・ヒバニー・メッソン）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/topics/2020/0602_01.html",
+          "label": "Pokémon HOME 公式サイト・簡体字版（隠れ特性のサルノリ・ヒバニー・メッソン）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/topics/2020/0602_01.html",
+          "label": "Pokémon HOME 公式サイト・繁体字版（隠れ特性のサルノリ・ヒバニー・メッソン）"
+        },
+        {
+          "url": "https://web.archive.org/web/20200614130527/https://www.pokemon.com/us/pokemon-news/get-grookey-scorbunny-and-sobble-with-hidden-abilities-through-pokemon-home/",
+          "label": "Pokemon.com（保存版。隠れ特性のサルノリ・ヒバニー・メッソン）"
+        }
+      ]
     },
     {
       "id": "08111",
@@ -4930,6 +4993,9 @@
       "distributionMethod": "プレゼントボックス",
       "startDate": "2020-06-30",
       "endDate": "2020-07-07",
+      "region": [
+        "全世界"
+      ],
       "level": 100,
       "nature": "せっかち",
       "ability": "ちくでん",
@@ -4962,7 +5028,17 @@
         "url": "https://www.pokemon.co.jp/info/2020/06/200630_gm01.html",
         "note": "受け取り期間は6月30日9時〜7月7日8時59分。6月18日0時〜7月7日8時59分は「HOMEとソード・シールドの間でポケモンを預ける/引き出す」という条件の期間で、受け取り期間とは別物。Bulbapedia の PST 表記（June 29, 5:00 PM）を換算せずに入れていたため1日ズレていた"
       },
-      "postUrl": "https://www.pokebros.net/ss-pokemonhome-shinyzeraora/"
+      "postUrl": "https://www.pokebros.net/ss-pokemonhome-shinyzeraora/",
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/info/2020/06/200630_gm01.html",
+          "label": "ポケモン公式サイト（色違いのゼラオラを受け取ろう）"
+        },
+        {
+          "url": "https://swordshield.pokemon.com/en-us/expansionpass/mythical-zeraora/",
+          "label": "『ポケモン ソード・シールド』公式サイト・英語版（色違いのゼラオラ）"
+        }
+      ]
     },
     {
       "id": "08112",
@@ -4978,6 +5054,9 @@
       "eventName": "『Pokémon GO』連携記念",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2020-11-11",
+      "region": [
+        "全世界"
+      ],
       "level": 100,
       "nature": "ゆうかん",
       "ability": "てつのこぶし",
@@ -5012,6 +5091,22 @@
         {
           "url": "https://twitter.com/Pokemon_cojp/status/1326389274019819520",
           "label": "ポケモン公式X『Pokémon HOME』と『Pokémon GO』の連携開始（2020-11-11 14:00 JST）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/topics/2020/0929_01.html",
+          "label": "Pokémon HOME 公式サイト（『Pokémon GO』連携で特別なメルメタル）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/topics/2020/0929_01.html",
+          "label": "Pokémon HOME 公式サイト・簡体字版（『Pokémon GO』連携で特別なメルメタル）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/topics/2020/0929_01.html",
+          "label": "Pokémon HOME 公式サイト・繁体字版（『Pokémon GO』連携で特別なメルメタル）"
+        },
+        {
+          "url": "https://swordshield.pokemon.com/en-us/expansionpass/pokemon-go-connectivity/",
+          "label": "『ポケモン ソード・シールド』公式サイト・英語版（『Pokémon GO』連携で特別なメルメタル）"
         }
       ]
     },
@@ -5025,6 +5120,9 @@
       "eventName": "『ポケモン BD・SP』連携記念！③",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2022-05-18",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "ひかえめ",
@@ -5050,7 +5148,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/topics/2022/0511_01.html",
+          "label": "Pokémon HOME 公式サイト（隠れ特性のナエトル・ヒコザル・ポッチャマ）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/topics/2022/0511_01.html",
+          "label": "Pokémon HOME 公式サイト・簡体字版（隠れ特性のナエトル・ヒコザル・ポッチャマ）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/topics/2022/0511_01.html",
+          "label": "Pokémon HOME 公式サイト・繁体字版（隠れ特性のナエトル・ヒコザル・ポッチャマ）"
+        },
+        {
+          "url": "https://web.archive.org/web/20220817043154/https://home.pokemon.com/en-us/move/special_pokemon/",
+          "label": "Pokémon HOME 公式サイト・英語版（保存版。連携特典の6匹）"
+        }
+      ]
     },
     {
       "id": "08114",
@@ -5062,6 +5178,9 @@
       "eventName": "『ポケモン BD・SP』連携記念！②",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2022-05-18",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "せっかち",
@@ -5087,7 +5206,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/topics/2022/0511_01.html",
+          "label": "Pokémon HOME 公式サイト（隠れ特性のナエトル・ヒコザル・ポッチャマ）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/topics/2022/0511_01.html",
+          "label": "Pokémon HOME 公式サイト・簡体字版（隠れ特性のナエトル・ヒコザル・ポッチャマ）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/topics/2022/0511_01.html",
+          "label": "Pokémon HOME 公式サイト・繁体字版（隠れ特性のナエトル・ヒコザル・ポッチャマ）"
+        },
+        {
+          "url": "https://web.archive.org/web/20220817043154/https://home.pokemon.com/en-us/move/special_pokemon/",
+          "label": "Pokémon HOME 公式サイト・英語版（保存版。連携特典の6匹）"
+        }
+      ]
     },
     {
       "id": "08115",
@@ -5099,6 +5236,9 @@
       "eventName": "『ポケモン BD・SP』連携記念！①",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2022-05-18",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "いじっぱり",
@@ -5124,7 +5264,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/topics/2022/0511_01.html",
+          "label": "Pokémon HOME 公式サイト（隠れ特性のナエトル・ヒコザル・ポッチャマ）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/topics/2022/0511_01.html",
+          "label": "Pokémon HOME 公式サイト・簡体字版（隠れ特性のナエトル・ヒコザル・ポッチャマ）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/topics/2022/0511_01.html",
+          "label": "Pokémon HOME 公式サイト・繁体字版（隠れ特性のナエトル・ヒコザル・ポッチャマ）"
+        },
+        {
+          "url": "https://web.archive.org/web/20220817043154/https://home.pokemon.com/en-us/move/special_pokemon/",
+          "label": "Pokémon HOME 公式サイト・英語版（保存版。連携特典の6匹）"
+        }
+      ]
     },
     {
       "id": "08116",
@@ -5136,6 +5294,9 @@
       "eventName": "『Pokémon LEGENDS アルセウス』連携記念！③",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2022-05-18",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "うっかりや",
@@ -5160,7 +5321,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/topics/2022/0511_02.html",
+          "label": "Pokémon HOME 公式サイト（がんばレベル最大のモクロー・ヒノアラシ・ミジュマル）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/topics/2022/0511_02.html",
+          "label": "Pokémon HOME 公式サイト・簡体字版（がんばレベル最大のモクロー・ヒノアラシ・ミジュマル）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/topics/2022/0511_02.html",
+          "label": "Pokémon HOME 公式サイト・繁体字版（がんばレベル最大のモクロー・ヒノアラシ・ミジュマル）"
+        },
+        {
+          "url": "https://web.archive.org/web/20220817043154/https://home.pokemon.com/en-us/move/special_pokemon/",
+          "label": "Pokémon HOME 公式サイト・英語版（保存版。連携特典の6匹）"
+        }
+      ]
     },
     {
       "id": "08117",
@@ -5172,6 +5351,9 @@
       "eventName": "『Pokémon LEGENDS アルセウス』連携記念！②",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2022-05-18",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "ひかえめ",
@@ -5196,7 +5378,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/topics/2022/0511_02.html",
+          "label": "Pokémon HOME 公式サイト（がんばレベル最大のモクロー・ヒノアラシ・ミジュマル）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/topics/2022/0511_02.html",
+          "label": "Pokémon HOME 公式サイト・簡体字版（がんばレベル最大のモクロー・ヒノアラシ・ミジュマル）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/topics/2022/0511_02.html",
+          "label": "Pokémon HOME 公式サイト・繁体字版（がんばレベル最大のモクロー・ヒノアラシ・ミジュマル）"
+        },
+        {
+          "url": "https://web.archive.org/web/20220817043154/https://home.pokemon.com/en-us/move/special_pokemon/",
+          "label": "Pokémon HOME 公式サイト・英語版（保存版。連携特典の6匹）"
+        }
+      ]
     },
     {
       "id": "08118",
@@ -5208,6 +5408,9 @@
       "eventName": "『Pokémon LEGENDS アルセウス』連携記念！①",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2022-05-18",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "ようき",
@@ -5232,7 +5435,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/topics/2022/0511_02.html",
+          "label": "Pokémon HOME 公式サイト（がんばレベル最大のモクロー・ヒノアラシ・ミジュマル）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/topics/2022/0511_02.html",
+          "label": "Pokémon HOME 公式サイト・簡体字版（がんばレベル最大のモクロー・ヒノアラシ・ミジュマル）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/topics/2022/0511_02.html",
+          "label": "Pokémon HOME 公式サイト・繁体字版（がんばレベル最大のモクロー・ヒノアラシ・ミジュマル）"
+        },
+        {
+          "url": "https://web.archive.org/web/20220817043154/https://home.pokemon.com/en-us/move/special_pokemon/",
+          "label": "Pokémon HOME 公式サイト・英語版（保存版。連携特典の6匹）"
+        }
+      ]
     },
     {
       "id": "08119",
@@ -5248,6 +5469,9 @@
       "eventName": "ソフト図鑑完成記念！②",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2025-01-28",
+      "region": [
+        "全世界"
+      ],
       "level": 50,
       "nature": "おだやか",
       "ability": "うるおいボディ",
@@ -5278,7 +5502,17 @@
       "source": {
         "kind": "bulbapedia"
       },
-      "postUrl": "https://www.pokebros.net/home-how-to-get-shiny-manaphy/"
+      "postUrl": "https://www.pokebros.net/home-how-to-get-shiny-manaphy/",
+      "references": [
+        {
+          "url": "https://news.pokemon-home.com/ja/page/524.html",
+          "label": "Pokémon HOME お知らせ（ソフト図鑑完成で色違いのラブトロス・マナフィをプレゼント）"
+        },
+        {
+          "url": "https://news.pokemon-home.com/en/page/524.html",
+          "label": "Pokémon HOME お知らせ（英語版。ソフト図鑑完成で色違いのラブトロス・マナフィをプレゼント）"
+        }
+      ]
     },
     {
       "id": "08120",
@@ -5293,6 +5527,9 @@
       "eventName": "ソフト図鑑完成記念！③",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2025-01-28",
+      "region": [
+        "全世界"
+      ],
       "level": 50,
       "nature": "むじゃき",
       "ability": "メロメロボディ",
@@ -5323,7 +5560,17 @@
       "source": {
         "kind": "bulbapedia"
       },
-      "postUrl": "https://www.pokebros.net/home-how-to-get-shiny-enamorus/"
+      "postUrl": "https://www.pokebros.net/home-how-to-get-shiny-enamorus/",
+      "references": [
+        {
+          "url": "https://news.pokemon-home.com/ja/page/524.html",
+          "label": "Pokémon HOME お知らせ（ソフト図鑑完成で色違いのラブトロス・マナフィをプレゼント）"
+        },
+        {
+          "url": "https://news.pokemon-home.com/en/page/524.html",
+          "label": "Pokémon HOME お知らせ（英語版。ソフト図鑑完成で色違いのラブトロス・マナフィをプレゼント）"
+        }
+      ]
     },
     {
       "id": "08121",
@@ -5339,6 +5586,9 @@
       "eventName": "ソフト図鑑完成記念！⑤",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2025-02-12",
+      "region": [
+        "全世界"
+      ],
       "level": 50,
       "nature": "ひかえめ",
       "ability": "せいぎのこころ",
@@ -5369,7 +5619,17 @@
       "source": {
         "kind": "bulbapedia"
       },
-      "postUrl": "https://www.pokebros.net/home-how-to-get-shiny-keldeo/"
+      "postUrl": "https://www.pokebros.net/home-how-to-get-shiny-keldeo/",
+      "references": [
+        {
+          "url": "https://news.pokemon-home.com/ja/page/527.html",
+          "label": "Pokémon HOME お知らせ（ソフト図鑑完成で色違いのケルディオ・メルタンをプレゼント）"
+        },
+        {
+          "url": "https://news.pokemon-home.com/en/page/527.html",
+          "label": "Pokémon HOME お知らせ（英語版。ソフト図鑑完成で色違いのケルディオ・メルタンをプレゼント）"
+        }
+      ]
     },
     {
       "id": "08122",
@@ -5386,6 +5646,9 @@
       "distributionMethod": "プレゼントボックス",
       "startDate": "2021-06-17",
       "endDate": "2021-06-30",
+      "region": [
+        "全世界"
+      ],
       "level": 14,
       "gender": "♂",
       "nature": "ひかえめ",
@@ -5418,7 +5681,17 @@
       "source": {
         "kind": "bulbapedia"
       },
-      "postUrl": "https://www.pokebros.net/ss-pokemonhome-squirtle/"
+      "postUrl": "https://www.pokebros.net/ss-pokemonhome-squirtle/",
+      "references": [
+        {
+          "url": "https://web.archive.org/web/20210625040757/https://www.pokemon.com/us/pokemon-news/get-bulbasaur-and-squirtle-capable-of-gigantamaxing-in-pokemon-home-this-june/",
+          "label": "Pokemon.com（保存版。キョダイマックスできるフシギダネ・ゼニガメ）"
+        },
+        {
+          "url": "https://web.archive.org/web/20210618060937/https://www.pokemon.com/uk/pokemon-news/get-bulbasaur-and-squirtle-capable-of-gigantamaxing-in-pokemon-home-this-june/",
+          "label": "Pokemon.com・英国版（保存版。キョダイマックスできるフシギダネ・ゼニガメ）"
+        }
+      ]
     },
     {
       "id": "08123",
@@ -5435,6 +5708,9 @@
       "distributionMethod": "プレゼントボックス",
       "startDate": "2021-06-17",
       "endDate": "2021-06-30",
+      "region": [
+        "全世界"
+      ],
       "level": 14,
       "gender": "♂",
       "nature": "ずぶとい",
@@ -5467,7 +5743,17 @@
       "source": {
         "kind": "bulbapedia"
       },
-      "postUrl": "https://www.pokebros.net/ss-pokemonhome-bulbasaur/"
+      "postUrl": "https://www.pokebros.net/ss-pokemonhome-bulbasaur/",
+      "references": [
+        {
+          "url": "https://web.archive.org/web/20210625040757/https://www.pokemon.com/us/pokemon-news/get-bulbasaur-and-squirtle-capable-of-gigantamaxing-in-pokemon-home-this-june/",
+          "label": "Pokemon.com（保存版。キョダイマックスできるフシギダネ・ゼニガメ）"
+        },
+        {
+          "url": "https://web.archive.org/web/20210618060937/https://www.pokemon.com/uk/pokemon-news/get-bulbasaur-and-squirtle-capable-of-gigantamaxing-in-pokemon-home-this-june/",
+          "label": "Pokemon.com・英国版（保存版。キョダイマックスできるフシギダネ・ゼニガメ）"
+        }
+      ]
     }
   ]
 }

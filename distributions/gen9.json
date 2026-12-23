@@ -4040,6 +4040,9 @@
       "eventName": "『ポケモン S・V』連携記念！③",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2023-05-30",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "ようき",
@@ -4064,7 +4067,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/topics/2023/0518_01.html",
+          "label": "Pokémon HOME 公式サイト（隠れ特性のニャオハ・ホゲータ・クワッス）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/topics/2023/0518_01.html",
+          "label": "Pokémon HOME 公式サイト・簡体字版（隠れ特性のニャオハ・ホゲータ・クワッス）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/topics/2023/0518_01.html",
+          "label": "Pokémon HOME 公式サイト・繁体字版（隠れ特性のニャオハ・ホゲータ・クワッス）"
+        },
+        {
+          "url": "https://home.pokemon.com/en-us/move/",
+          "label": "Pokémon HOME 公式サイト・英語版（隠れ特性のニャオハ・ホゲータ・クワッス）"
+        }
+      ]
     },
     {
       "id": "09106",
@@ -4076,6 +4097,9 @@
       "eventName": "『ポケモン S・V』連携記念！②",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2023-05-30",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "ずぶとい",
@@ -4100,7 +4124,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/topics/2023/0518_01.html",
+          "label": "Pokémon HOME 公式サイト（隠れ特性のニャオハ・ホゲータ・クワッス）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/topics/2023/0518_01.html",
+          "label": "Pokémon HOME 公式サイト・簡体字版（隠れ特性のニャオハ・ホゲータ・クワッス）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/topics/2023/0518_01.html",
+          "label": "Pokémon HOME 公式サイト・繁体字版（隠れ特性のニャオハ・ホゲータ・クワッス）"
+        },
+        {
+          "url": "https://home.pokemon.com/en-us/move/",
+          "label": "Pokémon HOME 公式サイト・英語版（隠れ特性のニャオハ・ホゲータ・クワッス）"
+        }
+      ]
     },
     {
       "id": "09107",
@@ -4112,6 +4154,9 @@
       "eventName": "『ポケモン S・V』連携記念！①",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2023-05-30",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "ようき",
@@ -4136,7 +4181,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/topics/2023/0518_01.html",
+          "label": "Pokémon HOME 公式サイト（隠れ特性のニャオハ・ホゲータ・クワッス）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/topics/2023/0518_01.html",
+          "label": "Pokémon HOME 公式サイト・簡体字版（隠れ特性のニャオハ・ホゲータ・クワッス）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/topics/2023/0518_01.html",
+          "label": "Pokémon HOME 公式サイト・繁体字版（隠れ特性のニャオハ・ホゲータ・クワッス）"
+        },
+        {
+          "url": "https://home.pokemon.com/en-us/move/",
+          "label": "Pokémon HOME 公式サイト・英語版（隠れ特性のニャオハ・ホゲータ・クワッス）"
+        }
+      ]
     },
     {
       "id": "09108",
@@ -4152,6 +4215,9 @@
       "eventName": "ソフト図鑑完成記念！①",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2024-10-16",
+      "region": [
+        "全世界"
+      ],
       "level": 50,
       "nature": "ひかえめ",
       "ability": "てんのめぐみ",
@@ -4183,7 +4249,17 @@
       "source": {
         "kind": "bulbapedia"
       },
-      "postUrl": "https://www.pokebros.net/home-how-to-get-shiny-meloetta/"
+      "postUrl": "https://www.pokebros.net/home-how-to-get-shiny-meloetta/",
+      "references": [
+        {
+          "url": "https://news.pokemon-home.com/ja/page/482.html",
+          "label": "Pokémon HOME お知らせ（ソフト図鑑完成で色違いのメロエッタをプレゼント）"
+        },
+        {
+          "url": "https://news.pokemon-home.com/en/page/482.html",
+          "label": "Pokémon HOME お知らせ（英語版。ソフト図鑑完成で色違いのメロエッタをプレゼント）"
+        }
+      ]
     },
     {
       "id": "09109",
@@ -4195,6 +4271,9 @@
       "eventName": "『Pokémon LEGENDS Z-A』連携記念！③",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2026-04-03",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "やんちゃ",
@@ -4222,6 +4301,10 @@
         {
           "url": "https://news.pokemon-home.com/ja/page/748.html",
           "label": "Pokémon HOME お知らせ 2026年4月3日（オヤブンの「チコリータ」「ポカブ」「ワニノコ」をプレゼント。『Pokémon LEGENDS Z-A』から初めて転送すると受け取れる）"
+        },
+        {
+          "url": "https://news.pokemon-home.com/en/page/748.html",
+          "label": "Pokémon HOME お知らせ（英語版。オヤブンのチコリータ・ポカブ・ワニノコをプレゼント）"
         }
       ]
     },
@@ -4235,6 +4318,9 @@
       "eventName": "『Pokémon LEGENDS Z-A』連携記念！②",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2026-04-03",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "ゆうかん",
@@ -4262,6 +4348,10 @@
         {
           "url": "https://news.pokemon-home.com/ja/page/748.html",
           "label": "Pokémon HOME お知らせ 2026年4月3日（オヤブンの「チコリータ」「ポカブ」「ワニノコ」をプレゼント。『Pokémon LEGENDS Z-A』から初めて転送すると受け取れる）"
+        },
+        {
+          "url": "https://news.pokemon-home.com/en/page/748.html",
+          "label": "Pokémon HOME お知らせ（英語版。オヤブンのチコリータ・ポカブ・ワニノコをプレゼント）"
         }
       ]
     },
@@ -4278,6 +4368,9 @@
       "eventName": "『Pokémon LEGENDS Z-A』連携記念！①",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2026-04-03",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "れいせい",
@@ -4305,6 +4398,10 @@
         {
           "url": "https://news.pokemon-home.com/ja/page/748.html",
           "label": "Pokémon HOME お知らせ 2026年4月3日（オヤブンの「チコリータ」「ポカブ」「ワニノコ」をプレゼント。『Pokémon LEGENDS Z-A』から初めて転送すると受け取れる）"
+        },
+        {
+          "url": "https://news.pokemon-home.com/en/page/748.html",
+          "label": "Pokémon HOME お知らせ（英語版。オヤブンのチコリータ・ポカブ・ワニノコをプレゼント）"
         }
       ]
     },
@@ -4321,6 +4418,9 @@
       "eventName": "ソフト図鑑完成記念！⑥",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2026-04-27",
+      "region": [
+        "全世界"
+      ],
       "level": 50,
       "nature": "ひかえめ",
       "ability": "ちょすい",
@@ -4351,7 +4451,17 @@
       "source": {
         "kind": "bulbapedia"
       },
-      "postUrl": "https://www.pokebros.net/home-how-to-get-shiny-volcanion/"
+      "postUrl": "https://www.pokebros.net/home-how-to-get-shiny-volcanion/",
+      "references": [
+        {
+          "url": "https://news.pokemon-home.com/ja/page/757.html",
+          "label": "Pokémon HOME お知らせ（ソフト図鑑完成で色違いのボルケニオンをプレゼント）"
+        },
+        {
+          "url": "https://news.pokemon-home.com/en/page/757.html",
+          "label": "Pokémon HOME お知らせ（英語版。ソフト図鑑完成で色違いのボルケニオンをプレゼント）"
+        }
+      ]
     },
     {
       "id": "09113",
@@ -4364,6 +4474,9 @@
       "distributionMethod": "NFCよみとり",
       "startDate": "2026-06-06",
       "endDate": "2026-06-07",
+      "region": [
+        "日本"
+      ],
       "level": 50,
       "gender": "♀",
       "nature": "いじっぱり",
@@ -4400,7 +4513,13 @@
         "year": 2026,
         "schedule": "2026年6月6日・7日",
         "location": "パシフィコ横浜 展示ホールA・B・C・D（神奈川県横浜市）"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pjcs/2026/news/260522_02/",
+          "label": "ポケモンジャパンチャンピオンシップス2026 公式サイト（会場でガブリアスをプレゼント）"
+        }
+      ]
     },
     {
       "id": "09114",

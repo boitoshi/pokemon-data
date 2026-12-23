@@ -29448,6 +29448,25 @@
       "しっぽをふる",
       "みずでっぽう"
     ],
+    "references": [
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+        "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+        "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+        "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+        "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+      }
+    ],
+    "region": "全世界",
     "ivs": {
       "hp": 20,
       "atk": 20,
@@ -29483,6 +29502,25 @@
       "なきごえ",
       "ひのこ"
     ],
+    "references": [
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+        "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+        "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+        "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+        "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+      }
+    ],
+    "region": "全世界",
     "ivs": {
       "hp": 20,
       "atk": 20,
@@ -29518,6 +29556,25 @@
       "なきごえ",
       "つるのムチ"
     ],
+    "references": [
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+        "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+        "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+        "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+        "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+      }
+    ],
+    "region": "全世界",
     "ivs": {
       "hp": 20,
       "atk": 20,
@@ -29554,6 +29611,25 @@
       "なきごえ",
       "でんこうせっか"
     ],
+    "references": [
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+        "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+        "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+        "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+        "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+      }
+    ],
+    "region": "全世界",
     "ivs": {
       "hp": 20,
       "atk": 20,
@@ -29587,6 +29663,25 @@
       "でんきショック",
       "しっぽをふる"
     ],
+    "references": [
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+        "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+        "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+        "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+        "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+      }
+    ],
+    "region": "全世界",
     "ivs": {
       "hp": 20,
       "atk": 20,
@@ -29620,6 +29715,25 @@
       "おどろかす",
       "かげぶんしん"
     ],
+    "references": [
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+        "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+        "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+        "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+        "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+      }
+    ],
+    "region": "全世界",
     "ivs": {
       "hp": 20,
       "atk": 20,
@@ -29655,6 +29769,25 @@
       "なきごえ",
       "しっぽをふる"
     ],
+    "references": [
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+        "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+        "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+        "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+        "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+      }
+    ],
+    "region": "全世界",
     "ivs": {
       "hp": 20,
       "atk": 20,
@@ -29693,6 +29826,25 @@
       "メモリアルリボン"
     ],
     "postUrl": "https://www.pokebros.net/ss-home-magearna/",
+    "references": [
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+        "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+        "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+        "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+      },
+      {
+        "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+        "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+      }
+    ],
+    "region": "全世界",
     "ivs": {
       "hp": 31,
       "atk": 30,

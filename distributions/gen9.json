@@ -14,6 +14,11 @@
         "violet"
       ],
       "eventName": "キヌガワのヒスイバクフーン",
+      "event": {
+        "kind": "regional",
+        "year": 2026,
+        "region": "欧州"
+      },
       "distributionMethod": "あいことば",
       "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2026-02-13",
@@ -103,6 +108,11 @@
         "violet"
       ],
       "eventName": "Federico Camporesiのエルフーン",
+      "event": {
+        "kind": "regional",
+        "year": 2025,
+        "region": "南米"
+      },
       "distributionMethod": "あいことば",
       "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2025-11-21",
@@ -917,6 +927,11 @@
         "violet"
       ],
       "eventName": "Wolfe Glickのガオガエン",
+      "event": {
+        "kind": "regional",
+        "year": 2025,
+        "region": "北米"
+      },
       "distributionMethod": "あいことば",
       "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2025-06-13",
@@ -1010,7 +1025,8 @@
       "postUrl": "https://www.pokebros.net/gen9-juyounghong-porygon2/",
       "event": {
         "kind": "regional",
-        "year": 2025
+        "year": 2025,
+        "region": "韓国"
       }
     },
     {
@@ -1062,6 +1078,11 @@
         "violet"
       ],
       "eventName": "Wei Chyrのゴリランダー",
+      "event": {
+        "kind": "regional",
+        "year": 2025,
+        "region": "アジア"
+      },
       "distributionMethod": "あいことば",
       "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2025-04-19",
@@ -1113,6 +1134,11 @@
         "violet"
       ],
       "eventName": "Marco Silvaのワタッコ",
+      "event": {
+        "kind": "regional",
+        "year": 2025,
+        "region": "欧州"
+      },
       "distributionMethod": "あいことば",
       "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2025-02-21",
@@ -1495,6 +1521,11 @@
         "violet"
       ],
       "eventName": "Patrick Connorの色違いペリッパー",
+      "event": {
+        "kind": "regional",
+        "year": 2024,
+        "region": "南米"
+      },
       "distributionMethod": "あいことば",
       "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2024-11-15",
@@ -1811,6 +1842,11 @@
         "violet"
       ],
       "eventName": "Nils Dunlopのポリゴン2",
+      "event": {
+        "kind": "regional",
+        "year": 2024,
+        "region": "北米"
+      },
       "distributionMethod": "あいことば",
       "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2024-06-07",
@@ -1978,6 +2014,11 @@
         "violet"
       ],
       "eventName": "Melvin Kehのギャラドス",
+      "event": {
+        "kind": "regional",
+        "year": 2024,
+        "region": "アジア"
+      },
       "distributionMethod": "あいことば",
       "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2024-05-12",
@@ -2028,6 +2069,11 @@
         "violet"
       ],
       "eventName": "Shin Yeo-myeongのハバタクカミ",
+      "event": {
+        "kind": "regional",
+        "year": 2024,
+        "region": "韓国"
+      },
       "distributionMethod": "あいことば",
       "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2024-05-05",
@@ -2078,6 +2124,11 @@
         "violet"
       ],
       "eventName": "Marco Silvaのテツノカイナ",
+      "event": {
+        "kind": "regional",
+        "year": 2024,
+        "region": "欧州"
+      },
       "distributionMethod": "あいことば",
       "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2024-04-05",
@@ -2562,7 +2613,22 @@
       ],
       "ivsGuaranteed": 0,
       "notes": "韓国における「PokémonWinterfestaTournament」という大会のサブイベントとして配布",
-      "postUrl": "https://www.pokebros.net/gen9-korea-winterfesta2023-baxcalibur/"
+      "postUrl": "https://www.pokebros.net/gen9-korea-winterfesta2023-baxcalibur/",
+      "event": {
+        "kind": "regional",
+        "year": 2023,
+        "region": "韓国"
+      },
+      "references": [
+        {
+          "url": "https://pokemonkorea.co.kr/Winterfesta_Tournament",
+          "label": "Pokémon Korea「윈터 페스타 토너먼트」公式サイト（2023-12-30〜31、ソウル COEX 展示場 Bホール。現場イベントでセグレイブのシリアルコードを配布）"
+        },
+        {
+          "url": "https://www.serebii.net/events/dex/998.shtml",
+          "label": "Serebii.net イベントDB（South Korea 行: Pokemon Winter Festa 2023 Distributions、2023-12-30〜31）"
+        }
+      ]
     },
     {
       "id": "09051",
@@ -2857,6 +2923,11 @@
         "violet"
       ],
       "eventName": "Alex Gomezのドラパルト",
+      "event": {
+        "kind": "regional",
+        "year": 2023,
+        "region": "南米"
+      },
       "distributionMethod": "あいことば",
       "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2023-11-17",
@@ -3424,6 +3495,11 @@
         "violet"
       ],
       "eventName": "Paul Chuaのウインディ",
+      "event": {
+        "kind": "regional",
+        "year": 2023,
+        "region": "北米"
+      },
       "distributionMethod": "あいことば",
       "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2023-06-30",
@@ -3476,6 +3552,11 @@
         "violet"
       ],
       "eventName": "Wonseok Jungのトリトドン（ひがしのうみ）",
+      "event": {
+        "kind": "regional",
+        "year": 2023,
+        "region": "韓国"
+      },
       "distributionMethod": "あいことば",
       "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2023-06-17",
@@ -3718,6 +3799,11 @@
         "violet"
       ],
       "eventName": "Gavin Michaelsのイルカマン",
+      "event": {
+        "kind": "regional",
+        "year": 2023,
+        "region": "欧州"
+      },
       "distributionMethod": "あいことば",
       "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2023-04-14",
@@ -3850,6 +3936,11 @@
         "violet"
       ],
       "eventName": "Jiseok Leeのキョジオーン",
+      "event": {
+        "kind": "regional",
+        "year": 2023,
+        "region": "オセアニア"
+      },
       "distributionMethod": "あいことば",
       "locationNote": "大会のストリーミング配信であいことばを公開。",
       "startDate": "2023-02-16",

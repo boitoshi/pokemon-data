@@ -47,6 +47,7 @@ const eventKinds = new Set(schema.$defs.entry.properties.event.properties.kind.e
 const entryClosedSchema = schema.$defs.entry.properties.entryClosed;
 const entryClosedPropertyNames = new Set(Object.keys(entryClosedSchema.properties));
 const entryClosedReasons = new Set(entryClosedSchema.properties.reason.enum);
+const eventRegions = new Set(schema.$defs.entry.properties.event.properties.region.enum);
 const eventPropertyNames = new Set(Object.keys(schema.$defs.entry.properties.event.properties));
 
 // distributionMethod のうち、移行マスター（mappings/distribution-methods.json、
@@ -215,6 +216,9 @@ for (const fileName of files) {
       }
       if ("kind" in ev && !eventKinds.has(ev.kind)) {
         throw new Error(`${where}: event.kind "${ev.kind}" が distributions/schema.json の enum にありません`);
+      }
+      if ("region" in ev && !eventRegions.has(ev.region)) {
+        throw new Error(`${where}: event.region "${ev.region}" が distributions/schema.json の enum にありません（受け取れる地域は entry.region に書く）`);
       }
       if ("year" in ev && !Number.isInteger(ev.year)) {
         throw new Error(`${where}: event.year は整数である必要があります (got: ${JSON.stringify(ev.year)})`);

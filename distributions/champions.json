@@ -1129,6 +1129,7 @@
       "event": {
         "kind": "regional",
         "year": 2026,
+        "region": "韓国",
         "schedule": "2026-05-24〜2026-05-25",
         "location": "韓国・ソウル COEX"
       },
@@ -1217,8 +1218,9 @@
       ],
       "eventName": "NAIC2026のカメックス",
       "event": {
-        "kind": "other",
-        "year": 2026
+        "kind": "regional",
+        "year": 2026,
+        "region": "北米"
       },
       "distributionMethod": "Twitch Drops",
       "startDate": "2026-06-12",

@@ -978,7 +978,8 @@
       "notes": "欧州大会2022チャンピオン使用個体。",
       "event": {
         "kind": "regional",
-        "year": 2022
+        "year": 2022,
+        "region": "北米"
       },
       "postUrl": "https://www.pokebros.net/ss-europechamp-gastrodon/"
     },
@@ -1032,7 +1033,8 @@
       "notes": "Pokémon Asia Players Cup 2021チャンピオン使用個体。",
       "event": {
         "kind": "regional",
-        "year": 2022
+        "year": 2022,
+        "region": "アジア"
       },
       "postUrl": "https://www.pokebros.net/ss-papc2021champ-shiny-clefairy/"
     },
@@ -1085,7 +1087,8 @@
       "notes": "Pokémon Trainers Cup2021チャンピオン使用個体。",
       "event": {
         "kind": "regional",
-        "year": 2022
+        "year": 2022,
+        "region": "韓国"
       },
       "postUrl": "https://www.pokebros.net/ss-trainerscup2021-grimmsnarl/"
     },
@@ -1354,7 +1357,8 @@
       "notes": "2020 Oceania International Championshipsチャンピオン使用個体として配布。努力値はAD252H4で配布されているが、実際に大会で使用されていた努力値振りはAS252H4。",
       "event": {
         "kind": "regional",
-        "year": 2022
+        "year": 2022,
+        "region": "欧州"
       },
       "postUrl": "https://www.pokebros.net/ss-2020champ-marco-dracovish/"
     },
@@ -2449,7 +2453,8 @@
       "notes": "2020年同大会チャンピオン使用個体。",
       "event": {
         "kind": "regional",
-        "year": 2021
+        "year": 2021,
+        "region": "韓国"
       },
       "postUrl": "https://www.pokebros.net/ss-trainerscup2020-porygonz/"
     },
@@ -3873,7 +3878,8 @@
       "notes": "2019年WCSシニアカテゴリTOP4となったプレイヤーの使用個体。",
       "event": {
         "kind": "regional",
-        "year": 2020
+        "year": 2020,
+        "region": "韓国"
       },
       "postUrl": "https://www.pokebros.net/ss-pwcs2019amoonguss/"
     },

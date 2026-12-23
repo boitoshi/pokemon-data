@@ -17,6 +17,7 @@ const readJson = (relativePath) => JSON.parse(fs.readFileSync(path.join(root, re
 
 const schema = readJson("distributions/schema.json");
 const eventKinds = new Set(schema.$defs.entry.properties.event.properties.kind.enum);
+const eventRegions = new Set(schema.$defs.entry.properties.event.properties.region.enum);
 const titles = readJson("games/titles.json");
 const venuesMap = readJson("mappings/venues.json");
 const titleIds = new Set(titles.map((t) => t.id));
@@ -105,6 +106,7 @@ const OUTPUT_KEY_ORDER = [
   "eventName",
   "tournamentType",
   "tournamentYear",
+  "tournamentRegion",
   "tournamentSchedule",
   "tournamentLocation",
   "winner",
@@ -266,9 +268,14 @@ function convertTournamentFields(entry, managementId) {
   if ("kind" in event && !eventKinds.has(event.kind)) {
     throw new Error(`managementId=${managementId}: event.kind "${event.kind}" が distributions/schema.json の enum にありません`);
   }
+  if ("region" in event && !eventRegions.has(event.region)) {
+    throw new Error(`managementId=${managementId}: event.region "${event.region}" が distributions/schema.json の enum にありません`);
+  }
   const out = {};
   out.tournamentType = TOURNAMENT_TYPE_LABEL[event.kind] ?? event.kind;
   if (event.year !== undefined) out.tournamentYear = event.year;
+  // 大会の開催地域。受け取れる地域（region）とは別物
+  if (event.region !== undefined) out.tournamentRegion = event.region;
   if (event.schedule !== undefined) out.tournamentSchedule = event.schedule;
   if (event.location !== undefined) out.tournamentLocation = event.location;
   if (event.winner !== undefined) out.winner = event.winner;

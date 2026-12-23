@@ -154,6 +154,22 @@ try {
     write("distributions/gen9.json", copy);
     check(0);
   }
+  // 開催地域は enum の値だけを通し、受け取れる地域（region）とは別に出力する
+  {
+    const copy = structuredClone(gen9);
+    copy.entries[0].event = { kind: "regional", year: 2027, region: "韓国" };
+    copy.entries[0].region = ["全世界"];
+    write("distributions/gen9.json", copy);
+    check(0);
+    const built = read("build/pokemon.json").find((entry) => entry.managementId === copy.entries[0].id);
+    assert.equal(built.tournamentRegion, "韓国");
+    assert.equal(built.region, "全世界");
+    for (const region of ["全世界", "", null, ["韓国"]]) {
+      copy.entries[0].event.region = region;
+      write("distributions/gen9.json", copy);
+      check(1, /event\.region/);
+    }
+  }
   for (const event of [{ kind: "INVALID_KIND" }, null, "x"]) {
     const copy = structuredClone(gen9);
     copy.entries[0].event = event;

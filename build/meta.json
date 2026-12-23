@@ -61,8 +61,8 @@
   "byTournamentType": {
     "WCS": 14,
     "PJCS": 11,
-    "Regional": 12,
-    "Other": 3,
+    "Regional": 35,
+    "Other": 2,
     "Champions": 38
   },
   "datasetNotes": {

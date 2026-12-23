@@ -67,6 +67,10 @@
           "properties": {
             "kind": { "enum": ["movie", "wcs", "pjcs", "regional", "champions", "collab", "other"] },
             "year": { "type": "integer", "description": "その大会の開催年。⚠ 実体の名称と一致しないことがある（08021 は kind:pjcs/year:2020 だが実体は「日本一決定戦2020」。PJCS2020 はコロナ禍で中止）。'{kind}{year}' を大会名として描画しないこと" },
+            "region": {
+              "enum": ["韓国", "北米", "欧州", "南米", "アジア", "オセアニア"],
+              "description": "大会の開催地域（海外大会ページの分類に使う）。⚠ 受け取れる地域は entry.region で別物（韓国の大会の記念配信でも、あいことばなら entry.region は全世界）。資料が食い違って決められないときは書かない"
+            },
             "schedule": { "type": "string" },
             "location": { "type": "string" },
             "winner": { "type": "string", "description": "⚠ **その大会の優勝者**であって、配信個体の持ち主ではない。PJCS配信は 2019〜2025 について「前年の王者の個体を配る」形だったため両者はズレる（2026 は王者個体の配布自体が無い）。個体の持ち主を出したいときは winner を流用せず、別フィールドを立てること" },

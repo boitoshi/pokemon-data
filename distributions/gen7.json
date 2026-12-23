@@ -6364,6 +6364,11 @@
         "ultra_moon"
       ],
       "eventName": "2018年世界チャンピオン Paulのトリトドン",
+      "event": {
+        "kind": "regional",
+        "year": 2019,
+        "region": "北米"
+      },
       "distributionMethod": "ローカル通信",
       "venues": [
         "naic-2019"

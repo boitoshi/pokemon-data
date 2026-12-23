@@ -77,6 +77,14 @@ function isRealDate(dateStr) {
   return date.getUTCFullYear() === year && date.getUTCMonth() === month - 1 && date.getUTCDate() === day;
 }
 
+// 今日の日付（日本時間）。実行環境のタイムゾーン（CI は UTC）に左右されないよう、UTC+9 で求める
+const todayJst = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+
+// 出典として開ける形の URL か（http / https のみ。ホスト名が無いもの・空白入り・構文エラーは不可）
+function isHttpUrl(value) {
+  return typeof value === "string" && /^https?:\/\/[^\s/]\S*$/.test(value) && URL.canParse(value);
+}
+
 const titleIds = new Set(titles.map((t) => t.id));
 const abilityNames = new Set(abilities.map((a) => a.name_ja));
 const natureNames = new Set(natures.map((n) => n.name_ja));
@@ -235,6 +243,9 @@ for (const fileName of files) {
       if (typeof ec.checkedAt !== "string" || !isRealDate(ec.checkedAt)) {
         throw new Error(`${where}: entryClosed.checkedAt は実在する日付（YYYY-MM-DD）で必須です (got: ${JSON.stringify(ec.checkedAt)})`);
       }
+      if (ec.checkedAt > todayJst) {
+        throw new Error(`${where}: entryClosed.checkedAt "${ec.checkedAt}" が今日（日本時間 ${todayJst}）より後です`);
+      }
       if ("closedOn" in ec && (typeof ec.closedOn !== "string" || !isRealDate(ec.closedOn))) {
         throw new Error(`${where}: entryClosed.closedOn は実在する日付（YYYY-MM-DD）である必要があります (got: ${JSON.stringify(ec.closedOn)})`);
       }
@@ -245,7 +256,7 @@ for (const fileName of files) {
         throw new Error(`${where}: entryClosed.note には空白以外の文字を含む文字列が必要です`);
       }
       if ("references" in ec && (!Array.isArray(ec.references) || ec.references.length === 0
-        || ec.references.some((r) => typeof r?.url !== "string" || !/^https?:\/\//.test(r.url)
+        || ec.references.some((r) => !isHttpUrl(r?.url)
           || Object.keys(r).some((k) => k !== "url" && k !== "label")
           || ("label" in r && typeof r.label !== "string")))) {
         throw new Error(`${where}: entryClosed.references は { url: "https://…", label } の配列（1件以上）`);

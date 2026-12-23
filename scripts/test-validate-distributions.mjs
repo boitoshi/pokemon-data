@@ -84,9 +84,27 @@ try {
   for (const reason of ["unknown-reason", undefined, "toString"]) checkClosed({ ...validClosed, reason }, /entryClosed\.reason/);
   for (const checkedAt of [undefined, "", "2026/12/23", "2026-02-30", 20261223]) checkClosed({ ...validClosed, checkedAt }, /entryClosed\.checkedAt/);
   for (const closedOn of [null, "", "2026-10", "2026-02-30", "2026-12-24"]) checkClosed({ ...validClosed, closedOn }, /entryClosed\.closedOn/);
+  // 未来日は checkedAt 単独でも、closedOn と両方でも拒否する
+  checkClosed({ ...validClosed, checkedAt: "2099-01-01" }, /entryClosed\.checkedAt "2099-01-01" が今日（日本時間/);
+  checkClosed({ ...validClosed, checkedAt: "2099-01-01", closedOn: "2099-01-01" }, /entryClosed\.checkedAt "2099-01-01" が今日（日本時間/);
+  // 「今日」は日本時間で切り替わる（時計を固定し、実行環境のタイムゾーンを変えても同じ結果になる）
+  closedEntry.entryClosed = { ...validClosed, checkedAt: "2026-12-24", closedOn: "2026-12-24" };
+  write("distributions/gen9.json", closedFixture);
+  for (const TZ of ["UTC", "Asia/Tokyo", "America/Los_Angeles"]) {
+    for (const [now, ok] of [["2026-12-23T14:59:59Z", false], ["2026-12-23T15:00:00Z", true]]) {
+      const clock = `data:text/javascript,Date.now=()=>${Date.parse(now)}`;
+      const result = spawnSync(process.execPath, ["--import", clock, path.join(root, "scripts/validate-distributions.mjs")],
+        { cwd: temp, encoding: "utf8", env: { ...process.env, TZ } });
+      assert.equal(result.status === 0, ok, `${TZ} ${now}: ${result.stderr}`);
+      if (!ok) assert.match(result.stderr, /entryClosed\.checkedAt "2026-12-24" が今日（日本時間 2026-12-23）/);
+    }
+  }
   for (const note of [undefined, "", " \t　", 1]) checkClosed({ ...validClosed, note }, /entryClosed\.note/);
   for (const references of [[], {}, [{ label: "出典" }], [{ url: "example.com" }], [{ url: "https://example.com", title: "出典" }], [{ url: "https://example.com", label: 1 }]]) {
     checkClosed({ ...validClosed, references }, /entryClosed\.references/);
+  }
+  for (const url of ["https://", "https:///", "https:///path", "https://?q=1", "https://exa mple.com", "https://example.com/a b", "https://example.com:99999", "https:example.com", "ftp://example.com", "javascript:alert(1)"]) {
+    checkClosed({ ...validClosed, references: [{ url }] }, /entryClosed\.references/);
   }
   for (const reason of ["event-ended", "code-distribution-ended", "software-unavailable"]) {
     closedEntry.entryClosed = { ...validClosed, reason, closedOn: "2026-12-23", references: [{ url: "https://example.com", label: "出典" }] };

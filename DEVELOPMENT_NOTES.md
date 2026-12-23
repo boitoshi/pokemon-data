@@ -438,6 +438,8 @@ brief も「今日まで（終了時刻は未確認）」と出すので、空�
 - `kind` の割り当て: `wcs` = 世界大会（World Championships）本体の記念のみ。`regional` = PJCS 以外の選手権サーキット（Regional / National / International Championships、各国の国内選手権・リーグ、韓国の Trainers Cup を含む）。`other` = サーキット外の特別大会（Players Cup 等）。選手権サーキットと無関係なオンライン大会（バトルコンペティション類）には付けない。
 - `region`（2026-12-23 追加）= 大会の開催地域（韓国 / 北米 / 欧州 / 南米 / アジア / オセアニア）。build は `tournamentRegion` として出し、海外大会ページの分類に使う。**受け取れる地域の `entry.region` とは別物**で、互いに推測で埋めない。`kind: regional` には原則書く。
   - 未設定は 06139 パチリスの1件だけ。日程（2015-07-03〜05）は北米、親ID（05165）は欧州、`entry.region` は韓国で、[Serebii のイベントDB](https://www.serebii.net/events/dex/417.shtml)（北米: 7/3〜5・ID 05655、欧州: 5/16〜6/14・ID 05165。2026-12-23 確認）のどの行とも一致しない。どの大会の配布を記録したものか決められないため、値を直さず `region` も書いていない。
+  - 韓国の9件を `kind: regional`・`region: 韓国` に含める（2026-12-23 オーナー決定）: 07120・07170（Spring League）、09053（Winter Festa の公式大会）、06117〜06122（WCS 予選）。世界大会（WCS）本体の記念ではないので、親名が WCS14K でも `wcs` にしない。
+  - 06117〜06122 は、正本と [Serebii のイベントDB](https://www.serebii.net/events/dex/310.shtml) で値が食い違う（2026-12-23 確認）。Serebii は6件とも 2014-07-06・ID 07064・親名 WCSK14・対象は X のみ。正本は親名が6件とも WCS14K、06117〜06119 が 2014-07-05・ID 07054、06119〜06121 の対象が Y。どちらが正しいか決められる資料が無いため、これらの値は変えていない。
 - 見せ方: 正本は pokebros-content-hub の `docs/data-sources.md`（データサイト行）と ADR 0010（ここに再掲して二重管理しない）。大会別では PJCS・WCS は WordPress のまとめ記事（＋個別記事）が正で Astro 側は転送のみ。Regional は Astro の自動生成ページが受け皿。Champions は Astro（所属は gameIds）。
 
 ## L2直接取り込みパイプライン

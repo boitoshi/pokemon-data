@@ -4403,7 +4403,18 @@
       "ribbons": [
         "クラシックリボン"
       ],
-      "notes": "韓国の Spring League 会場で 2018-03-31〜04-02 に先行配布され、後続のコード配布が 04-13〜04-30 に行われた（Serebii のイベントDB による）。"
+      "notes": "韓国の Spring League 会場で 2018-03-31〜04-02 に先行配布され、後続のコード配布が 04-13〜04-30 に行われた（Serebii のイベントDB による）。",
+      "event": {
+        "kind": "regional",
+        "year": 2018,
+        "region": "韓国"
+      },
+      "references": [
+        {
+          "url": "https://www.serebii.net/events/dex/803.shtml",
+          "label": "Serebii.net イベントDB（South Korea 行: Pokémon Spring League Tie In、2018-03-31〜04-02）"
+        }
+      ]
     },
     {
       "id": "07072",
@@ -6441,7 +6452,18 @@
       "source": {
         "kind": "self",
         "note": "Serebii イベントDB（events/dex/785）の South Korea 行による。"
-      }
+      },
+      "event": {
+        "kind": "regional",
+        "year": 2017,
+        "region": "韓国"
+      },
+      "references": [
+        {
+          "url": "https://www.serebii.net/events/dex/785.shtml",
+          "label": "Serebii.net イベントDB（South Korea 行: Spring Pokémon League、2017-04-08〜04-09）"
+        }
+      ]
     },
     {
       "id": "07171",

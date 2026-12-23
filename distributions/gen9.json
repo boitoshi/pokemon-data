@@ -2613,7 +2613,22 @@
       ],
       "ivsGuaranteed": 0,
       "notes": "韓国における「PokémonWinterfestaTournament」という大会のサブイベントとして配布",
-      "postUrl": "https://www.pokebros.net/gen9-korea-winterfesta2023-baxcalibur/"
+      "postUrl": "https://www.pokebros.net/gen9-korea-winterfesta2023-baxcalibur/",
+      "event": {
+        "kind": "regional",
+        "year": 2023,
+        "region": "韓国"
+      },
+      "references": [
+        {
+          "url": "https://pokemonkorea.co.kr/Winterfesta_Tournament",
+          "label": "Pokémon Korea「윈터 페스타 토너먼트」公式サイト（2023-12-30〜31、ソウル COEX 展示場 Bホール。現場イベントでセグレイブのシリアルコードを配布）"
+        },
+        {
+          "url": "https://www.serebii.net/events/dex/998.shtml",
+          "label": "Serebii.net イベントDB（South Korea 行: Pokemon Winter Festa 2023 Distributions、2023-12-30〜31）"
+        }
+      ]
     },
     {
       "id": "09051",

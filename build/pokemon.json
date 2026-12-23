@@ -13358,6 +13358,9 @@
       "x"
     ],
     "eventName": "Manectric",
+    "tournamentType": "Regional",
+    "tournamentYear": 2014,
+    "tournamentRegion": "韓国",
     "distributionMethod": "赤外線通信",
     "startDate": "2014-07-05",
     "endDate": "2014-07-05",
@@ -13379,6 +13382,12 @@
     "ribbons": [
       "クラシックリボン"
     ],
+    "references": [
+      {
+        "url": "https://www.serebii.net/events/dex/310.shtml",
+        "label": "Serebii.net イベントDB（South Korea 行: Pokémon World Championship Qualifier Gift、2014-07-06）"
+      }
+    ],
     "region": "韓国"
   },
   {
@@ -13391,6 +13400,9 @@
       "x"
     ],
     "eventName": "Tyranitar",
+    "tournamentType": "Regional",
+    "tournamentYear": 2014,
+    "tournamentRegion": "韓国",
     "distributionMethod": "赤外線通信",
     "startDate": "2014-07-05",
     "endDate": "2014-07-05",
@@ -13412,6 +13424,12 @@
     "ribbons": [
       "クラシックリボン"
     ],
+    "references": [
+      {
+        "url": "https://www.serebii.net/events/dex/248.shtml",
+        "label": "Serebii.net イベントDB（South Korea 行: Pokémon World Championship Qualifier Gift、2014-07-06）"
+      }
+    ],
     "region": "韓国"
   },
   {
@@ -13424,6 +13442,9 @@
       "y"
     ],
     "eventName": "Pinsir",
+    "tournamentType": "Regional",
+    "tournamentYear": 2014,
+    "tournamentRegion": "韓国",
     "distributionMethod": "赤外線通信",
     "startDate": "2014-07-05",
     "endDate": "2014-07-05",
@@ -13445,6 +13466,12 @@
     "ribbons": [
       "クラシックリボン"
     ],
+    "references": [
+      {
+        "url": "https://www.serebii.net/events/dex/127.shtml",
+        "label": "Serebii.net イベントDB（South Korea 行: Pokémon World Championship Qualifier Gift、2014-07-06）"
+      }
+    ],
     "region": "韓国"
   },
   {
@@ -13457,6 +13484,9 @@
       "y"
     ],
     "eventName": "Aggron",
+    "tournamentType": "Regional",
+    "tournamentYear": 2014,
+    "tournamentRegion": "韓国",
     "distributionMethod": "赤外線通信",
     "startDate": "2014-07-06",
     "endDate": "2014-07-06",
@@ -13478,6 +13508,12 @@
     "ribbons": [
       "クラシックリボン"
     ],
+    "references": [
+      {
+        "url": "https://www.serebii.net/events/dex/306.shtml",
+        "label": "Serebii.net イベントDB（South Korea 行: Pokémon World Championship Qualifier Gift、2014-07-06）"
+      }
+    ],
     "region": "韓国"
   },
   {
@@ -13490,6 +13526,9 @@
       "y"
     ],
     "eventName": "Houndoom",
+    "tournamentType": "Regional",
+    "tournamentYear": 2014,
+    "tournamentRegion": "韓国",
     "distributionMethod": "赤外線通信",
     "startDate": "2014-07-06",
     "endDate": "2014-07-06",
@@ -13511,6 +13550,12 @@
     "ribbons": [
       "クラシックリボン"
     ],
+    "references": [
+      {
+        "url": "https://www.serebii.net/events/dex/229.shtml",
+        "label": "Serebii.net イベントDB（South Korea 行: Pokémon World Championship Qualifier Gift、2014-07-06）"
+      }
+    ],
     "region": "韓国"
   },
   {
@@ -13523,6 +13568,9 @@
       "x"
     ],
     "eventName": "Heracross",
+    "tournamentType": "Regional",
+    "tournamentYear": 2014,
+    "tournamentRegion": "韓国",
     "distributionMethod": "赤外線通信",
     "startDate": "2014-07-06",
     "endDate": "2014-07-06",
@@ -13543,6 +13591,12 @@
     ],
     "ribbons": [
       "クラシックリボン"
+    ],
+    "references": [
+      {
+        "url": "https://www.serebii.net/events/dex/214.shtml",
+        "label": "Serebii.net イベントDB（South Korea 行: Pokémon World Championship Qualifier Gift、2014-07-06）"
+      }
     ],
     "region": "韓国"
   },
@@ -23111,6 +23165,9 @@
       "ultra_moon"
     ],
     "eventName": "Ultra Shiny Poipole",
+    "tournamentType": "Regional",
+    "tournamentYear": 2018,
+    "tournamentRegion": "韓国",
     "distributionMethod": "シリアルコード",
     "startDate": "2018-03-31",
     "endDate": "2018-04-30",
@@ -23131,6 +23188,12 @@
       "クラシックリボン"
     ],
     "notes": "韓国の Spring League 会場で 2018-03-31〜04-02 に先行配布され、後続のコード配布が 04-13〜04-30 に行われた（Serebii のイベントDB による）。",
+    "references": [
+      {
+        "url": "https://www.serebii.net/events/dex/803.shtml",
+        "label": "Serebii.net イベントDB（South Korea 行: Pokémon Spring League Tie In、2018-03-31〜04-02）"
+      }
+    ],
     "region": "韓国",
     "shiny": "あり"
   },
@@ -24960,6 +25023,9 @@
       "moon"
     ],
     "eventName": "カプ・コケコ（Spring Pokémon League・韓国）",
+    "tournamentType": "Regional",
+    "tournamentYear": 2017,
+    "tournamentRegion": "韓国",
     "distributionMethod": "ローカル通信",
     "venues": [
       "spring-pokemon-league-korea-2017"
@@ -24987,6 +25053,12 @@
       "クラシックリボン"
     ],
     "notes": "韓国の Spring Pokémon League 会場配布。日本分（07008）・台湾分（07015／07098）・北米欧州分（07055）とは親名・ID が別の韓国版。個体仕様・期間は Serebii のイベントDB による。",
+    "references": [
+      {
+        "url": "https://www.serebii.net/events/dex/785.shtml",
+        "label": "Serebii.net イベントDB（South Korea 行: Spring Pokémon League、2017-04-08〜04-09）"
+      }
+    ],
     "region": "韓国",
     "shiny": "あり"
   },
@@ -33110,6 +33182,9 @@
       "violet"
     ],
     "eventName": "WinterFesta2023のセグレイブ",
+    "tournamentType": "Regional",
+    "tournamentYear": 2023,
+    "tournamentRegion": "韓国",
     "distributionMethod": "シリアルコード",
     "venues": [
       "winter-festa-korea-2023"
@@ -33139,6 +33214,16 @@
     ],
     "notes": "韓国における「PokémonWinterfestaTournament」という大会のサブイベントとして配布",
     "postUrl": "https://www.pokebros.net/gen9-korea-winterfesta2023-baxcalibur/",
+    "references": [
+      {
+        "url": "https://pokemonkorea.co.kr/Winterfesta_Tournament",
+        "label": "Pokémon Korea「윈터 페스타 토너먼트」公式サイト（2023-12-30〜31、ソウル COEX 展示場 Bホール。現場イベントでセグレイブのシリアルコードを配布）"
+      },
+      {
+        "url": "https://www.serebii.net/events/dex/998.shtml",
+        "label": "Serebii.net イベントDB（South Korea 行: Pokemon Winter Festa 2023 Distributions、2023-12-30〜31）"
+      }
+    ],
     "region": "韓国",
     "teraType": "こおり",
     "ivs": "ランダム"

@@ -422,6 +422,9 @@
       "distributionMethod": "未確認",
       "startDate": "2003-10-03",
       "endDate": "2003-10-03",
+      "region": [
+        "日本"
+      ],
       "level": 5,
       "gender": "ランダム",
       "nature": "ランダム",
@@ -443,6 +446,14 @@
         {
           "url": "https://bulbapedia.bulbagarden.net/wiki/List_of_Japanese_event_Pok%C3%A9mon_distributions_in_Generation_III",
           "label": "Bulbapedia（日本語版向け配信一覧）"
+        },
+        {
+          "url": "https://web.archive.org/web/20040605144303/http://www.netkun.com/pokesta/pre.html",
+          "label": "小学館「ネットくん」ポケモンスタンプ（保存版。賞品の案内）"
+        },
+        {
+          "url": "https://pokemonhistorian.com/shogakukan-pokemon-stamps/ruby-sapphire-campaign/",
+          "label": "PokéHistorian（英語。小学館の学年誌2003年9月号の応募用紙と返信はがきで応募）"
         }
       ]
     },
@@ -458,6 +469,9 @@
       "distributionMethod": "未確認",
       "startDate": "2003-12-29",
       "endDate": "2003-12-29",
+      "region": [
+        "日本"
+      ],
       "level": 5,
       "gender": "ランダム",
       "nature": "ランダム",
@@ -477,6 +491,14 @@
         {
           "url": "https://bulbapedia.bulbagarden.net/wiki/List_of_Japanese_event_Pok%C3%A9mon_distributions_in_Generation_III",
           "label": "Bulbapedia（日本語版向け配信一覧）"
+        },
+        {
+          "url": "https://web.archive.org/web/20040606033512/http://www.netkun.com/pokesta/11.html",
+          "label": "小学館「ネットくん」ポケモンスタンプ（保存版。ピチューのプレゼント案内）"
+        },
+        {
+          "url": "https://pokemonhistorian.com/heroic-hoenn/stamp-absol/",
+          "label": "PokéHistorian（英語。小学館の学年誌2003年12月号にピチューの応募用紙）"
         }
       ]
     },
@@ -2330,6 +2352,10 @@
           "label": "Pokémon HOME アプリ内ニュース"
         },
         {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/topics/2026/1007_01.html",
+          "label": "Pokémon HOME トピックス（ソフト図鑑を完成させてミツリンの「セレビィ」を受け取ろう！）"
+        },
+        {
           "url": "https://www.pokemon.co.jp/ex/switch-frlg/pokemonhome/",
           "label": "『ファイアレッド・リーフグリーン』（Nintendo Switch）と Pokémon HOME の連携"
         },
@@ -2338,12 +2364,13 @@
           "label": "Pokémon HOME お知らせ（英語版。「カントー図鑑（GBA）」完成でセレビィをプレゼント）"
         }
       ],
-      "notes": "ソフト図鑑の「カントー図鑑（GBA）」を完成させるとスマートフォン版 HOME の「ふしぎなおくりもの」で受け取れる。ほかのソフト図鑑完成報酬と違い、色違いではなくメモリアルリボンも付かない。ID と技は 2006 年の「ミツリンのセレビィ」（03048）と同じ。"
+      "notes": "ソフト図鑑の「カントー図鑑（GBA）」を完成させて確認すると、スマートフォン版 HOME の「ふしぎなおくりもの」で受け取れる。すでに完成済みでも受け取れる。1つのニンテンドーアカウントにつき1回。ほかのソフト図鑑完成報酬と違い、色違いではなくメモリアルリボンも付かない。ID と技は 2006 年の「ミツリンのセレビィ」（03048）と同じ。"
     },
     {
       "id": "03051",
       "dexNo": 251,
       "pokemonName": "セレビィ",
+      "duplicateOf": "03050",
       "games": [
         "home"
       ],

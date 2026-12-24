@@ -4528,6 +4528,9 @@
       "eventName": "Pokémon HOME スマホ版 初回起動特典（カントー御三家）",
       "distributionMethod": "HOME",
       "startDate": "2020-02-12",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "れいせい",
@@ -4551,7 +4554,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+          "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+          "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+          "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+          "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+        }
+      ]
     },
     {
       "id": "08101",
@@ -4567,6 +4588,9 @@
       "eventName": "Pokémon HOME スマホ版 初回起動特典（カントー御三家）",
       "distributionMethod": "HOME",
       "startDate": "2020-02-12",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "おくびょう",
@@ -4590,7 +4614,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+          "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+          "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+          "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+          "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+        }
+      ]
     },
     {
       "id": "08102",
@@ -4606,6 +4648,9 @@
       "eventName": "Pokémon HOME スマホ版 初回起動特典（カントー御三家）",
       "distributionMethod": "HOME",
       "startDate": "2020-02-12",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "ひかえめ",
@@ -4629,7 +4674,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+          "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+          "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+          "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+          "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+        }
+      ]
     },
     {
       "id": "08103",
@@ -4645,6 +4708,9 @@
       "eventName": "Pokémon HOME 初回起動特典",
       "distributionMethod": "HOME",
       "startDate": "2020-02-12",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "がんばりや",
@@ -4671,7 +4737,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+          "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+          "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+          "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+          "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+        }
+      ]
     },
     {
       "id": "08104",
@@ -4683,6 +4767,9 @@
       "eventName": "バインダー作成記念！",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2020-02-12",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♂",
       "nature": "がんばりや",
@@ -4705,7 +4792,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+          "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+          "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+          "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+          "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+        }
+      ]
     },
     {
       "id": "08105",
@@ -4717,6 +4822,9 @@
       "eventName": "GTS交換成立記念！",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2020-02-12",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "nature": "おくびょう",
       "ability": "ふゆう",
@@ -4739,7 +4847,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+          "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+          "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+          "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+          "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+        }
+      ]
     },
     {
       "id": "08106",
@@ -4751,6 +4877,9 @@
       "eventName": "ミラクルボックス交換成立記念！",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2020-02-12",
+      "region": [
+        "全世界"
+      ],
       "level": 5,
       "gender": "♀",
       "nature": "まじめ",
@@ -4775,7 +4904,25 @@
       },
       "source": {
         "kind": "bulbapedia"
-      }
+      },
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+          "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+          "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+          "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+          "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+        }
+      ]
     },
     {
       "id": "08107",
@@ -4788,6 +4935,9 @@
       "eventName": "全国図鑑完成記念！",
       "distributionMethod": "プレゼントボックス",
       "startDate": "2020-02-12",
+      "region": [
+        "全世界"
+      ],
       "level": 50,
       "nature": "おっとり",
       "ability": "ソウルハート",
@@ -4814,7 +4964,25 @@
       "source": {
         "kind": "bulbapedia"
       },
-      "postUrl": "https://www.pokebros.net/ss-home-magearna/"
+      "postUrl": "https://www.pokebros.net/ss-home-magearna/",
+      "references": [
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/ja/",
+          "label": "Pokémon HOME 公式サイト（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/sc/",
+          "label": "Pokémon HOME 公式サイト・簡体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://www.pokemon.co.jp/ex/pokemonhome/tc/",
+          "label": "Pokémon HOME 公式サイト・繁体字版（サービス案内。配信開始日・対応言語）"
+        },
+        {
+          "url": "https://web.archive.org/web/20200220094558/https://home.pokemon.com/en-us/",
+          "label": "Pokémon HOME 公式サイト・英語版（2020年2月の保存版。各国・地域向けサイトの一覧）"
+        }
+      ]
     },
     {
       "id": "08108",
